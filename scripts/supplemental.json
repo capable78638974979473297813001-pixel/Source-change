@@ -2,7 +2,7 @@
   {"url": "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes", "title": "IRS employment taxes", "category": "federal taxes"},
   {"url": "https://www.irs.gov/irb", "title": "IRS Internal Revenue Bulletin", "category": "federal taxes"},
   {"url": "https://oui.doleta.gov/unemploy/statelaws.asp", "title": "U.S. Department of Labor state unemployment insurance laws", "category": "state taxes"},
-  {"url": "https://oui.doleta.gov/unemploy/compare.asp", "title": "U.S. Department of Labor state unemployment law comparison", "category": "state taxes"},
+  {"url": "https://oui.doleta.gov/unemploy/laws.asp", "title": "U.S. Department of Labor state unemployment law comparison", "category": "state taxes"},
   {"url": "https://www.dol.gov/agencies/whd/minimum-wage/state", "title": "U.S. Department of Labor minimum wage by state", "category": "minimum wage"},
   {"url": "https://www.dol.gov/agencies/whd/minimum-wage", "title": "U.S. Department of Labor federal minimum wage", "category": "minimum wage"},
   {"url": "https://www.dol.gov/agencies/whd/fact-sheets/30-cppa", "title": "U.S. Department of Labor CCPA wage garnishment limits", "category": "garnishments"},
