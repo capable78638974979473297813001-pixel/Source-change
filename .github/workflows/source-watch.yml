@@ -102,6 +102,22 @@ jobs:
           python scripts/watch.py --inventory inventory.json --state .watch-state \
             --output watch-output --repository "$ENGINE_REPOSITORY" "${engine_args[@]}"
 
+      - name: Report paycheck-impacting discrepancies
+        if: steps.scan.outcome == 'success'
+        timeout-minutes: 35
+        env:
+          ENGINE_CHECKOUT: ${{ steps.engine.outcome }}
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          args=()
+          if [[ "$ENGINE_CHECKOUT" == success ]]; then
+            args+=(--engine .payroll-engine)
+          fi
+          if [[ "$WATCH_PRIVATE" != true ]]; then
+            args+=(--public)
+          fi
+          python scripts/paycheck_impact.py --output watch-output "${args[@]}"
+
       - name: Publish all changes and failures
         if: always()
         uses: actions/upload-artifact@v6
