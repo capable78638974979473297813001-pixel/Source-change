@@ -5,6 +5,9 @@ on:
     - cron: '0 1 * * *'
       timezone: America/New_York
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/source-watch.yml']
 
 permissions:
   contents: write
@@ -47,6 +50,7 @@ jobs:
         uses: actions/checkout@v5
         with:
           repository: ${{ env.ENGINE_REPOSITORY }}
+          ref: main
           token: ${{ secrets.PAYROLL_ENGINE_TOKEN }}
           path: .payroll-engine
           fetch-depth: 0
@@ -116,3 +120,9 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           WATCH_STATE_KEY: ${{ secrets.WATCH_STATE_KEY }}
         run: bash scripts/state.sh save
+
+      - name: Verify configured payroll access
+        if: always() && steps.access.outputs.configured == 'true' && steps.engine.outcome == 'failure'
+        run: |
+          echo "::error::PAYROLL_ENGINE_TOKEN could not read the private payroll repository. Check its resource owner, selected repository, expiration, and Contents read permission."
+          exit 1
