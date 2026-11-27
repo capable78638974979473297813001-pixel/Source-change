@@ -6,6 +6,11 @@
   {"url": "https://www.dol.gov/agencies/whd/minimum-wage/state", "title": "U.S. Department of Labor minimum wage by state", "category": "minimum wage"},
   {"url": "https://www.dol.gov/agencies/whd/minimum-wage", "title": "U.S. Department of Labor federal minimum wage", "category": "minimum wage"},
   {"url": "https://www.dol.gov/agencies/whd/fact-sheets/30-cppa", "title": "U.S. Department of Labor CCPA wage garnishment limits", "category": "garnishments"},
-  {"url": "https://acf.gov/css/employers/income-withholding", "title": "HHS child support income withholding", "category": "garnishments"},
-  {"url": "https://www.irs.gov/pub/irs-pdf/p1494.pdf", "title": "IRS levy exempt amount tables", "category": "garnishments"}
+  {"url": "https://ocsp.acf.hhs.gov/irg/irgpdf.pdf?addrClassType=EMP&addrType=EIW&geoType=OGP&groupCode=EMP", "title": "HHS state child support income withholding guide", "category": "garnishments"},
+  {"url": "https://www.irs.gov/pub/irs-pdf/p1494.pdf", "title": "IRS levy exempt amount tables", "category": "garnishments"},
+  {"url": "https://apps.dced.pa.gov/Munstats-public/FindLocalTax.aspx", "title": "Pennsylvania DCED local withholding and PSD lookup", "category": "local taxes"},
+  {"url": "https://tax.ohio.gov/business/ohio-business-taxes/online-services/thefinderschooldistrict", "title": "Ohio Department of Taxation school district Finder", "category": "local taxes"},
+  {"url": "https://web.sos.ky.gov/occupationaltax/", "title": "Kentucky Secretary of State occupational tax district forms", "category": "local taxes"},
+  {"url": "https://www.michigan.gov/taxes/questions/iit/accordion/general/what-cities-impose-an-income-tax", "title": "Michigan Treasury city income taxes", "category": "local taxes"},
+  {"url": "https://www.in.gov/dor/files/dn01.pdf?lv=true", "title": "Indiana Department of Revenue state and county withholding notice", "category": "local taxes"}
 ]
