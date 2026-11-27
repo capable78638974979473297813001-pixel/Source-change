@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.payroll-engine/
+.watch-state/
+watch-output/
+inventory.json
+.watch-history-repo/

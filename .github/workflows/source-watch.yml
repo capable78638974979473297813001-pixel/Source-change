@@ -1,0 +1,118 @@
+name: Payroll source watch
+
+on:
+  schedule:
+    - cron: '0 1 * * *'
+      timezone: America/New_York
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: payroll-source-watch
+  cancel-in-progress: false
+
+env:
+  ENGINE_REPOSITORY: capable78638974979473297813001-pixel/payroll-tax-engine-
+  WATCH_PRIVATE: ${{ github.event.repository.private }}
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+
+      - name: Check payroll repository access
+        id: access
+        env:
+          PAYROLL_ENGINE_TOKEN: ${{ secrets.PAYROLL_ENGINE_TOKEN }}
+          WATCH_STATE_KEY: ${{ secrets.WATCH_STATE_KEY }}
+        run: |
+          if [[ -n "$PAYROLL_ENGINE_TOKEN" ]]; then
+            if [[ "$WATCH_PRIVATE" == true || "$WATCH_STATE_KEY" =~ ^[[:xdigit:]]{64}$ ]]; then
+              echo "configured=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "::warning::Public-repository baselines need a valid WATCH_STATE_KEY before live access can start."
+            fi
+          fi
+
+      - name: Read the payroll tax engine
+        if: steps.access.outputs.configured == 'true'
+        id: engine
+        continue-on-error: true
+        uses: actions/checkout@v5
+        with:
+          repository: ${{ env.ENGINE_REPOSITORY }}
+          token: ${{ secrets.PAYROLL_ENGINE_TOKEN }}
+          path: .payroll-engine
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install capture tools
+        run: |
+          python -m pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Build the source inventory
+        env:
+          ENGINE_CHECKOUT: ${{ steps.engine.outcome }}
+        run: |
+          if [[ "$ENGINE_CHECKOUT" == success ]]; then
+            if [[ "$WATCH_PRIVATE" == true ]]; then
+              branch=watch-history
+              visibility=()
+            else
+              branch=watch-encrypted-history
+              visibility=(--public)
+            fi
+            python scripts/inventory.py --engine .payroll-engine --output inventory.json "${visibility[@]}"
+          else
+            branch=watch-public-starter
+            echo "::warning::Live payroll checkout unavailable. Scanning standalone public agency sources."
+            python scripts/inventory.py --starter --output inventory.json
+          fi
+          echo "WATCH_STATE_BRANCH=$branch" >> "$GITHUB_ENV"
+
+      - name: Restore the last successful captures
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          WATCH_STATE_KEY: ${{ secrets.WATCH_STATE_KEY }}
+        run: bash scripts/state.sh restore
+
+      - name: Capture and compare
+        id: scan
+        env:
+          ENGINE_CHECKOUT: ${{ steps.engine.outcome }}
+          NYSENATE_API_KEY: ${{ secrets.NYSENATE_API_KEY }}
+        run: |
+          engine_args=()
+          if [[ "$ENGINE_CHECKOUT" == success ]]; then
+            engine_args=(--engine .payroll-engine)
+          fi
+          python scripts/watch.py --inventory inventory.json --state .watch-state \
+            --output watch-output --repository "$ENGINE_REPOSITORY" "${engine_args[@]}"
+
+      - name: Publish all changes and failures
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: payroll-source-watch-${{ github.run_id }}-${{ github.run_attempt }}
+          path: watch-output/
+          if-no-files-found: warn
+          retention-days: 90
+
+      - name: Save the capture history
+        if: always() && steps.scan.outcome == 'success'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          WATCH_STATE_KEY: ${{ secrets.WATCH_STATE_KEY }}
+        run: bash scripts/state.sh save
