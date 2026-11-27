@@ -1,14 +1,7 @@
 {
   "checks": [
     {
-      "added_layers": [
-        "assets",
-        "body",
-        "dom",
-        "screenshot",
-        "styles",
-        "wire"
-      ],
+      "added_layers": [],
       "alternate_results": [],
       "alternates": [],
       "captured": [
@@ -22,7 +15,40 @@
       "categories": [
         "local taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/c11aa0dcf6a76aeb82060fdd/body.after.aspx",
+          "after_sha256": "4b8c44261f3648d47606938e971ebad25fd644a5e02043a63bc0b86af9b1bd91",
+          "before": "changes/c11aa0dcf6a76aeb82060fdd/body.before.aspx",
+          "before_sha256": "f8d9f437d36e0da19c0d2dbfbc7bb412325150d3384a7db53f8fed154dad28b6",
+          "diff": "changes/c11aa0dcf6a76aeb82060fdd/body.diff",
+          "part": "body"
+        },
+        {
+          "after": "changes/c11aa0dcf6a76aeb82060fdd/dom.after.html",
+          "after_sha256": "e71ade939150bf9c0f6a8c05715acbe644d5d27ed11f361c74bb3063c94bf9d2",
+          "before": "changes/c11aa0dcf6a76aeb82060fdd/dom.before.html",
+          "before_sha256": "55467599033730f4082c7e6ca381cd1e2347f6eda92f51bc0dbb4595071d35a7",
+          "diff": "changes/c11aa0dcf6a76aeb82060fdd/dom.diff",
+          "part": "dom"
+        },
+        {
+          "after": "changes/c11aa0dcf6a76aeb82060fdd/styles.after.json",
+          "after_sha256": "e9716d5b99137c0645ececb492ab88028e5339e3f01c66ba1049478a100d09ab",
+          "before": "changes/c11aa0dcf6a76aeb82060fdd/styles.before.json",
+          "before_sha256": "f51b83c4994d5f4aadffa326aa7c94a104d4e4926a693e464b317028fa71ad2b",
+          "diff": "changes/c11aa0dcf6a76aeb82060fdd/styles.diff",
+          "part": "styles"
+        },
+        {
+          "after": "changes/c11aa0dcf6a76aeb82060fdd/wire.after.json",
+          "after_sha256": "b634896006ddea8d2ac90135a0f7847d2f2a8d65cf0728a2d31412dee482052e",
+          "before": "changes/c11aa0dcf6a76aeb82060fdd/wire.before.json",
+          "before_sha256": "5e94ceccbe252c40f79c32794ca080b88aa312a1bca5aba37f7f1933614d7e30",
+          "diff": "changes/c11aa0dcf6a76aeb82060fdd/wire.diff",
+          "part": "wire"
+        }
+      ],
       "documents_added": [],
       "documents_removed": [],
       "error": null,
@@ -40,10 +66,7 @@
       ]
     },
     {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
+      "added_layers": [],
       "alternates": [],
       "captured": [
         "body",
@@ -52,23 +75,37 @@
       "categories": [
         "garnishments"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/8dbe7e300404deecd22fae71/body.after.pdf",
+          "after_sha256": "532dcc0a16a0d7ba9f69a0180628eba28359852b8e8f7c9b4fd246f765bde1ba",
+          "before": "changes/8dbe7e300404deecd22fae71/body.before.pdf",
+          "before_sha256": "6116b26a0cff5efe82078dec1060186d540ea8c43f8ffc2c30744c1988cbe6c2",
+          "diff": null,
+          "part": "body"
+        },
+        {
+          "after": "changes/8dbe7e300404deecd22fae71/wire.after.json",
+          "after_sha256": "50d4b3cba927e9c076de4004b158ac80f27b0dca33a78913992baacd5a5e07e9",
+          "before": "changes/8dbe7e300404deecd22fae71/wire.before.json",
+          "before_sha256": "234e496f2ff7492c0f932cbb069b5f9f9388f61085901c3f8f3d24a3cf81716d",
+          "diff": "changes/8dbe7e300404deecd22fae71/wire.diff",
+          "part": "wire"
+        }
+      ],
       "documents_added": [],
       "documents_removed": [],
       "error": null,
       "files": [],
       "kind": "index",
       "recovered": false,
-      "status": "baseline",
+      "status": "changed",
       "title": "HHS state child support income withholding guide",
       "url": "https://ocsp.acf.hhs.gov/irg/irgpdf.pdf?addrClassType=EMP&addrType=EIW&geoType=OGP&groupCode=EMP",
       "warnings": []
     },
     {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
+      "added_layers": [],
       "alternates": [],
       "captured": [
         "body",
@@ -77,7 +114,16 @@
       "categories": [
         "state taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/3a9411b5dec865830fbda543/wire.after.json",
+          "after_sha256": "b03a309bc83fbae5ca4229d68c1f2bc7ab5e4b3daa6ff335a7e4bba4d9500e9a",
+          "before": "changes/3a9411b5dec865830fbda543/wire.before.json",
+          "before_sha256": "630755ac3cd25cddbb952f94961abcb6c5ce80aed86a7a1156397ab66566c01b",
+          "diff": "changes/3a9411b5dec865830fbda543/wire.diff",
+          "part": "wire"
+        }
+      ],
       "discover": false,
       "documents_added": [],
       "documents_removed": [],
@@ -87,15 +133,12 @@
         "https://oui.doleta.gov/unemploy/laws.asp"
       ],
       "recovered": false,
-      "status": "baseline",
+      "status": "changed",
       "url": "https://oui.doleta.gov/dmstree/pl/blue_book.pdf",
       "warnings": []
     },
     {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
+      "added_layers": [],
       "alternates": [],
       "captured": [
         "body",
@@ -104,7 +147,16 @@
       "categories": [
         "state taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/4f02de60627b5193fc85fe9d/wire.after.json",
+          "after_sha256": "4ab55633ef3338d62116d4eff2f537497c172746f944e0e085cfcfd7c9084c24",
+          "before": "changes/4f02de60627b5193fc85fe9d/wire.before.json",
+          "before_sha256": "9dfa25447bca57ccb4e778d06116d9a43cbb5e77bae6a6061a80e3a87c3cdead",
+          "diff": "changes/4f02de60627b5193fc85fe9d/wire.diff",
+          "part": "wire"
+        }
+      ],
       "discover": false,
       "documents_added": [],
       "documents_removed": [],
@@ -114,15 +166,12 @@
         "https://oui.doleta.gov/unemploy/laws.asp"
       ],
       "recovered": false,
-      "status": "baseline",
+      "status": "changed",
       "url": "https://oui.doleta.gov/dmstree/pl/brown_book.pdf",
       "warnings": []
     },
     {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
+      "added_layers": [],
       "alternates": [],
       "captured": [
         "body",
@@ -131,7 +180,16 @@
       "categories": [
         "state taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/a93401237a5a29aae52695e4/wire.after.json",
+          "after_sha256": "387deea822d5e6733965168f73e51a4da53a7b48292eacab3ea5bb85f5721474",
+          "before": "changes/a93401237a5a29aae52695e4/wire.before.json",
+          "before_sha256": "86836946fa33f912a9e9323b0394ba909f99823662172c3a9d0856b99aec0a64",
+          "diff": "changes/a93401237a5a29aae52695e4/wire.diff",
+          "part": "wire"
+        }
+      ],
       "discover": false,
       "documents_added": [],
       "documents_removed": [],
@@ -141,15 +199,12 @@
         "https://oui.doleta.gov/unemploy/laws.asp"
       ],
       "recovered": false,
-      "status": "baseline",
+      "status": "changed",
       "url": "https://oui.doleta.gov/dmstree/pl/orangebookhr14705.pdf",
       "warnings": []
     },
     {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
+      "added_layers": [],
       "alternates": [],
       "captured": [
         "body",
@@ -158,7 +213,16 @@
       "categories": [
         "state taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/bc22e1dcab12b3f4aa69b1de/wire.after.json",
+          "after_sha256": "87e2435dfa96637160768181bdc2d0c44be1358c817e52a9b5c49181a5a54377",
+          "before": "changes/bc22e1dcab12b3f4aa69b1de/wire.before.json",
+          "before_sha256": "e3eff748138da277509bbb15a35d998717a3f0537098591757389b899213743e",
+          "diff": "changes/bc22e1dcab12b3f4aa69b1de/wire.diff",
+          "part": "wire"
+        }
+      ],
       "discover": false,
       "documents_added": [],
       "documents_removed": [],
@@ -168,15 +232,12 @@
         "https://oui.doleta.gov/unemploy/laws.asp"
       ],
       "recovered": false,
-      "status": "baseline",
+      "status": "changed",
       "url": "https://oui.doleta.gov/dmstree/pl/pl_94-566.pdf",
       "warnings": []
     },
     {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
+      "added_layers": [],
       "alternates": [],
       "captured": [
         "body",
@@ -185,7 +246,16 @@
       "categories": [
         "state taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/6ec5f56a8390631add4972e1/wire.after.json",
+          "after_sha256": "b26f52f29e1491e3d1be6023bbf0f3bcac1e43fda2fd7ce78473342be2d1b1aa",
+          "before": "changes/6ec5f56a8390631add4972e1/wire.before.json",
+          "before_sha256": "6571ff580f2a2213f673fa1583cc2313e185647dc1281ffdf035cd19beaf8fab",
+          "diff": "changes/6ec5f56a8390631add4972e1/wire.diff",
+          "part": "wire"
+        }
+      ],
       "discover": false,
       "documents_added": [],
       "documents_removed": [],
@@ -195,7 +265,7 @@
         "https://oui.doleta.gov/unemploy/laws.asp"
       ],
       "recovered": false,
-      "status": "baseline",
+      "status": "changed",
       "url": "https://oui.doleta.gov/unemploy/EB_law_for_web.pdf",
       "warnings": []
     },
@@ -212,9 +282,9 @@
       "changes": [
         {
           "after": "changes/30d1a120a61b85993b547146/wire.after.json",
-          "after_sha256": "ebfe071d9462963f4d5242b265db052ee1b2376af061465c5dc033a171eba572",
+          "after_sha256": "6a6a3bbaaa8af0aa83e66de8a4525d6eecd54aad42225d1af2f489c7d88f767a",
           "before": "changes/30d1a120a61b85993b547146/wire.before.json",
-          "before_sha256": "5f0d323c913de6dbcee2132302321d2684a71d2e5052c521b291c6cbba65cd71",
+          "before_sha256": "ebfe071d9462963f4d5242b265db052ee1b2376af061465c5dc033a171eba572",
           "diff": "changes/30d1a120a61b85993b547146/wire.diff",
           "part": "wire"
         }
@@ -245,9 +315,9 @@
       "changes": [
         {
           "after": "changes/4e12e10ece811ba52a9dbfdc/wire.after.json",
-          "after_sha256": "8e600214e28cb059da36282dff67929d21394161689606599ded1c7c443545c7",
+          "after_sha256": "85ec1716f7511e3e241ffc1e5c80df746c49ab530271d4d726a56d4a7859aaab",
           "before": "changes/4e12e10ece811ba52a9dbfdc/wire.before.json",
-          "before_sha256": "7c43b2e8cc91bf98ef2de4025b07bba91ce3add4a09ae11818467c07df397630",
+          "before_sha256": "8e600214e28cb059da36282dff67929d21394161689606599ded1c7c443545c7",
           "diff": "changes/4e12e10ece811ba52a9dbfdc/wire.diff",
           "part": "wire"
         }
@@ -266,10 +336,7 @@
       "warnings": []
     },
     {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
+      "added_layers": [],
       "alternates": [],
       "captured": [
         "body",
@@ -278,7 +345,16 @@
       "categories": [
         "state taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/812675d40413766f4aba1908/wire.after.json",
+          "after_sha256": "e4d039592fa166056207f2657574705cd75dfb69f2452a48718a53c149d9636b",
+          "before": "changes/812675d40413766f4aba1908/wire.before.json",
+          "before_sha256": "901778dd396aa7e9e456e00df34bf384b444315a3e873debdf90d8b722c49cae",
+          "diff": "changes/812675d40413766f4aba1908/wire.diff",
+          "part": "wire"
+        }
+      ],
       "discover": false,
       "documents_added": [],
       "documents_removed": [],
@@ -288,19 +364,12 @@
         "https://oui.doleta.gov/unemploy/laws.asp"
       ],
       "recovered": false,
-      "status": "baseline",
+      "status": "changed",
       "url": "https://oui.doleta.gov/unemploy/docs/app_form.pdf",
       "warnings": []
     },
     {
-      "added_layers": [
-        "assets",
-        "body",
-        "dom",
-        "screenshot",
-        "styles",
-        "wire"
-      ],
+      "added_layers": [],
       "alternates": [],
       "captured": [
         "assets",
@@ -313,23 +382,37 @@
       "categories": [
         "state taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/4948adb6bcb20c2a313f8f0b/styles.after.json",
+          "after_sha256": "1daa7c4c0d77929c500998fc5987c09a3313249bb438754c08f8e298b9496e34",
+          "before": "changes/4948adb6bcb20c2a313f8f0b/styles.before.json",
+          "before_sha256": "25467acf1db079d397aa1056065d3c98435a1c64c4ab0e207c85b8eaa9a1d9e1",
+          "diff": "changes/4948adb6bcb20c2a313f8f0b/styles.diff",
+          "part": "styles"
+        },
+        {
+          "after": "changes/4948adb6bcb20c2a313f8f0b/wire.after.json",
+          "after_sha256": "aad4755cfabbf49dc8dcca368930ca00b9c7fcf6927f7e16f1da7eaea23b30d7",
+          "before": "changes/4948adb6bcb20c2a313f8f0b/wire.before.json",
+          "before_sha256": "89352f7d2e1bb46c7c5cbb8f468fbcc23833f9f3f6e3bbaedd07ffb9298af3ab",
+          "diff": "changes/4948adb6bcb20c2a313f8f0b/wire.diff",
+          "part": "wire"
+        }
+      ],
       "documents_added": [],
       "documents_removed": [],
       "error": null,
       "files": [],
       "kind": "index",
       "recovered": false,
-      "status": "baseline",
+      "status": "changed",
       "title": "U.S. Department of Labor state unemployment law comparison",
       "url": "https://oui.doleta.gov/unemploy/laws.asp",
       "warnings": []
     },
     {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
+      "added_layers": [],
       "alternates": [],
       "captured": [
         "body",
@@ -338,7 +421,16 @@
       "categories": [
         "state taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/6f73dcc698c5a2db9a5829b2/wire.after.json",
+          "after_sha256": "cd7b0592e975c3005ab02ad213b421ed14bfc954aecd595088fa26244546685a",
+          "before": "changes/6f73dcc698c5a2db9a5829b2/wire.before.json",
+          "before_sha256": "c4ed5ab562672660ce622faf559274461b1d0f53a41b1b07b410932a6c83c886",
+          "diff": "changes/6f73dcc698c5a2db9a5829b2/wire.diff",
+          "part": "wire"
+        }
+      ],
       "discover": false,
       "documents_added": [],
       "documents_removed": [],
@@ -348,15 +440,12 @@
         "https://oui.doleta.gov/unemploy/laws.asp"
       ],
       "recovered": false,
-      "status": "baseline",
+      "status": "changed",
       "url": "https://oui.doleta.gov/unemploy/pdf/agree_us_and_canada.pdf",
       "warnings": []
     },
     {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
+      "added_layers": [],
       "alternates": [],
       "captured": [
         "body",
@@ -365,7 +454,16 @@
       "categories": [
         "state taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/537d7012028e2e24645899f2/wire.after.json",
+          "after_sha256": "466773c5bba91e92b555d071f401168e0fda73d858a7747d51285d613c044d01",
+          "before": "changes/537d7012028e2e24645899f2/wire.before.json",
+          "before_sha256": "9736a35a2bcd5e4c1e1912b53f677d2e4183912efb81215589ab1db5315a4bed",
+          "diff": "changes/537d7012028e2e24645899f2/wire.diff",
+          "part": "wire"
+        }
+      ],
       "discover": false,
       "documents_added": [],
       "documents_removed": [],
@@ -375,15 +473,12 @@
         "https://oui.doleta.gov/unemploy/laws.asp"
       ],
       "recovered": false,
-      "status": "baseline",
+      "status": "changed",
       "url": "https://oui.doleta.gov/unemploy/pdf/chronfedlaws.pdf",
       "warnings": []
     },
     {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
+      "added_layers": [],
       "alternates": [],
       "captured": [
         "body",
@@ -392,7 +487,16 @@
       "categories": [
         "state taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/c5ffb14c2c7859c3897b5f8b/wire.after.json",
+          "after_sha256": "c1faa36f78522a5c66248544c5875d95a499ce7fb39e88893b7219fd096e7702",
+          "before": "changes/c5ffb14c2c7859c3897b5f8b/wire.before.json",
+          "before_sha256": "041c77d316005a7445ace100db8cb7dc3847c36e893448a0a54a28d1991f78b7",
+          "diff": "changes/c5ffb14c2c7859c3897b5f8b/wire.diff",
+          "part": "wire"
+        }
+      ],
       "discover": false,
       "documents_added": [],
       "documents_removed": [],
@@ -402,15 +506,12 @@
         "https://oui.doleta.gov/unemploy/laws.asp"
       ],
       "recovered": false,
-      "status": "baseline",
+      "status": "changed",
       "url": "https://oui.doleta.gov/unemploy/pdf/istate_agree_bene_payment.pdf",
       "warnings": []
     },
     {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
+      "added_layers": [],
       "alternates": [],
       "captured": [
         "body",
@@ -419,7 +520,16 @@
       "categories": [
         "state taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/69b5b774fb5530cc35464237/wire.after.json",
+          "after_sha256": "a56d09c1d25742f271de65c8e2c7ffaf5ffc100df2e00e5c6df058a71e995821",
+          "before": "changes/69b5b774fb5530cc35464237/wire.before.json",
+          "before_sha256": "156dc5c6c3cc587e0fbbc31e6aeee510b3a72a6260c10ea38ecd4a09c6f27541",
+          "diff": "changes/69b5b774fb5530cc35464237/wire.diff",
+          "part": "wire"
+        }
+      ],
       "discover": false,
       "documents_added": [],
       "documents_removed": [],
@@ -429,15 +539,12 @@
         "https://oui.doleta.gov/unemploy/laws.asp"
       ],
       "recovered": false,
-      "status": "baseline",
+      "status": "changed",
       "url": "https://oui.doleta.gov/unemploy/pdf/istate_agree_greatlakes.pdf",
       "warnings": []
     },
     {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
+      "added_layers": [],
       "alternates": [],
       "captured": [
         "body",
@@ -446,7 +553,16 @@
       "categories": [
         "state taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/42e7f06092f4a8428439ce29/wire.after.json",
+          "after_sha256": "aa4c898f58ac9580ce3d84051e8a789dcf0ed1061ff7a5af3897786722750663",
+          "before": "changes/42e7f06092f4a8428439ce29/wire.before.json",
+          "before_sha256": "3395c8ef8e57b44bb6cb5a9868834ae4144bfaa43da5b8e08f7c2ec2669077ab",
+          "diff": "changes/42e7f06092f4a8428439ce29/wire.diff",
+          "part": "wire"
+        }
+      ],
       "discover": false,
       "documents_added": [],
       "documents_removed": [],
@@ -456,15 +572,12 @@
         "https://oui.doleta.gov/unemploy/laws.asp"
       ],
       "recovered": false,
-      "status": "baseline",
+      "status": "changed",
       "url": "https://oui.doleta.gov/unemploy/pdf/istate_agree_maritime.pdf",
       "warnings": []
     },
     {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
+      "added_layers": [],
       "alternates": [],
       "captured": [
         "body",
@@ -473,7 +586,16 @@
       "categories": [
         "state taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/22f332f9d77f16abc540572d/wire.after.json",
+          "after_sha256": "59181b2ee886644fc316202fc453c96b6cf116738efbde79f22bb89a0c8f278b",
+          "before": "changes/22f332f9d77f16abc540572d/wire.before.json",
+          "before_sha256": "14ee1363a8561e6a1e5d6ad4268e22f1d2d5de00fba711a8f15b76505161c4e0",
+          "diff": "changes/22f332f9d77f16abc540572d/wire.diff",
+          "part": "wire"
+        }
+      ],
       "discover": false,
       "documents_added": [],
       "documents_removed": [],
@@ -483,7 +605,7 @@
         "https://oui.doleta.gov/unemploy/laws.asp"
       ],
       "recovered": false,
-      "status": "baseline",
+      "status": "changed",
       "url": "https://oui.doleta.gov/unemploy/pdf/istate_agree_recip_cov.pdf",
       "warnings": []
     },
@@ -500,9 +622,9 @@
       "changes": [
         {
           "after": "changes/d36331ddd8360c96ec5505f5/wire.after.json",
-          "after_sha256": "cca9f25bc2894f625917b910bf0b60918f407b40da129b9de5e725e4d908e2b9",
+          "after_sha256": "81b33d6ab429110db199af250e9bee6dad1f62e7b468ce182ff9717bc6985c11",
           "before": "changes/d36331ddd8360c96ec5505f5/wire.before.json",
-          "before_sha256": "a6c59c630db6897bacb622865c926863b5ef05c41714633eb42bd99707d7b2a1",
+          "before_sha256": "cca9f25bc2894f625917b910bf0b60918f407b40da129b9de5e725e4d908e2b9",
           "diff": "changes/d36331ddd8360c96ec5505f5/wire.diff",
           "part": "wire"
         }
@@ -522,10 +644,7 @@
       "warnings": []
     },
     {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
+      "added_layers": [],
       "alternates": [],
       "captured": [
         "body",
@@ -534,7 +653,16 @@
       "categories": [
         "state taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/617e97723abd12bcd3f5b8c6/wire.after.json",
+          "after_sha256": "824b3bcd2d1bdcb557925047b75f3d01a3e60da4728dc4bf0794db379f1e4163",
+          "before": "changes/617e97723abd12bcd3f5b8c6/wire.before.json",
+          "before_sha256": "b967d5dab518d51166f0ea2892098f64d213bb02a51589ac27390719c335f19b",
+          "diff": "changes/617e97723abd12bcd3f5b8c6/wire.diff",
+          "part": "wire"
+        }
+      ],
       "discover": false,
       "documents_added": [],
       "documents_removed": [],
@@ -544,7 +672,7 @@
         "https://oui.doleta.gov/unemploy/laws.asp"
       ],
       "recovered": false,
-      "status": "baseline",
+      "status": "changed",
       "url": "https://oui.doleta.gov/unemploy/pdf/section301info.pdf",
       "warnings": []
     },
@@ -565,17 +693,17 @@
       "changes": [
         {
           "after": "changes/3044181771e0336d2808e052/styles.after.json",
-          "after_sha256": "696c9311cd8f19d8dbde2fc9c71ddeb60e4b0a755a86d34cafb2f80a2600c9a6",
+          "after_sha256": "6d423aff3a378a54d713fb28d0b22889b85996343996ab27bcfcbde29c3318ca",
           "before": "changes/3044181771e0336d2808e052/styles.before.json",
-          "before_sha256": "0d239b540b831761fdb00d88d26d5f88ae36a5f64d7bdde11531b94e19a54d08",
+          "before_sha256": "696c9311cd8f19d8dbde2fc9c71ddeb60e4b0a755a86d34cafb2f80a2600c9a6",
           "diff": "changes/3044181771e0336d2808e052/styles.diff",
           "part": "styles"
         },
         {
           "after": "changes/3044181771e0336d2808e052/wire.after.json",
-          "after_sha256": "886978c749215c065ce0bf66d8e374afb25232b5cfd53b46658a733dca182761",
+          "after_sha256": "7d56d840ae387328e69e861e2c9dff961d8bde33d0d47c832cb0ed7261a557e9",
           "before": "changes/3044181771e0336d2808e052/wire.before.json",
-          "before_sha256": "29c6a92bdd2aaaadafa90e4678115d3c47d4e14fba700483de659b8cc3c4b179",
+          "before_sha256": "886978c749215c065ce0bf66d8e374afb25232b5cfd53b46658a733dca182761",
           "diff": "changes/3044181771e0336d2808e052/wire.diff",
           "part": "wire"
         }
@@ -614,10 +742,7 @@
       ]
     },
     {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
+      "added_layers": [],
       "alternates": [],
       "captured": [
         "body",
@@ -626,7 +751,16 @@
       "categories": [
         "local taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/498b807614a10132339a5d67/wire.after.json",
+          "after_sha256": "a9e590c447bb3b88a560ca12962328b7e1fbf00f052dcb8c9525432318896e83",
+          "before": "changes/498b807614a10132339a5d67/wire.before.json",
+          "before_sha256": "1a16ea0a52f536c3fc1a5306100dfb1633cfaef56115b017b55f15a50989c6b7",
+          "diff": "changes/498b807614a10132339a5d67/wire.diff",
+          "part": "wire"
+        }
+      ],
       "discover": false,
       "documents_added": [],
       "documents_removed": [],
@@ -636,15 +770,12 @@
         "https://web.sos.ky.gov/occupationaltax/"
       ],
       "recovered": false,
-      "status": "baseline",
+      "status": "changed",
       "url": "https://web.sos.ky.gov/Forms/OccupationalTax/Form OL-S Single District.pdf",
       "warnings": []
     },
     {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
+      "added_layers": [],
       "alternates": [],
       "captured": [
         "body",
@@ -653,7 +784,16 @@
       "categories": [
         "local taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/0ecb7726aae4bee5b21ebdd1/wire.after.json",
+          "after_sha256": "bc1e43d3dd67b69c194060014d44f0912776b863782c8415d70aa89e431d1195",
+          "before": "changes/0ecb7726aae4bee5b21ebdd1/wire.before.json",
+          "before_sha256": "19a50d1ae1c347df1733a40d256bb4faf6c298b7e3194b60e2d3289a62428482",
+          "diff": "changes/0ecb7726aae4bee5b21ebdd1/wire.diff",
+          "part": "wire"
+        }
+      ],
       "discover": false,
       "documents_added": [],
       "documents_removed": [],
@@ -663,15 +803,12 @@
         "https://web.sos.ky.gov/occupationaltax/"
       ],
       "recovered": false,
-      "status": "baseline",
+      "status": "changed",
       "url": "https://web.sos.ky.gov/Forms/OccupationalTax/OL-D Dual District.pdf",
       "warnings": []
     },
     {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
+      "added_layers": [],
       "alternates": [],
       "captured": [
         "body",
@@ -680,7 +817,16 @@
       "categories": [
         "local taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/742167578d5ede90114b758d/wire.after.json",
+          "after_sha256": "1ee80ba5fc1113a18599f2c0fb79ea098697deddbe8f73813b7ecd5ed56d9871",
+          "before": "changes/742167578d5ede90114b758d/wire.before.json",
+          "before_sha256": "9b370e4790ab6fc11014216b325b524dc17649623d4556924ca82bf6d924c1f2",
+          "diff": "changes/742167578d5ede90114b758d/wire.diff",
+          "part": "wire"
+        }
+      ],
       "discover": false,
       "documents_added": [],
       "documents_removed": [],
@@ -690,15 +836,12 @@
         "https://web.sos.ky.gov/occupationaltax/"
       ],
       "recovered": false,
-      "status": "baseline",
+      "status": "changed",
       "url": "https://web.sos.ky.gov/Forms/OccupationalTax/OL-D Instructions.pdf",
       "warnings": []
     },
     {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
+      "added_layers": [],
       "alternates": [],
       "captured": [
         "body",
@@ -707,7 +850,16 @@
       "categories": [
         "local taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/ef395ada8e8f69b49cb5afa9/wire.after.json",
+          "after_sha256": "166bf2bfc170da6b5e2d48b186a6f84af5ce71c1da546c606476a4e945612b27",
+          "before": "changes/ef395ada8e8f69b49cb5afa9/wire.before.json",
+          "before_sha256": "0edc5d11022eb776d112c9643d208b996fee4ed68c4ac1d99d1d5524f78d9ff5",
+          "diff": "changes/ef395ada8e8f69b49cb5afa9/wire.diff",
+          "part": "wire"
+        }
+      ],
       "discover": false,
       "documents_added": [],
       "documents_removed": [],
@@ -717,19 +869,12 @@
         "https://web.sos.ky.gov/occupationaltax/"
       ],
       "recovered": false,
-      "status": "baseline",
+      "status": "changed",
       "url": "https://web.sos.ky.gov/Forms/OccupationalTax/OL-S Single Tax District Instructions.docx",
       "warnings": []
     },
     {
-      "added_layers": [
-        "assets",
-        "body",
-        "dom",
-        "screenshot",
-        "styles",
-        "wire"
-      ],
+      "added_layers": [],
       "alternate_results": [],
       "alternates": [],
       "captured": [
@@ -743,7 +888,24 @@
       "categories": [
         "local taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/75aecadee6d1386be6aca05a/styles.after.json",
+          "after_sha256": "7bdc1316bd07d060a166b557a94a0edd835ce6890867444dfa1f7aae8c04ee96",
+          "before": "changes/75aecadee6d1386be6aca05a/styles.before.json",
+          "before_sha256": "d617467d748e0d1c078269a26507dcbafd1a44ad8374afece3e588b06cb1fc8c",
+          "diff": "changes/75aecadee6d1386be6aca05a/styles.diff",
+          "part": "styles"
+        },
+        {
+          "after": "changes/75aecadee6d1386be6aca05a/wire.after.json",
+          "after_sha256": "bbea16e124cc3e10c9b4b80394f7653cedaba5593d4aa536f0bd32483933a9ef",
+          "before": "changes/75aecadee6d1386be6aca05a/wire.before.json",
+          "before_sha256": "762517879a3c23ee61aa5deab7f82a608cc45df4e50aa76c8d0dd3deb327c6d7",
+          "diff": "changes/75aecadee6d1386be6aca05a/wire.diff",
+          "part": "wire"
+        }
+      ],
       "documents_added": [],
       "documents_removed": [],
       "error": null,
@@ -759,12 +921,12 @@
         "resource HTTP 404: https://web.sos.ky.gov/sos/images/iconize/icon_externalLink.gif",
         "resource HTTP 404: https://web.sos.ky.gov/sos/images/iconize/icon_pdf.gif",
         "resource HTTP 404: https://web.sos.ky.gov/sos/styles/ki.css.overrides.css",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-KBNZKY6482&gtm=45je6bh1v9133099614za200zd9133099614xf1&_p=1795822360959&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=1664379442.1795822361&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=2&tag_exp=115616986~115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034~124411063&sid=1795822361&sct=1&seg=0&dl=https%3A%2F%2Fweb.sos.ky.gov%2Foccupationaltax%2F&dt=Kentucky%3A%20Secretary%20of%20State%20-%20Fast%20Track%20Annual%20Elections&en=scroll&epn.percent_scrolled=90&_et=34&tfd=5416 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-KBNZKY6482&gtm=45je6bh1v9133099614za208zd9133099614xf1&_p=1795822360959&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1664379442.1795822361&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034~124411063&sid=1795822361&sct=1&seg=0&dl=https%3A%2F%2Fweb.sos.ky.gov%2Foccupationaltax%2F&dt=Kentucky%3A%20Secretary%20of%20State%20-%20Fast%20Track%20Annual%20Elections&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=375 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-KBNZKY6482&gtm=45je6bh1v9133099614za200zd9133099614xf1&_p=1795822515023&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=516880356.1795822515&frm=0&ngs=1&pscdl=noapi&rcb=10&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=2&tag_exp=115616985~115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822515&sct=1&seg=0&dl=https%3A%2F%2Fweb.sos.ky.gov%2Foccupationaltax%2F&dt=Kentucky%3A%20Secretary%20of%20State%20-%20Fast%20Track%20Annual%20Elections&en=scroll&epn.percent_scrolled=90&_et=76&tfd=5592 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-KBNZKY6482&gtm=45je6bh1v9133099614za208zd9133099614xf1&_p=1795822515023&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=516880356.1795822515&frm=0&ngs=1&pscdl=noapi&rcb=10&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822515&sct=1&seg=0&dl=https%3A%2F%2Fweb.sos.ky.gov%2Foccupationaltax%2F&dt=Kentucky%3A%20Secretary%20of%20State%20-%20Fast%20Track%20Annual%20Elections&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=512 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
         "resource request failed: https://web.sos.ky.gov/occupationaltax/land.css (net::ERR_ABORTED)",
         "resource request failed: https://web.sos.ky.gov/sos/styles/ki.css.overrides.css (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-KBNZKY6482&gtm=45je6bh1v9133099614za200zd9133099614xf1&_p=1795822360959&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=1664379442.1795822361&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=2&tag_exp=115616986~115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034~124411063&sid=1795822361&sct=1&seg=0&dl=https%3A%2F%2Fweb.sos.ky.gov%2Foccupationaltax%2F&dt=Kentucky%3A%20Secretary%20of%20State%20-%20Fast%20Track%20Annual%20Elections&en=scroll&epn.percent_scrolled=90&_et=34&tfd=5416 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-KBNZKY6482&gtm=45je6bh1v9133099614za208zd9133099614xf1&_p=1795822360959&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1664379442.1795822361&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034~124411063&sid=1795822361&sct=1&seg=0&dl=https%3A%2F%2Fweb.sos.ky.gov%2Foccupationaltax%2F&dt=Kentucky%3A%20Secretary%20of%20State%20-%20Fast%20Track%20Annual%20Elections&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=375 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-KBNZKY6482&gtm=45je6bh1v9133099614za200zd9133099614xf1&_p=1795822515023&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=516880356.1795822515&frm=0&ngs=1&pscdl=noapi&rcb=10&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=2&tag_exp=115616985~115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822515&sct=1&seg=0&dl=https%3A%2F%2Fweb.sos.ky.gov%2Foccupationaltax%2F&dt=Kentucky%3A%20Secretary%20of%20State%20-%20Fast%20Track%20Annual%20Elections&en=scroll&epn.percent_scrolled=90&_et=76&tfd=5592 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-KBNZKY6482&gtm=45je6bh1v9133099614za208zd9133099614xf1&_p=1795822515023&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=516880356.1795822515&frm=0&ngs=1&pscdl=noapi&rcb=10&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822515&sct=1&seg=0&dl=https%3A%2F%2Fweb.sos.ky.gov%2Foccupationaltax%2F&dt=Kentucky%3A%20Secretary%20of%20State%20-%20Fast%20Track%20Annual%20Elections&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=512 (net::ERR_ABORTED)",
         "resource request failed: https://www.sos.ky.gov/Style%20Library/agency.js (net::ERR_BLOCKED_BY_ORB)"
       ]
     },
@@ -786,41 +948,41 @@
       "changes": [
         {
           "after": "changes/e844289d5ba53ff94eda5dc5/body.after.bin",
-          "after_sha256": "e7425965a3c01bd2a44451a2a95a8b4baa2dbaa6cf3b085d8069ebfc2368e40b",
+          "after_sha256": "9301bf31a41ab5ca601862fc309f7d0ceeac283015ed02180bd758994d99706f",
           "before": "changes/e844289d5ba53ff94eda5dc5/body.before.bin",
-          "before_sha256": "8a95ad6aa8b4549fadfa2a56ab1d343f332f720c490b82618e7576433e1c8c1b",
+          "before_sha256": "e7425965a3c01bd2a44451a2a95a8b4baa2dbaa6cf3b085d8069ebfc2368e40b",
           "diff": "changes/e844289d5ba53ff94eda5dc5/body.diff",
           "part": "body"
         },
         {
           "after": "changes/e844289d5ba53ff94eda5dc5/dom.after.html",
-          "after_sha256": "cc8b5d59b6c50ea57122595ba9228c32e20582268ae1664bcf17957674aad9e7",
+          "after_sha256": "0eb51955595d272b68cea1c28dd0d3e89d5a33fbdc6aad6000ef3999c130ad15",
           "before": "changes/e844289d5ba53ff94eda5dc5/dom.before.html",
-          "before_sha256": "84df1dc0593d2bae08ab8d837a6a2302adb858ad0ff39d23411d5dc8062bce2d",
+          "before_sha256": "cc8b5d59b6c50ea57122595ba9228c32e20582268ae1664bcf17957674aad9e7",
           "diff": "changes/e844289d5ba53ff94eda5dc5/dom.diff",
           "part": "dom"
         },
         {
           "after": "changes/e844289d5ba53ff94eda5dc5/styles.after.json",
-          "after_sha256": "fabf70aae78913b9cdbbf9d6af1ba5710ec28f8750a2d55b2ca64e753c5f558a",
+          "after_sha256": "f207a61b335f758dc84055cb444f03ef8ead0a0ddd0199e3774410f703b5fc9e",
           "before": "changes/e844289d5ba53ff94eda5dc5/styles.before.json",
-          "before_sha256": "d7358b1905ec1873ec4fef7c380eebcafe893ed63e1021eaa2aa387194db1af1",
+          "before_sha256": "fabf70aae78913b9cdbbf9d6af1ba5710ec28f8750a2d55b2ca64e753c5f558a",
           "diff": "changes/e844289d5ba53ff94eda5dc5/styles.diff",
           "part": "styles"
         },
         {
           "after": "changes/e844289d5ba53ff94eda5dc5/assets.after.json",
-          "after_sha256": "890744cdac92108156e22de02da891b3d5f5de5bb54088e194808f7363088b81",
+          "after_sha256": "87b9a1ab0911484857f0fd4687c4011bbe7d470e6e7536130c3343b1bbc4d51d",
           "before": "changes/e844289d5ba53ff94eda5dc5/assets.before.json",
-          "before_sha256": "e147ee80e5683bf78d0d27dbac175cf62c04888d44197ee100d267740b77c812",
+          "before_sha256": "890744cdac92108156e22de02da891b3d5f5de5bb54088e194808f7363088b81",
           "diff": "changes/e844289d5ba53ff94eda5dc5/assets.diff",
           "part": "assets"
         },
         {
           "after": "changes/e844289d5ba53ff94eda5dc5/wire.after.json",
-          "after_sha256": "47ac312fe217329cd70491e23f107fa6a54ebb9b8d4736bd31ca6ca2865d8db4",
+          "after_sha256": "b18d19027de843815dad36ef5197ff161c6823fe54cd7767c8f02d391d964e68",
           "before": "changes/e844289d5ba53ff94eda5dc5/wire.before.json",
-          "before_sha256": "a52b1e592a8244f924aff10e42d85396da608794cd560c77808835536db0a4a7",
+          "before_sha256": "47ac312fe217329cd70491e23f107fa6a54ebb9b8d4736bd31ca6ca2865d8db4",
           "diff": "changes/e844289d5ba53ff94eda5dc5/wire.diff",
           "part": "wire"
         }
@@ -835,20 +997,20 @@
       "title": "U.S. Department of Labor CCPA wage garnishment limits",
       "url": "https://www.dol.gov/agencies/whd/fact-sheets/30-cppa",
       "warnings": [
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-8D6G2LK2BW&gtm=45je6bh1v881180973za20ozb6481133zd6481133xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938468~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=3657 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1v894779627za20ozb832164468zd832164468xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=8&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4300 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zd9131934939xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~119793973~120213116~120385423~120469145~120469153~121246026~121246034~123785234&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795822359&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=3529 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-HZ8Y6WJF2K&gtm=45je6bh1v898460108za20ozb6481133zd6481133xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=3855 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1v894779505za20ozb832164468zd832164468xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822360&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4596 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-P7V59WHBJK&gtm=45je6bh1v899266418za20ozb6481133zd6481133xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938468~120213116~120385423~120469145~120469153~121246026~121246034~123785234&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4066 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-8D6G2LK2BW&gtm=45je6bh1v881180973za20ozb6481133zd6481133xf1&_p=1795822511998&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=643245268.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=18&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385422~120469145~120469153~121246026~121246034~123785232&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4320 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1v894779627za20ozb832164468zd832164468xf1&_p=1795822511998&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=643245268.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938468~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=5033 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zd9131934939xf1&_p=1795822511998&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=643245268.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=15&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795822512&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=4173 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-HZ8Y6WJF2K&gtm=45je6bh1v898460108za20ozb6481133zd6481133xf1&_p=1795822511998&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=643245268.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=17&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4660 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1v894779505za20ozb832164468zd832164468xf1&_p=1795822511998&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=643245268.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=2&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4847 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-P7V59WHBJK&gtm=45je6bh1v899266418za20ozb6481133zd6481133xf1&_p=1795822511998&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=643245268.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4501 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
         "resource request failed: https://script.crazyegg.com/pages/scripts/0074/6572.js (net::ERR_BLOCKED_BY_ORB)",
         "resource request failed: https://script.crazyegg.com/pages/scripts/0119/2371.js (net::ERR_BLOCKED_BY_ORB)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-8D6G2LK2BW&gtm=45je6bh1v881180973za20ozb6481133zd6481133xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938468~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=3657 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1v894779627za20ozb832164468zd832164468xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=8&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4300 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zd9131934939xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~119793973~120213116~120385423~120469145~120469153~121246026~121246034~123785234&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795822359&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=3529 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-HZ8Y6WJF2K&gtm=45je6bh1v898460108za20ozb6481133zd6481133xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=3855 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1v894779505za20ozb832164468zd832164468xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822360&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4596 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-P7V59WHBJK&gtm=45je6bh1v899266418za20ozb6481133zd6481133xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938468~120213116~120385423~120469145~120469153~121246026~121246034~123785234&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4066 (net::ERR_ABORTED)"
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-8D6G2LK2BW&gtm=45je6bh1v881180973za20ozb6481133zd6481133xf1&_p=1795822511998&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=643245268.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=18&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385422~120469145~120469153~121246026~121246034~123785232&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4320 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1v894779627za20ozb832164468zd832164468xf1&_p=1795822511998&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=643245268.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938468~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=5033 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zd9131934939xf1&_p=1795822511998&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=643245268.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=15&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795822512&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=4173 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-HZ8Y6WJF2K&gtm=45je6bh1v898460108za20ozb6481133zd6481133xf1&_p=1795822511998&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=643245268.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=17&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4660 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1v894779505za20ozb832164468zd832164468xf1&_p=1795822511998&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=643245268.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=2&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4847 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-P7V59WHBJK&gtm=45je6bh1v899266418za20ozb6481133zd6481133xf1&_p=1795822511998&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=643245268.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4501 (net::ERR_ABORTED)"
       ]
     },
     {
@@ -869,41 +1031,41 @@
       "changes": [
         {
           "after": "changes/4c054bf0da7a990c87911ea7/body.after.bin",
-          "after_sha256": "866a4ef282044b7e555fc749d3a80ef4ab431bba20aeaca953849df0e2bb5631",
+          "after_sha256": "0326ce5306ed0b9874a975bebbf7e8e17450959fbbfdca1edda91ce4dfd19576",
           "before": "changes/4c054bf0da7a990c87911ea7/body.before.bin",
-          "before_sha256": "33250e99b207373072ca704fbd29e8e78d7ca0d81bedbe5e14970754d3aafa44",
+          "before_sha256": "866a4ef282044b7e555fc749d3a80ef4ab431bba20aeaca953849df0e2bb5631",
           "diff": "changes/4c054bf0da7a990c87911ea7/body.diff",
           "part": "body"
         },
         {
           "after": "changes/4c054bf0da7a990c87911ea7/dom.after.html",
-          "after_sha256": "21d915f6ec9195911edd1f4f77a8a1b6fecda76cbbb88eabc55b55daebaf3d36",
+          "after_sha256": "b81b1e05cd6cc0d8c0dca0f151cce0a2c1f4d849430e6bf85008fc2916444816",
           "before": "changes/4c054bf0da7a990c87911ea7/dom.before.html",
-          "before_sha256": "00940aad724b387f40c3a7d4fb26172405e6cf797c5927fa70f1c841006b0543",
+          "before_sha256": "21d915f6ec9195911edd1f4f77a8a1b6fecda76cbbb88eabc55b55daebaf3d36",
           "diff": "changes/4c054bf0da7a990c87911ea7/dom.diff",
           "part": "dom"
         },
         {
           "after": "changes/4c054bf0da7a990c87911ea7/styles.after.json",
-          "after_sha256": "011df6497a91ebe194192f59030c0a595af77dac32209ff6d1e3464430c4a6c1",
+          "after_sha256": "9dab9c48327f936a68e061429891afb6cd4254f693e7ccbca65895883975b8fa",
           "before": "changes/4c054bf0da7a990c87911ea7/styles.before.json",
-          "before_sha256": "71d2c1a1c1e58e49685741604fab508af43ce04c32b39194a6546233789b779a",
+          "before_sha256": "011df6497a91ebe194192f59030c0a595af77dac32209ff6d1e3464430c4a6c1",
           "diff": "changes/4c054bf0da7a990c87911ea7/styles.diff",
           "part": "styles"
         },
         {
           "after": "changes/4c054bf0da7a990c87911ea7/assets.after.json",
-          "after_sha256": "3d7b70cc71318e5a6d01e1fcd0a639c3bfb5b85e158acc37fed739b5977f4dfc",
+          "after_sha256": "4868454ef9ddfec76001136830b22fd3fa261958e27ef96f660513c5fb1dd586",
           "before": "changes/4c054bf0da7a990c87911ea7/assets.before.json",
-          "before_sha256": "487016e2b11e5d14d8bc96d1e5d47df93e989ce7c4e306c6e7859de47bdf2507",
+          "before_sha256": "3d7b70cc71318e5a6d01e1fcd0a639c3bfb5b85e158acc37fed739b5977f4dfc",
           "diff": "changes/4c054bf0da7a990c87911ea7/assets.diff",
           "part": "assets"
         },
         {
           "after": "changes/4c054bf0da7a990c87911ea7/wire.after.json",
-          "after_sha256": "fd8d9bec804a976bb5b8e18228ae6cc55441c701eaef6c0e62800e9c06e70d67",
+          "after_sha256": "c17106b18ed8f7f2834e768d84f3286e6885a6df4fff1cbe891fc710d0d36a23",
           "before": "changes/4c054bf0da7a990c87911ea7/wire.before.json",
-          "before_sha256": "0f479b22d6b2c0f084ff1209b97a3899ad99bfb4cc7568218f9a107484b3d243",
+          "before_sha256": "fd8d9bec804a976bb5b8e18228ae6cc55441c701eaef6c0e62800e9c06e70d67",
           "diff": "changes/4c054bf0da7a990c87911ea7/wire.diff",
           "part": "wire"
         }
@@ -918,20 +1080,14 @@
       "title": "U.S. Department of Labor federal minimum wage",
       "url": "https://www.dol.gov/agencies/whd/minimum-wage",
       "warnings": [
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-8D6G2LK2BW&gtm=45je6bh1v881180973za20ozb6481133zd6481133xf1&_p=1795822358517&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034~123785233&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4024 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1v894779627za20ozb832164468zd832164468xf1&_p=1795822358517&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822360&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4819 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zd9131934939xf1&_p=1795822355715&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=6&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795822357&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=2161 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-HZ8Y6WJF2K&gtm=45je6bh1v898460108za20ozb6481133zd6481133xf1&_p=1795822358517&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4177 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1v894779505za20ozb832164468zd832164468xf1&_p=1795822358517&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=13&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123785232&sid=1795822360&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4670 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-P7V59WHBJK&gtm=45je6bh1v899266418za20ozb6481133zd6481133xf1&_p=1795822358517&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=2&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4326 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1v894779627za20ozb832164468zd832164468xf1&_p=1795822512210&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=425290057.1795822512&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4807 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zb6481133zd6481133xf1&_p=1795822508990&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=425290057.1795822512&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123785234&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795822512&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=3292 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1v894779505za20ozb832164468zd832164468xf1&_p=1795822512210&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=425290057.1795822512&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938469~120213116~120385422~120469145~120469153~121246026~121246034~123785232&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4979 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
         "resource request failed: https://script.crazyegg.com/pages/scripts/0074/6572.js (net::ERR_BLOCKED_BY_ORB)",
         "resource request failed: https://script.crazyegg.com/pages/scripts/0119/2371.js (net::ERR_BLOCKED_BY_ORB)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-8D6G2LK2BW&gtm=45je6bh1v881180973za20ozb6481133zd6481133xf1&_p=1795822358517&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034~123785233&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4024 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1v894779627za20ozb832164468zd832164468xf1&_p=1795822358517&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822360&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4819 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zd9131934939xf1&_p=1795822355715&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=6&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795822357&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=2161 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-HZ8Y6WJF2K&gtm=45je6bh1v898460108za20ozb6481133zd6481133xf1&_p=1795822358517&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4177 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1v894779505za20ozb832164468zd832164468xf1&_p=1795822358517&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=13&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123785232&sid=1795822360&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4670 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-P7V59WHBJK&gtm=45je6bh1v899266418za20ozb6481133zd6481133xf1&_p=1795822358517&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=2&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4326 (net::ERR_ABORTED)"
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1v894779627za20ozb832164468zd832164468xf1&_p=1795822512210&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=425290057.1795822512&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4807 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zb6481133zd6481133xf1&_p=1795822508990&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=425290057.1795822512&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123785234&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795822512&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=3292 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1v894779505za20ozb832164468zd832164468xf1&_p=1795822512210&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=425290057.1795822512&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938469~120213116~120385422~120469145~120469153~121246026~121246034~123785232&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4979 (net::ERR_ABORTED)"
       ]
     },
     {
@@ -952,41 +1108,41 @@
       "changes": [
         {
           "after": "changes/7c2bbc5c19ed4e3e516970ef/body.after.bin",
-          "after_sha256": "2b1cb61b3882040d7a85852aa2df962c0fdd7cc5db3e3379f61d81404c454c7f",
+          "after_sha256": "ede1c15a76db95565ff67bc877d3ee7781e01d474976329c5cbc99501cb5e35d",
           "before": "changes/7c2bbc5c19ed4e3e516970ef/body.before.bin",
-          "before_sha256": "928cc6812ef4111859466aa56935ada76062873d9f37685d5b4906275ed6a1cb",
+          "before_sha256": "2b1cb61b3882040d7a85852aa2df962c0fdd7cc5db3e3379f61d81404c454c7f",
           "diff": "changes/7c2bbc5c19ed4e3e516970ef/body.diff",
           "part": "body"
         },
         {
           "after": "changes/7c2bbc5c19ed4e3e516970ef/dom.after.html",
-          "after_sha256": "67ca69344094df1b96849fd4e1cce553e8e9d520731e331b75a4e06cf7927d5f",
+          "after_sha256": "165346b387fceb89f4db367470e03bf0263656c11f308e8270fc7cc736066a4d",
           "before": "changes/7c2bbc5c19ed4e3e516970ef/dom.before.html",
-          "before_sha256": "0de4fbe3ce33974138a716151f14238d4b70a6a497c6c638ce4445b55622b8da",
+          "before_sha256": "67ca69344094df1b96849fd4e1cce553e8e9d520731e331b75a4e06cf7927d5f",
           "diff": "changes/7c2bbc5c19ed4e3e516970ef/dom.diff",
           "part": "dom"
         },
         {
           "after": "changes/7c2bbc5c19ed4e3e516970ef/styles.after.json",
-          "after_sha256": "342374d333e8c20ec31865867e18b0bb9b8b9fa6c8c30c8c891c0e1a39879420",
+          "after_sha256": "87bcd4d0b04f1b346f941ace61c56511e6cd8818f5d3b6eb721add114ebfaa1c",
           "before": "changes/7c2bbc5c19ed4e3e516970ef/styles.before.json",
-          "before_sha256": "fcb8fae2e2cbd1acd246ebdae12d471d9c2a897de6fcdae4b59b1b5b1d8941ec",
+          "before_sha256": "342374d333e8c20ec31865867e18b0bb9b8b9fa6c8c30c8c891c0e1a39879420",
           "diff": "changes/7c2bbc5c19ed4e3e516970ef/styles.diff",
           "part": "styles"
         },
         {
           "after": "changes/7c2bbc5c19ed4e3e516970ef/assets.after.json",
-          "after_sha256": "34c1075c1479124563543f7a295cb12cd6a03fe31575423828368c063dbe304c",
+          "after_sha256": "21995733191dae6b96ea619bccf9885cb7245b973fb050030064a688d5e3ade3",
           "before": "changes/7c2bbc5c19ed4e3e516970ef/assets.before.json",
-          "before_sha256": "a7bb1bc8ad4768694999b1c5b2430eefef0fb44adf520e6609852424a7de584b",
+          "before_sha256": "34c1075c1479124563543f7a295cb12cd6a03fe31575423828368c063dbe304c",
           "diff": "changes/7c2bbc5c19ed4e3e516970ef/assets.diff",
           "part": "assets"
         },
         {
           "after": "changes/7c2bbc5c19ed4e3e516970ef/wire.after.json",
-          "after_sha256": "0a44644c9ea4da859f7e8f067fcbd153c07a160148130723e2d8780b24457f73",
+          "after_sha256": "0e94b41c2724b1242a51bea93e1dfbde928e8ca03bb4a7948e698447be394d6f",
           "before": "changes/7c2bbc5c19ed4e3e516970ef/wire.before.json",
-          "before_sha256": "ff9af8e88d9c413dc1a14b0c5c5d47498de51f838d5b2e3e1cac370269e077f5",
+          "before_sha256": "0a44644c9ea4da859f7e8f067fcbd153c07a160148130723e2d8780b24457f73",
           "diff": "changes/7c2bbc5c19ed4e3e516970ef/wire.diff",
           "part": "wire"
         }
@@ -1001,14 +1157,20 @@
       "title": "U.S. Department of Labor minimum wage by state",
       "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
       "warnings": [
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1v894779627za20ozb832164468zd832164468xf1&_p=1795822358205&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=972403258.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=9&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385422~120469145~120469153~121246026~121246034~123785234&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4161 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zd9131934939xf1&_p=1795822355716&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=972403258.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123785233&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795822358&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=2693 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1v894779505za20ozb832164468zd832164468xf1&_p=1795822358205&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=972403258.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938469~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4356 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-8D6G2LK2BW&gtm=45je6bh1v881180973za20ozb6481133zd6481133xf1&_p=1795822511945&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1381954947.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4469 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1v894779627za20ozb832164468zd832164468xf1&_p=1795822511945&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1381954947.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4943 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1h1v9131934939za208zd9131934939xf1&_p=1795822511945&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1381954947.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~118012009~120213116~120385423~120469145~120469153~121246026~121246034~123785233&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795822513&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=4276 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-HZ8Y6WJF2K&gtm=45je6bh1v898460108za20ozb6481133zd6481133xf1&_p=1795822511945&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1381954947.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=2&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4782 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1v894779505za20ozb832164468zd832164468xf1&_p=1795822511945&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1381954947.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=7&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034~123785233&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=5111 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-P7V59WHBJK&gtm=45je6bh1v899266418za20ozb6481133zd6481133xf1&_p=1795822511945&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1381954947.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4618 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
         "resource request failed: https://script.crazyegg.com/pages/scripts/0074/6572.js (net::ERR_BLOCKED_BY_ORB)",
         "resource request failed: https://script.crazyegg.com/pages/scripts/0119/2371.js (net::ERR_BLOCKED_BY_ORB)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1v894779627za20ozb832164468zd832164468xf1&_p=1795822358205&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=972403258.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=9&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385422~120469145~120469153~121246026~121246034~123785234&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4161 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zd9131934939xf1&_p=1795822355716&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=972403258.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123785233&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795822358&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=2693 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1v894779505za20ozb832164468zd832164468xf1&_p=1795822358205&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=972403258.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938469~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4356 (net::ERR_ABORTED)"
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-8D6G2LK2BW&gtm=45je6bh1v881180973za20ozb6481133zd6481133xf1&_p=1795822511945&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1381954947.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4469 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1v894779627za20ozb832164468zd832164468xf1&_p=1795822511945&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1381954947.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4943 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1h1v9131934939za208zd9131934939xf1&_p=1795822511945&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1381954947.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~118012009~120213116~120385423~120469145~120469153~121246026~121246034~123785233&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795822513&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=4276 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-HZ8Y6WJF2K&gtm=45je6bh1v898460108za20ozb6481133zd6481133xf1&_p=1795822511945&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1381954947.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=2&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4782 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1v894779505za20ozb832164468zd832164468xf1&_p=1795822511945&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1381954947.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=7&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034~123785233&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=5111 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-P7V59WHBJK&gtm=45je6bh1v899266418za20ozb6481133zd6481133xf1&_p=1795822511945&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1381954947.1795822513&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795822513&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4618 (net::ERR_ABORTED)"
       ]
     },
     {
@@ -1396,10 +1558,7 @@
       ]
     },
     {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
+      "added_layers": [],
       "alternates": [],
       "captured": [
         "body",
@@ -1408,7 +1567,16 @@
       "categories": [
         "state taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/588232ebc7ba23c62299c248/wire.after.json",
+          "after_sha256": "af558aa3a84b6b2a035c1fc957d169472e7abd458fd97562aefa1fd20266e01e",
+          "before": "changes/588232ebc7ba23c62299c248/wire.before.json",
+          "before_sha256": "956c709936759d527ecae140d32a2b5bb5d3fb58ab35339da2b313f43f0186cb",
+          "diff": "changes/588232ebc7ba23c62299c248/wire.diff",
+          "part": "wire"
+        }
+      ],
       "discover": false,
       "documents_added": [],
       "documents_removed": [],
@@ -1418,15 +1586,12 @@
         "https://oui.doleta.gov/unemploy/laws.asp"
       ],
       "recovered": false,
-      "status": "baseline",
+      "status": "changed",
       "url": "https://www.gpo.gov/fdsys/pkg/USCODE-2011-title2/pdf/USCODE-2011-title2-chap20-subchapI-sec906.pdf",
       "warnings": []
     },
     {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
+      "added_layers": [],
       "alternates": [],
       "captured": [
         "body",
@@ -1435,14 +1600,23 @@
       "categories": [
         "local taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/5d08faf86caca4afd54e5dd8/wire.after.json",
+          "after_sha256": "6b2dc6b719c49a5360f6fa4e062cd808eb278d434bec67520cc063c4c6f0bc0b",
+          "before": "changes/5d08faf86caca4afd54e5dd8/wire.before.json",
+          "before_sha256": "99847105e6ab66cf7e15ea4f450c2f3098d0316828fc98775e9820fb5ee90886",
+          "diff": "changes/5d08faf86caca4afd54e5dd8/wire.diff",
+          "part": "wire"
+        }
+      ],
       "documents_added": [],
       "documents_removed": [],
       "error": null,
       "files": [],
       "kind": "index",
       "recovered": false,
-      "status": "baseline",
+      "status": "changed",
       "title": "Indiana Department of Revenue state and county withholding notice",
       "url": "https://www.in.gov/dor/files/dn01.pdf?lv=true",
       "warnings": []
@@ -1464,42 +1638,34 @@
       ],
       "changes": [
         {
-          "after": "changes/1cbf66428bd0282099405c2a/body.after.bin",
-          "after_sha256": "b34b5632dfe6f1ac2c0f7180d445cf8dc0326d88f46b930e9634438ebdd9c935",
-          "before": "changes/1cbf66428bd0282099405c2a/body.before.bin",
-          "before_sha256": "18461707213cf600ea8938983fdfb346a37ad04e8afa768c5e43a5a803cc8467",
-          "diff": "changes/1cbf66428bd0282099405c2a/body.diff",
-          "part": "body"
-        },
-        {
           "after": "changes/1cbf66428bd0282099405c2a/dom.after.html",
-          "after_sha256": "ffd8592a5a72c74ee22b94cb425e35e9a78273a553b873dffed8a7c4bcde9183",
+          "after_sha256": "ba72a290defe76e0081808f72e00369392c8a2b260c5668dfffa913cc40a59ee",
           "before": "changes/1cbf66428bd0282099405c2a/dom.before.html",
-          "before_sha256": "ef977d068a77442e1832fba2a9aac417de1668a9ec54106a052cbc8e574515b7",
+          "before_sha256": "ffd8592a5a72c74ee22b94cb425e35e9a78273a553b873dffed8a7c4bcde9183",
           "diff": "changes/1cbf66428bd0282099405c2a/dom.diff",
           "part": "dom"
         },
         {
           "after": "changes/1cbf66428bd0282099405c2a/styles.after.json",
-          "after_sha256": "ee9a6c4302438d30f123d3969d8671d65e1f0ae2e987f9fdef10c5817221c729",
+          "after_sha256": "240e50f563785c401c06ff632f1eecea89d7adb3f1f7eb969d1cea289ad049d8",
           "before": "changes/1cbf66428bd0282099405c2a/styles.before.json",
-          "before_sha256": "d0353159930cac02d0a5ad45b3a2c0e8c98e55fa69793c432e5818ff6c890ab2",
+          "before_sha256": "ee9a6c4302438d30f123d3969d8671d65e1f0ae2e987f9fdef10c5817221c729",
           "diff": "changes/1cbf66428bd0282099405c2a/styles.diff",
           "part": "styles"
         },
         {
           "after": "changes/1cbf66428bd0282099405c2a/assets.after.json",
-          "after_sha256": "c769dc27badf041185d619d9737602cf9a72727379925f4a7900d14571131349",
+          "after_sha256": "218831a7432c278f7df0223c86fa3efce3aa0ac1b5935fcab34954c6d963ccb6",
           "before": "changes/1cbf66428bd0282099405c2a/assets.before.json",
-          "before_sha256": "6d8c976ede80484f7ed95de24e37006ce6800f139707920a9e9d21eeafde0420",
+          "before_sha256": "c769dc27badf041185d619d9737602cf9a72727379925f4a7900d14571131349",
           "diff": "changes/1cbf66428bd0282099405c2a/assets.diff",
           "part": "assets"
         },
         {
           "after": "changes/1cbf66428bd0282099405c2a/wire.after.json",
-          "after_sha256": "bd1a61dd8833b649ae41c88817e6bca78f47a64bd96bc2fda4f6b2fee3bcc20d",
+          "after_sha256": "f8afc51ab2e692c1a0202279dc586bde922395d0570b38db494e73b2459912ae",
           "before": "changes/1cbf66428bd0282099405c2a/wire.before.json",
-          "before_sha256": "7d6e86eb4630107613598868e93d9493849f85b77cdea576e1382910c1fc19fc",
+          "before_sha256": "bd1a61dd8833b649ae41c88817e6bca78f47a64bd96bc2fda4f6b2fee3bcc20d",
           "diff": "changes/1cbf66428bd0282099405c2a/wire.diff",
           "part": "wire"
         }
@@ -1514,10 +1680,10 @@
       "title": "IRS employment taxes",
       "url": "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes",
       "warnings": [
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1h1v9131934939za208zb76811980zd76811980xf1&_p=1795822357465&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=78678532.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=13&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Firs.gov%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&dt=Employment%20taxes%20%7C%20Internal%20Revenue%20Service&dr=&sid=1795822360&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_ss=1&_ee=1&ep.agency=IRS&ep.subagency=IRS.GOV&ep.site_topic=unspecified%3Airs.gov&ep.site_platform=unspecified%3Airs.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=irs.gov&tfd=4135 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-ZY6FM95CS5&gtm=45je6bh1h1v879551436z876811980za20gzb76811980zd76811980xf1&_p=1795822357465&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=78678532.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=10&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&dr=&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.irs.gov%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&dt=Employment%20taxes%20%7C%20Internal%20Revenue%20Service&en=page_view&_fv=1&_nsi=1&_ss=1&ep.page_entityId=17147&ep.page_entityLangcode=en&ep.page_pup_organization=14106-SE%3AS&ep.page_pup_navigation=17876-Small%20business&ep.page_primaryCategory=businesses&ep.page_canonical=%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&ep.page_entityVid=6376741&ep.page_fragment=&ep.gtm_tag=PUP%20-%20GA4%20%7C%20page_view%20%7C%20DOM-Ready&tfd=3574 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1h1v9131934939za208zb76811980zd76811980xf1&_p=1795822357465&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=78678532.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=13&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Firs.gov%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&dt=Employment%20taxes%20%7C%20Internal%20Revenue%20Service&dr=&sid=1795822360&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_ss=1&_ee=1&ep.agency=IRS&ep.subagency=IRS.GOV&ep.site_topic=unspecified%3Airs.gov&ep.site_platform=unspecified%3Airs.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=irs.gov&tfd=4135 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-ZY6FM95CS5&gtm=45je6bh1h1v879551436z876811980za20gzb76811980zd76811980xf1&_p=1795822357465&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=78678532.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=10&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&dr=&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.irs.gov%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&dt=Employment%20taxes%20%7C%20Internal%20Revenue%20Service&en=page_view&_fv=1&_nsi=1&_ss=1&ep.page_entityId=17147&ep.page_entityLangcode=en&ep.page_pup_organization=14106-SE%3AS&ep.page_pup_navigation=17876-Small%20business&ep.page_primaryCategory=businesses&ep.page_canonical=%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&ep.page_entityVid=6376741&ep.page_fragment=&ep.gtm_tag=PUP%20-%20GA4%20%7C%20page_view%20%7C%20DOM-Ready&tfd=3574 (net::ERR_ABORTED)"
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zb76811980zd76811980xf1&_p=1795822515336&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=980737744.1795822520&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Firs.gov%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&dt=Employment%20taxes%20%7C%20Internal%20Revenue%20Service&dr=&sid=1795822520&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_ss=1&_ee=1&ep.agency=IRS&ep.subagency=IRS.GOV&ep.site_topic=unspecified%3Airs.gov&ep.site_platform=unspecified%3Airs.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=irs.gov&tfd=5774 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-ZY6FM95CS5&gtm=45je6bh1v879551436z876811980za20gzb76811980zd76811980xf1&_p=1795822515336&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=980737744.1795822520&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034&dr=&sid=1795822520&sct=1&seg=0&dl=https%3A%2F%2Fwww.irs.gov%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&dt=Employment%20taxes%20%7C%20Internal%20Revenue%20Service&en=page_view&_fv=1&_nsi=1&_ss=1&ep.page_entityId=17147&ep.page_entityLangcode=en&ep.page_pup_organization=14106-SE%3AS&ep.page_pup_navigation=17876-Small%20business&ep.page_primaryCategory=businesses&ep.page_canonical=%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&ep.page_entityVid=6376741&ep.page_fragment=&ep.gtm_tag=PUP%20-%20GA4%20%7C%20page_view%20%7C%20DOM-Ready&tfd=4954 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zb76811980zd76811980xf1&_p=1795822515336&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=980737744.1795822520&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Firs.gov%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&dt=Employment%20taxes%20%7C%20Internal%20Revenue%20Service&dr=&sid=1795822520&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_ss=1&_ee=1&ep.agency=IRS&ep.subagency=IRS.GOV&ep.site_topic=unspecified%3Airs.gov&ep.site_platform=unspecified%3Airs.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=irs.gov&tfd=5774 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-ZY6FM95CS5&gtm=45je6bh1v879551436z876811980za20gzb76811980zd76811980xf1&_p=1795822515336&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=980737744.1795822520&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034&dr=&sid=1795822520&sct=1&seg=0&dl=https%3A%2F%2Fwww.irs.gov%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&dt=Employment%20taxes%20%7C%20Internal%20Revenue%20Service&en=page_view&_fv=1&_nsi=1&_ss=1&ep.page_entityId=17147&ep.page_entityLangcode=en&ep.page_pup_organization=14106-SE%3AS&ep.page_pup_navigation=17876-Small%20business&ep.page_primaryCategory=businesses&ep.page_canonical=%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&ep.page_entityVid=6376741&ep.page_fragment=&ep.gtm_tag=PUP%20-%20GA4%20%7C%20page_view%20%7C%20DOM-Ready&tfd=4954 (net::ERR_ABORTED)"
       ]
     },
     {
@@ -1537,34 +1703,26 @@
       ],
       "changes": [
         {
-          "after": "changes/33aae8c40df044a4b9e1d603/dom.after.html",
-          "after_sha256": "3e493f45909bd4a7b1c1951eb4036e6654e9389976db219562ca88845a1ea02e",
-          "before": "changes/33aae8c40df044a4b9e1d603/dom.before.html",
-          "before_sha256": "314010b53117756c15bf6dbbacf23980e20e77f7aa0c0e37ce30ff85dc5fb2be",
-          "diff": "changes/33aae8c40df044a4b9e1d603/dom.diff",
-          "part": "dom"
-        },
-        {
           "after": "changes/33aae8c40df044a4b9e1d603/styles.after.json",
-          "after_sha256": "031b432a0752d682a853d1b05c8105ac81e705c4b035af4c891d0dcb9b3d8a54",
+          "after_sha256": "5ce9d696e16cfca2d1c9513f7f02d670a003b1149323454198ceb3249e33f33e",
           "before": "changes/33aae8c40df044a4b9e1d603/styles.before.json",
-          "before_sha256": "dda1556946f5cd15efed208b300ce84a0f73ac5990129470ed75b89ef5c80023",
+          "before_sha256": "031b432a0752d682a853d1b05c8105ac81e705c4b035af4c891d0dcb9b3d8a54",
           "diff": "changes/33aae8c40df044a4b9e1d603/styles.diff",
           "part": "styles"
         },
         {
           "after": "changes/33aae8c40df044a4b9e1d603/assets.after.json",
-          "after_sha256": "9dc90340a1cec94a9ff3ba6915dfbfee4bd126758efd29bc15065ed7429d3540",
+          "after_sha256": "36f2fa242e765f87d09c349ff2e0decf5942e3c7e0bb36f8c860d8876952f2a2",
           "before": "changes/33aae8c40df044a4b9e1d603/assets.before.json",
-          "before_sha256": "d301f69331b034a75626b557a70037b0fdd73eb810915e4772eda212d5ec24a1",
+          "before_sha256": "9dc90340a1cec94a9ff3ba6915dfbfee4bd126758efd29bc15065ed7429d3540",
           "diff": "changes/33aae8c40df044a4b9e1d603/assets.diff",
           "part": "assets"
         },
         {
           "after": "changes/33aae8c40df044a4b9e1d603/wire.after.json",
-          "after_sha256": "abd1907b2f27fe19f7123cb887d22159bde260041cb67f3905e7e47017bfbe21",
+          "after_sha256": "be8caeccee2d731ffc18dde06ec861a1127e8b75769cdd74d128361a9ec8ab0f",
           "before": "changes/33aae8c40df044a4b9e1d603/wire.before.json",
-          "before_sha256": "99a831e8e0a8654e1521736883ccd66dfdf094d257b746d36805113b20276742",
+          "before_sha256": "abd1907b2f27fe19f7123cb887d22159bde260041cb67f3905e7e47017bfbe21",
           "diff": "changes/33aae8c40df044a4b9e1d603/wire.diff",
           "part": "wire"
         }
@@ -1579,10 +1737,10 @@
       "title": "IRS Internal Revenue Bulletin",
       "url": "https://www.irs.gov/irb",
       "warnings": [
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zb76811980zd76811980xf1&_p=1795822356186&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=247982081.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Firs.gov%2Firb&dt=IRB%20%7C%20Internal%20Revenue%20Service&dr=&sid=1795822358&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_ss=1&_ee=1&ep.agency=IRS&ep.subagency=IRS.GOV&ep.site_topic=unspecified%3Airs.gov&ep.site_platform=unspecified%3Airs.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=irs.gov&tfd=3138 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-ZY6FM95CS5&gtm=45je6bh1v879551436z876811980za20gzb76811980zd76811980xf1&_p=1795822356186&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=247982081.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=6&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034~123785232&dr=&sid=1795822358&sct=1&seg=0&dl=https%3A%2F%2Fwww.irs.gov%2Firb&dt=IRB%20%7C%20Internal%20Revenue%20Service&en=page_view&_fv=1&_nsi=1&_ss=1&ep.page_canonical=%2Firb&ep.page_fragment=&ep.gtm_tag=PUP%20-%20GA4%20%7C%20page_view%20%7C%20DOM-Ready&tfd=2598 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zb76811980zd76811980xf1&_p=1795822356186&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=247982081.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Firs.gov%2Firb&dt=IRB%20%7C%20Internal%20Revenue%20Service&dr=&sid=1795822358&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_ss=1&_ee=1&ep.agency=IRS&ep.subagency=IRS.GOV&ep.site_topic=unspecified%3Airs.gov&ep.site_platform=unspecified%3Airs.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=irs.gov&tfd=3138 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-ZY6FM95CS5&gtm=45je6bh1v879551436z876811980za20gzb76811980zd76811980xf1&_p=1795822356186&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=247982081.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=6&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034~123785232&dr=&sid=1795822358&sct=1&seg=0&dl=https%3A%2F%2Fwww.irs.gov%2Firb&dt=IRB%20%7C%20Internal%20Revenue%20Service&en=page_view&_fv=1&_nsi=1&_ss=1&ep.page_canonical=%2Firb&ep.page_fragment=&ep.gtm_tag=PUP%20-%20GA4%20%7C%20page_view%20%7C%20DOM-Ready&tfd=2598 (net::ERR_ABORTED)"
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zb76811980zd76811980xf1&_p=1795822509950&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=869758385.1795822512&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385422~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Firs.gov%2Firb&dt=IRB%20%7C%20Internal%20Revenue%20Service&dr=&sid=1795822512&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_ss=1&_ee=1&ep.agency=IRS&ep.subagency=IRS.GOV&ep.site_topic=unspecified%3Airs.gov&ep.site_platform=unspecified%3Airs.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=irs.gov&tfd=3701 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-ZY6FM95CS5&gtm=45je6bh1v879551436z876811980za20gzb76811980zd76811980xf1&_p=1795822509950&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=869758385.1795822512&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385423~120469145~120469153~121246026~121246034&dr=&sid=1795822512&sct=1&seg=0&dl=https%3A%2F%2Fwww.irs.gov%2Firb&dt=IRB%20%7C%20Internal%20Revenue%20Service&en=page_view&_fv=1&_nsi=1&_ss=1&ep.page_canonical=%2Firb&ep.page_fragment=&ep.gtm_tag=PUP%20-%20GA4%20%7C%20page_view%20%7C%20DOM-Ready&tfd=3078 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zb76811980zd76811980xf1&_p=1795822509950&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=869758385.1795822512&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385422~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Firs.gov%2Firb&dt=IRB%20%7C%20Internal%20Revenue%20Service&dr=&sid=1795822512&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_ss=1&_ee=1&ep.agency=IRS&ep.subagency=IRS.GOV&ep.site_topic=unspecified%3Airs.gov&ep.site_platform=unspecified%3Airs.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=irs.gov&tfd=3701 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-ZY6FM95CS5&gtm=45je6bh1v879551436z876811980za20gzb76811980zd76811980xf1&_p=1795822509950&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=869758385.1795822512&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385423~120469145~120469153~121246026~121246034&dr=&sid=1795822512&sct=1&seg=0&dl=https%3A%2F%2Fwww.irs.gov%2Firb&dt=IRB%20%7C%20Internal%20Revenue%20Service&en=page_view&_fv=1&_nsi=1&_ss=1&ep.page_canonical=%2Firb&ep.page_fragment=&ep.gtm_tag=PUP%20-%20GA4%20%7C%20page_view%20%7C%20DOM-Ready&tfd=3078 (net::ERR_ABORTED)"
       ]
     },
     {
@@ -1598,9 +1756,9 @@
       "changes": [
         {
           "after": "changes/22cab3e6fa24d524ebf02659/wire.after.json",
-          "after_sha256": "f22ec0c31d09feeaff44a808e5e329be97d745726551a9fb01f644d6b399733f",
+          "after_sha256": "f81734ecaa90d1f438d0a8b4e08516575580067ba016e765b2b01b16a812e7f0",
           "before": "changes/22cab3e6fa24d524ebf02659/wire.before.json",
-          "before_sha256": "bec8e59c0b2598bfab3f709f75bdf4df968f6a2c25c2d4a70f49104842db948d",
+          "before_sha256": "f22ec0c31d09feeaff44a808e5e329be97d745726551a9fb01f644d6b399733f",
           "diff": "changes/22cab3e6fa24d524ebf02659/wire.diff",
           "part": "wire"
         }
@@ -1631,9 +1789,9 @@
       "changes": [
         {
           "after": "changes/d1faaee47b385932384c8ad2/wire.after.json",
-          "after_sha256": "7014004712f7824f7fe20419781948abdf6896e5aa1bbf740b73996c085f3ed0",
+          "after_sha256": "1adcc598e73451b53a3a776e821adc4ee982e24d9cf6adaf3c3e6e0014058414",
           "before": "changes/d1faaee47b385932384c8ad2/wire.before.json",
-          "before_sha256": "28f9caff1a0c8bbb77b7f605bad68b97e12391101f140aab87e16c33313e1e08",
+          "before_sha256": "7014004712f7824f7fe20419781948abdf6896e5aa1bbf740b73996c085f3ed0",
           "diff": "changes/d1faaee47b385932384c8ad2/wire.diff",
           "part": "wire"
         }
@@ -1664,9 +1822,9 @@
       "changes": [
         {
           "after": "changes/a9ca81c66bf445d5a1ada10c/wire.after.json",
-          "after_sha256": "91eb525199b2923b1ac5d425eb6b3fef59b991f06772a7d23b8f60bfce4a35fc",
+          "after_sha256": "ed0ad8ddce8b4b341a838febcf94f1977b6ede1df0f697d9e23dce9ccfa5e723",
           "before": "changes/a9ca81c66bf445d5a1ada10c/wire.before.json",
-          "before_sha256": "7d008ca717bc5600f5bfdfbd037d147bbfe40766f9dd2163d9ef00c712a9e9ad",
+          "before_sha256": "91eb525199b2923b1ac5d425eb6b3fef59b991f06772a7d23b8f60bfce4a35fc",
           "diff": "changes/a9ca81c66bf445d5a1ada10c/wire.diff",
           "part": "wire"
         }
@@ -1697,9 +1855,9 @@
       "changes": [
         {
           "after": "changes/9db0d87babeb53cbe0cff693/wire.after.json",
-          "after_sha256": "3504e3c6914333aed15c3dd98b590b56bfa96512a7cbbf8a8ae390f2635bd088",
+          "after_sha256": "cd432c33963e63fbc95d9ead372702ffe6e6cbf27720b62b8656f4fd657f5911",
           "before": "changes/9db0d87babeb53cbe0cff693/wire.before.json",
-          "before_sha256": "b33b816700e9abcef490aef5eb07c73e812d8ee5cffb2f23a93177bf73db1c87",
+          "before_sha256": "3504e3c6914333aed15c3dd98b590b56bfa96512a7cbbf8a8ae390f2635bd088",
           "diff": "changes/9db0d87babeb53cbe0cff693/wire.diff",
           "part": "wire"
         }
@@ -1730,9 +1888,9 @@
       "changes": [
         {
           "after": "changes/54d93040f300d260711eb1cf/wire.after.json",
-          "after_sha256": "a5339d5fa0c5661e196213069691f734a05a467c2be44ac0ac20c3ccbcf63673",
+          "after_sha256": "4b2eae6dd8b559acb8a35d659d3ec724d97cc79fc82d41e86a702713b38fa4b9",
           "before": "changes/54d93040f300d260711eb1cf/wire.before.json",
-          "before_sha256": "eac743ca694ca0cd43ee06892cad4a02d44d2793fbd56ebf53c56413fa515d32",
+          "before_sha256": "a5339d5fa0c5661e196213069691f734a05a467c2be44ac0ac20c3ccbcf63673",
           "diff": "changes/54d93040f300d260711eb1cf/wire.diff",
           "part": "wire"
         }
@@ -1763,9 +1921,9 @@
       "changes": [
         {
           "after": "changes/2619d1be1b82f25500775e2f/wire.after.json",
-          "after_sha256": "284850d89a709ceb36ceef5ecc69c2cdfd1faf70a48880e10255ca01fb90c13b",
+          "after_sha256": "df7f9eafb33ba589d152db6f2348dc61a015c7278627a8eaaa2921d46e076718",
           "before": "changes/2619d1be1b82f25500775e2f/wire.before.json",
-          "before_sha256": "92de1baf337340d6d6b0fd8afaba1d2b742ced277ca53d49c3d13d11d82313c4",
+          "before_sha256": "284850d89a709ceb36ceef5ecc69c2cdfd1faf70a48880e10255ca01fb90c13b",
           "diff": "changes/2619d1be1b82f25500775e2f/wire.diff",
           "part": "wire"
         }
@@ -1796,9 +1954,9 @@
       "changes": [
         {
           "after": "changes/7a4330de3cb28c7bd9930f94/wire.after.json",
-          "after_sha256": "4305b0c5fa6d2b96503fbe90cdd97967b229a05e22a579c6351291dfcb6fb137",
+          "after_sha256": "c5131bc8fd1ba01f32c3b0cea8b1f1318dec210aa02538f04d02e33033ba4766",
           "before": "changes/7a4330de3cb28c7bd9930f94/wire.before.json",
-          "before_sha256": "dc37f04d6bf16ccd91ecc8374cb9856806ea3b4f9a197063a560cdfe8bd23d34",
+          "before_sha256": "4305b0c5fa6d2b96503fbe90cdd97967b229a05e22a579c6351291dfcb6fb137",
           "diff": "changes/7a4330de3cb28c7bd9930f94/wire.diff",
           "part": "wire"
         }
@@ -1829,9 +1987,9 @@
       "changes": [
         {
           "after": "changes/6f9516b86c5fb20570df87be/wire.after.json",
-          "after_sha256": "b7c171312c33c58ae578c27ca0ef07d3e293b82c20d6f892cc330f68fdb19e91",
+          "after_sha256": "8e71ea9d81b6514ab53c5e7b253a0501a9eff775caf2914186c513aa540a4cfc",
           "before": "changes/6f9516b86c5fb20570df87be/wire.before.json",
-          "before_sha256": "2fdb9b7e79a95198912ca4bd80233d5851ebc112b4ef735377c9bfd192769070",
+          "before_sha256": "b7c171312c33c58ae578c27ca0ef07d3e293b82c20d6f892cc330f68fdb19e91",
           "diff": "changes/6f9516b86c5fb20570df87be/wire.diff",
           "part": "wire"
         }
@@ -1862,9 +2020,9 @@
       "changes": [
         {
           "after": "changes/4f34adf30cf10dd3c8c7316b/wire.after.json",
-          "after_sha256": "4410aff7477e652ff7147e0db0bdb8b0bd8372214bfebdfa9dd8938c8d640ff4",
+          "after_sha256": "325191636275264a146601bbfd5dad671b09e4409bcc5dbde6ba64afc686f81e",
           "before": "changes/4f34adf30cf10dd3c8c7316b/wire.before.json",
-          "before_sha256": "56d1a9b2ce723b59e1e6163c56734a698faee8b0ec6e02e477673f01a8d7404f",
+          "before_sha256": "4410aff7477e652ff7147e0db0bdb8b0bd8372214bfebdfa9dd8938c8d640ff4",
           "diff": "changes/4f34adf30cf10dd3c8c7316b/wire.diff",
           "part": "wire"
         }
@@ -1895,9 +2053,9 @@
       "changes": [
         {
           "after": "changes/dbd32ead2d7caed431769526/wire.after.json",
-          "after_sha256": "c7927b8d178344c9cde8c5751b4c947ad49583a2f7b3750fad678b8eaf51e135",
+          "after_sha256": "17a772a2e2acd92fcd1f011b489f5c55f9a046e4782402e296177cb8fb18560f",
           "before": "changes/dbd32ead2d7caed431769526/wire.before.json",
-          "before_sha256": "10023ecc8e318e581828556326cd6c7d02c37dfe0b360edf0aa6a317f765a02d",
+          "before_sha256": "c7927b8d178344c9cde8c5751b4c947ad49583a2f7b3750fad678b8eaf51e135",
           "diff": "changes/dbd32ead2d7caed431769526/wire.diff",
           "part": "wire"
         }
@@ -1928,9 +2086,9 @@
       "changes": [
         {
           "after": "changes/5e031ca4e433bfebef26b819/wire.after.json",
-          "after_sha256": "4aa676fc527c09690de8f0109e14ca288887037e2b12930c2e22300bd16932fa",
+          "after_sha256": "da45d2cc5357076f8b5add3044534e8974ba6e5c30829b5baad4a13a597e6701",
           "before": "changes/5e031ca4e433bfebef26b819/wire.before.json",
-          "before_sha256": "adaaa73be3016b60bb2da2a6a8f2a94c73f50ecae2d8dcebf924fa8f4104f8bc",
+          "before_sha256": "4aa676fc527c09690de8f0109e14ca288887037e2b12930c2e22300bd16932fa",
           "diff": "changes/5e031ca4e433bfebef26b819/wire.diff",
           "part": "wire"
         }
@@ -1961,9 +2119,9 @@
       "changes": [
         {
           "after": "changes/431c16330db003d6328d2b71/wire.after.json",
-          "after_sha256": "87fb9c282707cdee175ef4494aba5d88c7dbbbc78aa0cf2346500ad4f95ac4e0",
+          "after_sha256": "c59ed1efa29927cf6f69a6929783465176309344e22677acecc954fcdae2634a",
           "before": "changes/431c16330db003d6328d2b71/wire.before.json",
-          "before_sha256": "2da5e00bba53bcd0a63cfaf083218ef5605036bf8154231c6d720e53d6bdcbdb",
+          "before_sha256": "87fb9c282707cdee175ef4494aba5d88c7dbbbc78aa0cf2346500ad4f95ac4e0",
           "diff": "changes/431c16330db003d6328d2b71/wire.diff",
           "part": "wire"
         }
@@ -1994,9 +2152,9 @@
       "changes": [
         {
           "after": "changes/00b4011581a4ef100463484e/wire.after.json",
-          "after_sha256": "31b5f667a1717026f5d2e3e9067bb7b443931f9f30a504f8a24e668b52b25578",
+          "after_sha256": "848262801e3b51b395887b718700729bb687f7f4cf6ccad58846020c48099497",
           "before": "changes/00b4011581a4ef100463484e/wire.before.json",
-          "before_sha256": "6ba88cabc305efdd0c94b8ac530e4b43775e1cf9a30a5b0cf723893994ab8ec8",
+          "before_sha256": "31b5f667a1717026f5d2e3e9067bb7b443931f9f30a504f8a24e668b52b25578",
           "diff": "changes/00b4011581a4ef100463484e/wire.diff",
           "part": "wire"
         }
@@ -2027,9 +2185,9 @@
       "changes": [
         {
           "after": "changes/1f902dc330f3cade0354321e/wire.after.json",
-          "after_sha256": "2a7ab6a9dfd721465b92b250f3e314d134d7db23b3c076f08f76f7288af2f70a",
+          "after_sha256": "348cde40782029cef56ad94b32ca5b83976f13b3d5c14f78fc234302aa350dc0",
           "before": "changes/1f902dc330f3cade0354321e/wire.before.json",
-          "before_sha256": "17aa2ef455fe007b4054ef6c4c8f2c2f8fe06b7c005602d89c9cce39366d94e4",
+          "before_sha256": "2a7ab6a9dfd721465b92b250f3e314d134d7db23b3c076f08f76f7288af2f70a",
           "diff": "changes/1f902dc330f3cade0354321e/wire.diff",
           "part": "wire"
         }
@@ -2060,9 +2218,9 @@
       "changes": [
         {
           "after": "changes/b2f6fe1f4302be697b10bb52/wire.after.json",
-          "after_sha256": "1dad62708ccb9b06517fb335abefbab7bb344151f19dcb5f3375cebbcc1fd9cc",
+          "after_sha256": "36ab00ec5a59dc019e4141a1c4ade017deb86c29fcc923b5012f5e22fcdf4bd2",
           "before": "changes/b2f6fe1f4302be697b10bb52/wire.before.json",
-          "before_sha256": "d20fd0e5767fdd33c3c6fc33d9855fa0cf79ad2ddd0b472599da6e5af938cd42",
+          "before_sha256": "1dad62708ccb9b06517fb335abefbab7bb344151f19dcb5f3375cebbcc1fd9cc",
           "diff": "changes/b2f6fe1f4302be697b10bb52/wire.diff",
           "part": "wire"
         }
@@ -2093,9 +2251,9 @@
       "changes": [
         {
           "after": "changes/c6d3d214ae60cfd721211374/wire.after.json",
-          "after_sha256": "921ad708a6f1f00dea7fb36f86f143d5cea94dca092f832bddca57121329eb21",
+          "after_sha256": "ba0add3f9a61452741d6f6d323d685a88a26fc081b2fed0b56107fa96cf380e1",
           "before": "changes/c6d3d214ae60cfd721211374/wire.before.json",
-          "before_sha256": "ac91d6430507fd3bf2a6edb90fb8bc0d4cb4aa35083745039981e762df7a835f",
+          "before_sha256": "921ad708a6f1f00dea7fb36f86f143d5cea94dca092f832bddca57121329eb21",
           "diff": "changes/c6d3d214ae60cfd721211374/wire.diff",
           "part": "wire"
         }
@@ -2126,9 +2284,9 @@
       "changes": [
         {
           "after": "changes/60af6a56278312bd8de56610/wire.after.json",
-          "after_sha256": "d3c0c259c6ffcd9f8f9b5e6f0261cc838490c0b8714818edbf1ad46518aa0b36",
+          "after_sha256": "54d2e61b8a7740c63d780f4b8d9e321c1cba01598798dd4938af5b159a2b6f0b",
           "before": "changes/60af6a56278312bd8de56610/wire.before.json",
-          "before_sha256": "10f931330494aba797d63e02533a4b0a5e72d93f910c1c6f0fff240914f74073",
+          "before_sha256": "d3c0c259c6ffcd9f8f9b5e6f0261cc838490c0b8714818edbf1ad46518aa0b36",
           "diff": "changes/60af6a56278312bd8de56610/wire.diff",
           "part": "wire"
         }
@@ -2159,9 +2317,9 @@
       "changes": [
         {
           "after": "changes/4b1d3a8a163467833f99e617/wire.after.json",
-          "after_sha256": "8efcff5c4604d08097183d3b9a8d2c061837dbe7918afc562c5df763bac94ea3",
+          "after_sha256": "4fb79de582735f925d9366cf7d5004a396c4fe2ff29a3a2fc52cdcf5546666db",
           "before": "changes/4b1d3a8a163467833f99e617/wire.before.json",
-          "before_sha256": "a4fc44c3d67f77f4b78bb68e3e44f4e0b4df2e33951d33e3f6ebb893aec5e0df",
+          "before_sha256": "8efcff5c4604d08097183d3b9a8d2c061837dbe7918afc562c5df763bac94ea3",
           "diff": "changes/4b1d3a8a163467833f99e617/wire.diff",
           "part": "wire"
         }
@@ -2192,9 +2350,9 @@
       "changes": [
         {
           "after": "changes/4f901b88b949cce1ea1cbf30/wire.after.json",
-          "after_sha256": "a99003fc75c9bdce4f46737b2e7d16e9341dc356a4c5c7fb2735dd6a7f481e70",
+          "after_sha256": "db77aa44daad10be15e4f6baaab8e5d47cb5afbd2fa792cd773acf366111330e",
           "before": "changes/4f901b88b949cce1ea1cbf30/wire.before.json",
-          "before_sha256": "d9a7645e2543e3b5cae52a2d0155e99d68cce7198bae798335cf75375e1fd74a",
+          "before_sha256": "a99003fc75c9bdce4f46737b2e7d16e9341dc356a4c5c7fb2735dd6a7f481e70",
           "diff": "changes/4f901b88b949cce1ea1cbf30/wire.diff",
           "part": "wire"
         }
@@ -2225,9 +2383,9 @@
       "changes": [
         {
           "after": "changes/cc4473d1f062ec26d1636874/wire.after.json",
-          "after_sha256": "18ec4bc2014837dd5701e4ac8b2b2f1da7ddaa64b3ebf3c5685f4831bf2d52b9",
+          "after_sha256": "0bfa9a107ccdd7bd02b118daa194e198fa53cb20394468e5bf6d5045ad131ae3",
           "before": "changes/cc4473d1f062ec26d1636874/wire.before.json",
-          "before_sha256": "a5a4226d51c827b0dfe9581b3b07c6ecd0d3df2d567e4f2d130c1d99890843ab",
+          "before_sha256": "18ec4bc2014837dd5701e4ac8b2b2f1da7ddaa64b3ebf3c5685f4831bf2d52b9",
           "diff": "changes/cc4473d1f062ec26d1636874/wire.diff",
           "part": "wire"
         }
@@ -2258,9 +2416,9 @@
       "changes": [
         {
           "after": "changes/4ef0765a38e81f767d2f1acd/wire.after.json",
-          "after_sha256": "c2dd00b1c549c9b1c7c1f209ba4b5da9263088042c2e58e3b09989b95810cf9d",
+          "after_sha256": "f9a7212b267167072074dca02f96430c19507812df364258d6b4601d7b73b2cc",
           "before": "changes/4ef0765a38e81f767d2f1acd/wire.before.json",
-          "before_sha256": "b733c3e3379baa9898837866595c7f96c1dfa2b7253a89f5ea29fb1a61212831",
+          "before_sha256": "c2dd00b1c549c9b1c7c1f209ba4b5da9263088042c2e58e3b09989b95810cf9d",
           "diff": "changes/4ef0765a38e81f767d2f1acd/wire.diff",
           "part": "wire"
         }
@@ -2291,9 +2449,9 @@
       "changes": [
         {
           "after": "changes/09f996805bf66f592610475b/wire.after.json",
-          "after_sha256": "ff664279ba1aeb6cdc01883c7f6baf7d62366a09ed4e272e9725ff0f3b14f55a",
+          "after_sha256": "2db9f70d728395d858cd8d49a0d553c75d31fea91f7ced9121e3568e939a10ee",
           "before": "changes/09f996805bf66f592610475b/wire.before.json",
-          "before_sha256": "f9efd00ced1253b4fe404f0022e1612f1308d182c192bbce014ce65c6e09bf24",
+          "before_sha256": "ff664279ba1aeb6cdc01883c7f6baf7d62366a09ed4e272e9725ff0f3b14f55a",
           "diff": "changes/09f996805bf66f592610475b/wire.diff",
           "part": "wire"
         }
@@ -2324,9 +2482,9 @@
       "changes": [
         {
           "after": "changes/c23eebd6c82bba9fd04f8e25/wire.after.json",
-          "after_sha256": "943cd66e9dd0b38d961783d3cf166d5ceea23fcdcc0be05fba8ee655bd7fc150",
+          "after_sha256": "c39e17330ff52cda8e80b7b66679d22155390d6d882fcb81ff959d8baebc987f",
           "before": "changes/c23eebd6c82bba9fd04f8e25/wire.before.json",
-          "before_sha256": "41dfe3e89b2b9cd7da46672fad8bd86ba49ed774856d0f963dfecffa5f89099d",
+          "before_sha256": "943cd66e9dd0b38d961783d3cf166d5ceea23fcdcc0be05fba8ee655bd7fc150",
           "diff": "changes/c23eebd6c82bba9fd04f8e25/wire.diff",
           "part": "wire"
         }
@@ -2357,9 +2515,9 @@
       "changes": [
         {
           "after": "changes/39f8b2329c87ba9b551c01cd/wire.after.json",
-          "after_sha256": "0f8939131e2a75d7658739fa38e2331befc7e31d199217ceda4968c77b7f8d71",
+          "after_sha256": "bec82f18a0731bb4d1e04986d8e80208f70e8677c49e2d39e6d8dd701f6708d7",
           "before": "changes/39f8b2329c87ba9b551c01cd/wire.before.json",
-          "before_sha256": "3eee0779e8d29fbd89efd1ff91711095977e11cb0d1af637535557d5c60c1876",
+          "before_sha256": "0f8939131e2a75d7658739fa38e2331befc7e31d199217ceda4968c77b7f8d71",
           "diff": "changes/39f8b2329c87ba9b551c01cd/wire.diff",
           "part": "wire"
         }
@@ -2390,9 +2548,9 @@
       "changes": [
         {
           "after": "changes/38ff63886b717d94b3db095f/wire.after.json",
-          "after_sha256": "d72ae56a69cfcee903e3ad6d082ad767e2c1c80f1e3d8c0a5e423c5c725a25c2",
+          "after_sha256": "ae7a690886569b9fc4270465cfc9b6f524614d3271bf036789f125f40adbce96",
           "before": "changes/38ff63886b717d94b3db095f/wire.before.json",
-          "before_sha256": "7a9978c2eb536377f228388584a447eb5c6d902541905dc928193f2fad32aebd",
+          "before_sha256": "d72ae56a69cfcee903e3ad6d082ad767e2c1c80f1e3d8c0a5e423c5c725a25c2",
           "diff": "changes/38ff63886b717d94b3db095f/wire.diff",
           "part": "wire"
         }
@@ -2423,9 +2581,9 @@
       "changes": [
         {
           "after": "changes/78e7de07ad53f97100747219/wire.after.json",
-          "after_sha256": "25249fe18c1724056478d3f3be9aa6c58010cbd48f7976272fb811d49882a833",
+          "after_sha256": "6fd38393a6548deeab29b7d5013b4b34ac7adf51683b81bbf0e634a0712607e9",
           "before": "changes/78e7de07ad53f97100747219/wire.before.json",
-          "before_sha256": "0fab7e250197e38df0069bbe98f5d113d6e6ec45b39e0f9fce6c855d1479f755",
+          "before_sha256": "25249fe18c1724056478d3f3be9aa6c58010cbd48f7976272fb811d49882a833",
           "diff": "changes/78e7de07ad53f97100747219/wire.diff",
           "part": "wire"
         }
@@ -2456,9 +2614,9 @@
       "changes": [
         {
           "after": "changes/562656389168f90f840d112b/wire.after.json",
-          "after_sha256": "078dc50a82507f705d638df360302c444024fb35d76912ed8165f3f77c372733",
+          "after_sha256": "8b6252a1edbce49208aafbbb3a8787530f9f3385a8c5668faba4c6527e5870fc",
           "before": "changes/562656389168f90f840d112b/wire.before.json",
-          "before_sha256": "b1f11ce4fa5d90c658ed95533a5811ed64688bd888f13a448a8d19317549fa88",
+          "before_sha256": "078dc50a82507f705d638df360302c444024fb35d76912ed8165f3f77c372733",
           "diff": "changes/562656389168f90f840d112b/wire.diff",
           "part": "wire"
         }
@@ -2489,9 +2647,9 @@
       "changes": [
         {
           "after": "changes/1919b20fb2991a75d1a8f768/wire.after.json",
-          "after_sha256": "b9f1f480cd1f4978b55df50de67d42756bb286b5eca72aa9c746e09f8d7e67b1",
+          "after_sha256": "7421742858e3f912d56381fdd9ed8beff2563390ff107fa0afa892ead8ad10cb",
           "before": "changes/1919b20fb2991a75d1a8f768/wire.before.json",
-          "before_sha256": "9a52cae2abb425340a1e57e41b9ac97865559397159628004cc8c4c8d3e69911",
+          "before_sha256": "b9f1f480cd1f4978b55df50de67d42756bb286b5eca72aa9c746e09f8d7e67b1",
           "diff": "changes/1919b20fb2991a75d1a8f768/wire.diff",
           "part": "wire"
         }
@@ -2522,9 +2680,9 @@
       "changes": [
         {
           "after": "changes/048790519ce80769ad8f40a7/wire.after.json",
-          "after_sha256": "ca86466c00ba330ba872e91d6eb2a6423165b8f53d24a10e2403a80ba83659cf",
+          "after_sha256": "d80e4eab84c6060da5702734015dd8d9aa81b8cbf6a21f3f795572536f3970a4",
           "before": "changes/048790519ce80769ad8f40a7/wire.before.json",
-          "before_sha256": "7fa06929bc66b05137e6bfc34344ceaa84ad61d338aba81e40f3cd219d5495e4",
+          "before_sha256": "ca86466c00ba330ba872e91d6eb2a6423165b8f53d24a10e2403a80ba83659cf",
           "diff": "changes/048790519ce80769ad8f40a7/wire.diff",
           "part": "wire"
         }
@@ -2555,9 +2713,9 @@
       "changes": [
         {
           "after": "changes/e64b2b61ab9eb609b6ddb7a0/wire.after.json",
-          "after_sha256": "89d831872f1a44a69405d5863689d526cb28ee0d944f6b8c13c292ef1fa63f6e",
+          "after_sha256": "6524db26806a3cc30d76d224f33e7922b4b33a9184362e06e5c8eadc4c685873",
           "before": "changes/e64b2b61ab9eb609b6ddb7a0/wire.before.json",
-          "before_sha256": "c5c438c8174eed1132f2a999c73d41fca2b99083ef9e8f61dbff6bb2a7933074",
+          "before_sha256": "89d831872f1a44a69405d5863689d526cb28ee0d944f6b8c13c292ef1fa63f6e",
           "diff": "changes/e64b2b61ab9eb609b6ddb7a0/wire.diff",
           "part": "wire"
         }
@@ -2588,9 +2746,9 @@
       "changes": [
         {
           "after": "changes/edd6dc10e32d373d3bba4d99/wire.after.json",
-          "after_sha256": "b6696c39e0214690c863c637d4f9fb680689e53dba138f6e25eb40196e692ae8",
+          "after_sha256": "ffd30904562df35f1058b5fc42cba158f2d330699d6c1c3e404939e8ec5ca3c9",
           "before": "changes/edd6dc10e32d373d3bba4d99/wire.before.json",
-          "before_sha256": "05b5eaabf0e86e10f0679da1b1b5c4b61284a3ceb71a84dc30d674b7a605557c",
+          "before_sha256": "b6696c39e0214690c863c637d4f9fb680689e53dba138f6e25eb40196e692ae8",
           "diff": "changes/edd6dc10e32d373d3bba4d99/wire.diff",
           "part": "wire"
         }
@@ -2621,9 +2779,9 @@
       "changes": [
         {
           "after": "changes/fbd1188042f37bfd945cc5b3/wire.after.json",
-          "after_sha256": "6005e07b08cc71848cd4ea6db0e3cebdef55d1823ed372e2463707616499be1e",
+          "after_sha256": "0d90fa416d787a290b903ccbdcc7a7d26f9d37383caf93af829265a26bcc6f74",
           "before": "changes/fbd1188042f37bfd945cc5b3/wire.before.json",
-          "before_sha256": "561e0a3008fc64dd5cf5a444a18f9d4957ae8a10fc4caa1f987fc3ecd6eac5c4",
+          "before_sha256": "6005e07b08cc71848cd4ea6db0e3cebdef55d1823ed372e2463707616499be1e",
           "diff": "changes/fbd1188042f37bfd945cc5b3/wire.diff",
           "part": "wire"
         }
@@ -2654,9 +2812,9 @@
       "changes": [
         {
           "after": "changes/0ecfda4070f57df6d7260c1b/wire.after.json",
-          "after_sha256": "bc9de504e3adbfe57d4e04809048c91c4dd27f1c93a243aa95a456e29079a3c1",
+          "after_sha256": "94a25684b0252b2f77a0a151b8fc35d389f8059584e8c25962b3b284ec9b7324",
           "before": "changes/0ecfda4070f57df6d7260c1b/wire.before.json",
-          "before_sha256": "b600233b613c88ba0d10aeedbd68a2019ea5cef2996926e9d06bdc5e7823a0f3",
+          "before_sha256": "bc9de504e3adbfe57d4e04809048c91c4dd27f1c93a243aa95a456e29079a3c1",
           "diff": "changes/0ecfda4070f57df6d7260c1b/wire.diff",
           "part": "wire"
         }
@@ -2687,9 +2845,9 @@
       "changes": [
         {
           "after": "changes/457e80478e614843f90337cf/wire.after.json",
-          "after_sha256": "d0015100ba9f98580bde9da6d78f94c55ba17cd91dd93c7c66bd8435a830c0ae",
+          "after_sha256": "edac61d67bdbcf801f42d929c12f50f72b965b0d1ff2937f4cf292c1d016c286",
           "before": "changes/457e80478e614843f90337cf/wire.before.json",
-          "before_sha256": "29c133f93c8d3c162ca651910c2a80d95eefc620e9869b8ce142d5510a910525",
+          "before_sha256": "d0015100ba9f98580bde9da6d78f94c55ba17cd91dd93c7c66bd8435a830c0ae",
           "diff": "changes/457e80478e614843f90337cf/wire.diff",
           "part": "wire"
         }
@@ -2720,9 +2878,9 @@
       "changes": [
         {
           "after": "changes/2e844beb65e5a35fb76b84eb/wire.after.json",
-          "after_sha256": "5461defb1e947f15efd4b1b8c99e593087c3784bbcf289c28f997b410e787ee6",
+          "after_sha256": "7a76ed72255193de0051c4690f4040c71acc147f6a07f72d10658327b5e0fd4c",
           "before": "changes/2e844beb65e5a35fb76b84eb/wire.before.json",
-          "before_sha256": "e32eb3b31c9f81f93aef3cf4a2e6a61447d93674ca6ee5eeb827e5d5df174373",
+          "before_sha256": "5461defb1e947f15efd4b1b8c99e593087c3784bbcf289c28f997b410e787ee6",
           "diff": "changes/2e844beb65e5a35fb76b84eb/wire.diff",
           "part": "wire"
         }
@@ -2753,9 +2911,9 @@
       "changes": [
         {
           "after": "changes/507f6a9233d305b774e4111d/wire.after.json",
-          "after_sha256": "2a857c3f30afd20d6cf1cb09fd89746059bc864435eea1e67e365e8a85c1b950",
+          "after_sha256": "7e6e791a4309595b82befb5a686512c76091dcc710a534d0deeaa509c58de942",
           "before": "changes/507f6a9233d305b774e4111d/wire.before.json",
-          "before_sha256": "ec6b139e3c30859b6ce079402f0f5988df0da9718fb7f56f62682299e1a84429",
+          "before_sha256": "2a857c3f30afd20d6cf1cb09fd89746059bc864435eea1e67e365e8a85c1b950",
           "diff": "changes/507f6a9233d305b774e4111d/wire.diff",
           "part": "wire"
         }
@@ -2786,9 +2944,9 @@
       "changes": [
         {
           "after": "changes/bc241185ff4b16342e770c6e/wire.after.json",
-          "after_sha256": "8fcb4a55e602f99976e5f67580af59b021144de39a485979d4451d9734a4fe82",
+          "after_sha256": "1c457b1ad63d4397738b29578f7838d78ae853797c80038456ffab4ce23d79ff",
           "before": "changes/bc241185ff4b16342e770c6e/wire.before.json",
-          "before_sha256": "1e64b4d202e2c738a5a63c16e455e43556066dbfc59c6f5cc3f370a68ae6890a",
+          "before_sha256": "8fcb4a55e602f99976e5f67580af59b021144de39a485979d4451d9734a4fe82",
           "diff": "changes/bc241185ff4b16342e770c6e/wire.diff",
           "part": "wire"
         }
@@ -2819,9 +2977,9 @@
       "changes": [
         {
           "after": "changes/b5171daa2a15f5382ee79c69/wire.after.json",
-          "after_sha256": "04790c38ed382239b26bead31b2f0aea0009627143c9231d84ff76e38985072a",
+          "after_sha256": "414b3efc01438ffd4dd3b7bb9e9f577158f813e88c36bd610f78ed3a2b324c86",
           "before": "changes/b5171daa2a15f5382ee79c69/wire.before.json",
-          "before_sha256": "ccc9f7a209b4a4971dd915082326e64b5db0cd9deaf98211ec38f1809d0d9ca3",
+          "before_sha256": "04790c38ed382239b26bead31b2f0aea0009627143c9231d84ff76e38985072a",
           "diff": "changes/b5171daa2a15f5382ee79c69/wire.diff",
           "part": "wire"
         }
@@ -2852,9 +3010,9 @@
       "changes": [
         {
           "after": "changes/8cf80c021be1f68b60d09bc4/wire.after.json",
-          "after_sha256": "df58b436edca43a00d50a41f0e8a652d1438d3a7854de3d59d934dc01576051c",
+          "after_sha256": "c399bd0aaa40e0a827e6f2cd96093bbafb59803a395dbb0d928772d77b39fc5c",
           "before": "changes/8cf80c021be1f68b60d09bc4/wire.before.json",
-          "before_sha256": "e486eb594a83293445ac93c8af4add8c19ff357a15f3009bd15ca49e67dff8e4",
+          "before_sha256": "df58b436edca43a00d50a41f0e8a652d1438d3a7854de3d59d934dc01576051c",
           "diff": "changes/8cf80c021be1f68b60d09bc4/wire.diff",
           "part": "wire"
         }
@@ -2885,9 +3043,9 @@
       "changes": [
         {
           "after": "changes/32ffe17148a2206cdcaf6cbc/wire.after.json",
-          "after_sha256": "56e1e7648a8310f1f43bca2771997c13946b0c31c654c30fdc901ce2e0a33bc7",
+          "after_sha256": "2bd986434eae5372172acd93031d75769d407ee8620bff6d64a8da8f9b846ec7",
           "before": "changes/32ffe17148a2206cdcaf6cbc/wire.before.json",
-          "before_sha256": "d3633b46c5ec56f59789f29729097997ae6d4845877cb7312e8c5474f1de9e6c",
+          "before_sha256": "56e1e7648a8310f1f43bca2771997c13946b0c31c654c30fdc901ce2e0a33bc7",
           "diff": "changes/32ffe17148a2206cdcaf6cbc/wire.diff",
           "part": "wire"
         }
@@ -2918,9 +3076,9 @@
       "changes": [
         {
           "after": "changes/6b7ddc36c74ebad97ffff0fa/wire.after.json",
-          "after_sha256": "9d7d7d95042cd788b04e07cfb0e942b877b5e0af3051e83b8c7712c21e87c50d",
+          "after_sha256": "ec611199e39053910ededa380431828994248237b1f699480f81efe94d2eb2e3",
           "before": "changes/6b7ddc36c74ebad97ffff0fa/wire.before.json",
-          "before_sha256": "36b2368d0da559c12ff3fac70b5cf647a1c81a939c6a4265976bd4d27f3902a2",
+          "before_sha256": "9d7d7d95042cd788b04e07cfb0e942b877b5e0af3051e83b8c7712c21e87c50d",
           "diff": "changes/6b7ddc36c74ebad97ffff0fa/wire.diff",
           "part": "wire"
         }
@@ -2951,9 +3109,9 @@
       "changes": [
         {
           "after": "changes/03a39439574beb106f555aed/wire.after.json",
-          "after_sha256": "1df2c6a73d228816b45cc68c4f80f00f038384b7466153014d9796236f6a5c10",
+          "after_sha256": "f363df78d52067b555be8731fa654cff8ec04570a664cf744b1fa65db9ec7fee",
           "before": "changes/03a39439574beb106f555aed/wire.before.json",
-          "before_sha256": "150302c394806a8662cfff279d9b95d46c1f1a0f1ea73a0cad784783291fd9dc",
+          "before_sha256": "1df2c6a73d228816b45cc68c4f80f00f038384b7466153014d9796236f6a5c10",
           "diff": "changes/03a39439574beb106f555aed/wire.diff",
           "part": "wire"
         }
@@ -2984,9 +3142,9 @@
       "changes": [
         {
           "after": "changes/137f264f78a0c8b7794af33e/wire.after.json",
-          "after_sha256": "86dd2570f2d68b8c4f4d51c5e4de41ffb5361f5278bb06cea59aefea7386b038",
+          "after_sha256": "cf764ef07b6b544dd75ff4caba8378f464de7994632c550cca6f22bc2684af7d",
           "before": "changes/137f264f78a0c8b7794af33e/wire.before.json",
-          "before_sha256": "3c7c0cbb9a320bcaea2d607b83f4aa4426d680006fac4621af04acb682ba960f",
+          "before_sha256": "86dd2570f2d68b8c4f4d51c5e4de41ffb5361f5278bb06cea59aefea7386b038",
           "diff": "changes/137f264f78a0c8b7794af33e/wire.diff",
           "part": "wire"
         }
@@ -3017,9 +3175,9 @@
       "changes": [
         {
           "after": "changes/c00bf72a13c644312b286541/wire.after.json",
-          "after_sha256": "7cfac016cd306fb7fb03f0227cdfbe5780180acd1bdb24ca2e024e1c7e7a19f0",
+          "after_sha256": "81a1d2ded099c41593d9a55a24b592753d251f46c6a4a743efdfb92fc9aeac1b",
           "before": "changes/c00bf72a13c644312b286541/wire.before.json",
-          "before_sha256": "cff23c90573127c232c73b7d3cd6e8146f18755a0e05a7161469651084e3607a",
+          "before_sha256": "7cfac016cd306fb7fb03f0227cdfbe5780180acd1bdb24ca2e024e1c7e7a19f0",
           "diff": "changes/c00bf72a13c644312b286541/wire.diff",
           "part": "wire"
         }
@@ -3050,9 +3208,9 @@
       "changes": [
         {
           "after": "changes/8e954853787b70585f68027e/wire.after.json",
-          "after_sha256": "bbb27cc9a050ee11a6a155120aa59130f86a1604c9cdb4f1cec0c7806f06e25e",
+          "after_sha256": "05a88b1f3e314947dd0d7aaa1e592abe759788bbf18edf76236df73baa1e40a3",
           "before": "changes/8e954853787b70585f68027e/wire.before.json",
-          "before_sha256": "0b4cbc435fabe04821e0794d8c52c22ce20ac6077d52707b506bd79af5b82ef1",
+          "before_sha256": "bbb27cc9a050ee11a6a155120aa59130f86a1604c9cdb4f1cec0c7806f06e25e",
           "diff": "changes/8e954853787b70585f68027e/wire.diff",
           "part": "wire"
         }
@@ -3083,9 +3241,9 @@
       "changes": [
         {
           "after": "changes/a0612fff9366289f8b6e3445/wire.after.json",
-          "after_sha256": "46cdd893cc923296afe25d97aefd0795948718ec025e260cbd042afa73b726a7",
+          "after_sha256": "d172cb4989058bb4bd29ff0e161489edef6d72c1459b6af0588db3c11fb39098",
           "before": "changes/a0612fff9366289f8b6e3445/wire.before.json",
-          "before_sha256": "858600755b46f62e05e3774c29029dde753420e57f5d2e9a1e39ec48f92ad024",
+          "before_sha256": "46cdd893cc923296afe25d97aefd0795948718ec025e260cbd042afa73b726a7",
           "diff": "changes/a0612fff9366289f8b6e3445/wire.diff",
           "part": "wire"
         }
@@ -3116,9 +3274,9 @@
       "changes": [
         {
           "after": "changes/959bdcc6637f5097f57715da/wire.after.json",
-          "after_sha256": "edc48c5a0c678082c56431b021817f479fb0a9ea867b0a70582ee34fb61f64cd",
+          "after_sha256": "97061028574774de66b4699e6bf24f938b9abf4bfb4ec5da13d376da9f53523a",
           "before": "changes/959bdcc6637f5097f57715da/wire.before.json",
-          "before_sha256": "cbb3e138fa2c2757a76f90825647836090da286ed4ac76070add230949383e97",
+          "before_sha256": "edc48c5a0c678082c56431b021817f479fb0a9ea867b0a70582ee34fb61f64cd",
           "diff": "changes/959bdcc6637f5097f57715da/wire.diff",
           "part": "wire"
         }
@@ -3149,9 +3307,9 @@
       "changes": [
         {
           "after": "changes/cc49c784780452c949ea6ecc/wire.after.json",
-          "after_sha256": "82e259c57e0ca15282ab0a68eae4bf689c58693c46e2db8a2b1125656f8e388a",
+          "after_sha256": "8b35d4d2f9b370a446b6c7d9b2a698ee49d4d3454d6eb2d4f58b0975612f9bb3",
           "before": "changes/cc49c784780452c949ea6ecc/wire.before.json",
-          "before_sha256": "b2cfa9a9fb6f41fd660abf7f88469b2d5f27ff0f56c900eaaa9fda0a3d70694c",
+          "before_sha256": "82e259c57e0ca15282ab0a68eae4bf689c58693c46e2db8a2b1125656f8e388a",
           "diff": "changes/cc49c784780452c949ea6ecc/wire.diff",
           "part": "wire"
         }
@@ -3182,9 +3340,9 @@
       "changes": [
         {
           "after": "changes/a789be013a3fe633ca197fd9/wire.after.json",
-          "after_sha256": "9fe17fc5096b318d21125e80b08b94a87168fc0e5a056f6fd591df509b42f013",
+          "after_sha256": "1ad14259d3ba8ee1d7adba8b4b80db6e69e2af1bb396dc163f861e39461ada73",
           "before": "changes/a789be013a3fe633ca197fd9/wire.before.json",
-          "before_sha256": "c152cdc55effb1c70d93cb23875d77e403759a072646486ed2fd025083857598",
+          "before_sha256": "9fe17fc5096b318d21125e80b08b94a87168fc0e5a056f6fd591df509b42f013",
           "diff": "changes/a789be013a3fe633ca197fd9/wire.diff",
           "part": "wire"
         }
@@ -3215,9 +3373,9 @@
       "changes": [
         {
           "after": "changes/4850b19ce1d3fcdffc9471d4/wire.after.json",
-          "after_sha256": "5f83ab86c9b853cb304e3891253fa5ee11e10a14ef3c153bde80255160e302cc",
+          "after_sha256": "94f24b674cbced5cd93f76365f981b72194ce8f56f741fa79ccd630fbf1f47bc",
           "before": "changes/4850b19ce1d3fcdffc9471d4/wire.before.json",
-          "before_sha256": "c1d027689b2012ff0bf3fe7829b098326868e97ee63191eac9a141cea517c686",
+          "before_sha256": "5f83ab86c9b853cb304e3891253fa5ee11e10a14ef3c153bde80255160e302cc",
           "diff": "changes/4850b19ce1d3fcdffc9471d4/wire.diff",
           "part": "wire"
         }
@@ -3248,9 +3406,9 @@
       "changes": [
         {
           "after": "changes/dcd80541451e917ba0877575/wire.after.json",
-          "after_sha256": "bdbdfed59bcec4b3806266bdb97071783bfd122766099dbeaae107fdf0823600",
+          "after_sha256": "ecc98dd0d554bbef0cb7c06b7ea912569147e25b89f50a4ed37006e437c6c579",
           "before": "changes/dcd80541451e917ba0877575/wire.before.json",
-          "before_sha256": "8e379efd076b3ae9632280e567ffd305657271f6725c3de933a1154ee22a62c2",
+          "before_sha256": "bdbdfed59bcec4b3806266bdb97071783bfd122766099dbeaae107fdf0823600",
           "diff": "changes/dcd80541451e917ba0877575/wire.diff",
           "part": "wire"
         }
@@ -3267,14 +3425,7 @@
       "warnings": []
     },
     {
-      "added_layers": [
-        "assets",
-        "body",
-        "dom",
-        "screenshot",
-        "styles",
-        "wire"
-      ],
+      "added_layers": [],
       "alternate_results": [],
       "alternates": [],
       "captured": [
@@ -3288,7 +3439,40 @@
       "categories": [
         "local taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/7140e52d226b97510b6977fb/dom.after.html",
+          "after_sha256": "c15a92bf87d7bf20effa3f470f864f14f16e6afd66b23ab8b63144d9be996d8f",
+          "before": "changes/7140e52d226b97510b6977fb/dom.before.html",
+          "before_sha256": "252f7fe9598caf3b49a0c779745547dcf4a66b73bc9be1daf134d4b0ff39835e",
+          "diff": "changes/7140e52d226b97510b6977fb/dom.diff",
+          "part": "dom"
+        },
+        {
+          "after": "changes/7140e52d226b97510b6977fb/styles.after.json",
+          "after_sha256": "8463b3aa9cd4b5a08cb7c85bafb17c2cea1ad67dd1420cfc57ec22f04e6e9587",
+          "before": "changes/7140e52d226b97510b6977fb/styles.before.json",
+          "before_sha256": "b472e71921a31c9f9f99f6c0cc4c75b3f69b86a93f2383cc24b648d03d6ab91e",
+          "diff": "changes/7140e52d226b97510b6977fb/styles.diff",
+          "part": "styles"
+        },
+        {
+          "after": "changes/7140e52d226b97510b6977fb/assets.after.json",
+          "after_sha256": "065c5d18218b38c848c5421240a4d7fd642d4ccb8f209a2c68f75eb8302fd121",
+          "before": "changes/7140e52d226b97510b6977fb/assets.before.json",
+          "before_sha256": "98f8f56e93cf1b6c949f229da57c69f90a9fa5dccdd448bfcb935c2e442a49ef",
+          "diff": "changes/7140e52d226b97510b6977fb/assets.diff",
+          "part": "assets"
+        },
+        {
+          "after": "changes/7140e52d226b97510b6977fb/wire.after.json",
+          "after_sha256": "b70c6743c09ece42d9391488acb140d7ea3c6dcd29b9aeab4c0289a1644c7c95",
+          "before": "changes/7140e52d226b97510b6977fb/wire.before.json",
+          "before_sha256": "02823810978b3200a8da7ffacc75433885df6c736624bb9a0eeade90862c1a8c",
+          "diff": "changes/7140e52d226b97510b6977fb/wire.diff",
+          "part": "wire"
+        }
+      ],
       "documents_added": [],
       "documents_removed": [],
       "error": null,
@@ -3299,10 +3483,8 @@
       "title": "Michigan Treasury city income taxes",
       "url": "https://www.michigan.gov/taxes/questions/iit/accordion/general/what-cities-impose-an-income-tax",
       "warnings": [
-        "resource could not be captured: https://analytics.google.com/g/collect?v=2&tid=G-4J9PNJBB6G&gtm=45je6bh1v895204603za20ozb72160542zd72160542xf1&_p=1795822361231&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGA&are=1&cid=1615212189.1795822362&frm=0&pscdl=noapi&rcb=3&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822361&sct=1&seg=0&dl=https%3A%2F%2Fwww.michigan.gov%2Ftaxes%2Fquestions%2Fiit%2Faccordion%2Fgeneral%2Fwhat-cities-impose-an-income-tax&dt=Which%20cities%20impose%20an%20income%20tax%3F&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=1020 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://static.cloud.coveo.com/atomic/v2/lang/en.json (TimeoutError)",
-        "resource could not be captured: https://static.cloud.coveo.com/atomic/v2/p-80dbf9c6.entry.js (TimeoutError)",
-        "resource request failed: https://analytics.google.com/g/collect?v=2&tid=G-4J9PNJBB6G&gtm=45je6bh1v895204603za20ozb72160542zd72160542xf1&_p=1795822361231&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGA&are=1&cid=1615212189.1795822362&frm=0&pscdl=noapi&rcb=3&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822361&sct=1&seg=0&dl=https%3A%2F%2Fwww.michigan.gov%2Ftaxes%2Fquestions%2Fiit%2Faccordion%2Fgeneral%2Fwhat-cities-impose-an-income-tax&dt=Which%20cities%20impose%20an%20income%20tax%3F&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=1020 (net::ERR_ABORTED)"
+        "resource could not be captured: https://analytics.google.com/g/collect?v=2&tid=G-4J9PNJBB6G&gtm=45je6bh1v895204603za20ozb72160542zd72160542xf1&_p=1795822509393&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGA&are=1&cid=455807967.1795822511&frm=0&pscdl=noapi&rcb=15&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822511&sct=1&seg=0&dl=https%3A%2F%2Fwww.michigan.gov%2Ftaxes%2Fquestions%2Fiit%2Faccordion%2Fgeneral%2Fwhat-cities-impose-an-income-tax&dt=Which%20cities%20impose%20an%20income%20tax%3F&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=2383 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource request failed: https://analytics.google.com/g/collect?v=2&tid=G-4J9PNJBB6G&gtm=45je6bh1v895204603za20ozb72160542zd72160542xf1&_p=1795822509393&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGA&are=1&cid=455807967.1795822511&frm=0&pscdl=noapi&rcb=15&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822511&sct=1&seg=0&dl=https%3A%2F%2Fwww.michigan.gov%2Ftaxes%2Fquestions%2Fiit%2Faccordion%2Fgeneral%2Fwhat-cities-impose-an-income-tax&dt=Which%20cities%20impose%20an%20income%20tax%3F&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=2383 (net::ERR_ABORTED)"
       ]
     }
   ],
@@ -3316,21 +3498,18 @@
     "live": false,
     "previous_commit": null
   },
-  "removed": [
-    "https://acf.gov/css/employers/income-withholding",
-    "https://oui.doleta.gov/unemploy/compare.asp"
-  ],
-  "time_utc": "2026-11-27T23:32:34+00:00",
+  "removed": [],
+  "time_utc": "2026-11-27T23:35:07+00:00",
   "totals": {
     "attempted": 101,
-    "baseline": 21,
-    "changed": 60,
+    "baseline": 0,
+    "changed": 84,
     "deferred": 0,
     "engine_files_changed": 0,
     "engine_live": false,
     "failed": 17,
     "partial": 8,
-    "removed": 2,
+    "removed": 0,
     "unchanged": 0
   }
 }
