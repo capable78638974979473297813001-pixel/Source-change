@@ -2,10 +2,36 @@
   "engine_commit": null,
   "engine_files": {},
   "sources": {
-    "https://acf.gov/css/employers/income-withholding": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+    "https://apps.dced.pa.gov/Munstats-public/FindLocalTax.aspx": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
-      "layers": {},
+      "layers": {
+        "assets": "2b3b29b51f0e626910dae2f90f4794c69e0a99a7955b60ea78d1339d00325745",
+        "body": "f8d9f437d36e0da19c0d2dbfbc7bb412325150d3384a7db53f8fed154dad28b6",
+        "dom": "55467599033730f4082c7e6ca381cd1e2347f6eda92f51bc0dbb4595071d35a7",
+        "screenshot": "063fd8d2cd153e90a2fb09d5aa4a17a7a8576a3992df4e6d9066990b49289e35",
+        "styles": "f51b83c4994d5f4aadffa326aa7c94a104d4e4926a693e464b317028fa71ad2b",
+        "wire": "5e94ceccbe252c40f79c32794ca080b88aa312a1bca5aba37f7f1933614d7e30"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "local taxes"
+        ],
+        "files": [],
+        "kind": "index",
+        "title": "Pennsylvania DCED local withholding and PSD lookup",
+        "url": "https://apps.dced.pa.gov/Munstats-public/FindLocalTax.aspx"
+      },
+      "status": "partial"
+    },
+    "https://ocsp.acf.hhs.gov/irg/irgpdf.pdf?addrClassType=EMP&addrType=EIW&geoType=OGP&groupCode=EMP": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
+      "documents": [],
+      "layers": {
+        "body": "6116b26a0cff5efe82078dec1060186d540ea8c43f8ffc2c30744c1988cbe6c2",
+        "wire": "234e496f2ff7492c0f932cbb069b5f9f9388f61085901c3f8f3d24a3cf81716d"
+      },
       "source": {
         "alternates": [],
         "categories": [
@@ -13,33 +39,122 @@
         ],
         "files": [],
         "kind": "index",
-        "title": "HHS child support income withholding",
-        "url": "https://acf.gov/css/employers/income-withholding"
+        "title": "HHS state child support income withholding guide",
+        "url": "https://ocsp.acf.hhs.gov/irg/irgpdf.pdf?addrClassType=EMP&addrType=EIW&geoType=OGP&groupCode=EMP"
       },
-      "status": "failed"
+      "status": "baseline"
     },
-    "https://oui.doleta.gov/unemploy/compare.asp": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+    "https://oui.doleta.gov/dmstree/pl/blue_book.pdf": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
-      "layers": {},
+      "layers": {
+        "body": "967faca8cfcb38969caf6e60bfaf6e7aedd35d088c81971aa764a8eb97120a6f",
+        "wire": "630755ac3cd25cddbb952f94961abcb6c5ce80aed86a7a1156397ab66566c01b"
+      },
       "source": {
         "alternates": [],
         "categories": [
           "state taxes"
         ],
+        "discover": false,
         "files": [],
-        "kind": "index",
-        "title": "U.S. Department of Labor state unemployment law comparison",
-        "url": "https://oui.doleta.gov/unemploy/compare.asp"
+        "parents": [
+          "https://oui.doleta.gov/unemploy/laws.asp"
+        ],
+        "url": "https://oui.doleta.gov/dmstree/pl/blue_book.pdf"
       },
-      "status": "failed"
+      "status": "baseline"
+    },
+    "https://oui.doleta.gov/dmstree/pl/brown_book.pdf": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
+      "documents": [],
+      "layers": {
+        "body": "14d6828787eef5d1250b37b8e78edbc9e8d1e6fd071021301d4e70f9013c06d4",
+        "wire": "9dfa25447bca57ccb4e778d06116d9a43cbb5e77bae6a6061a80e3a87c3cdead"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "state taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://oui.doleta.gov/unemploy/laws.asp"
+        ],
+        "url": "https://oui.doleta.gov/dmstree/pl/brown_book.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://oui.doleta.gov/dmstree/pl/orangebookhr14705.pdf": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
+      "documents": [],
+      "layers": {
+        "body": "69c0b9c39c7ffe9302c8fff3609ad9a8a7e4e926e85add8a6c8b56dd5fcbeebf",
+        "wire": "86836946fa33f912a9e9323b0394ba909f99823662172c3a9d0856b99aec0a64"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "state taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://oui.doleta.gov/unemploy/laws.asp"
+        ],
+        "url": "https://oui.doleta.gov/dmstree/pl/orangebookhr14705.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://oui.doleta.gov/dmstree/pl/pl_94-566.pdf": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
+      "documents": [],
+      "layers": {
+        "body": "f098173ff0bb7c5c5c5fcf691b2f9e08bce71d68014936dcee489e52d880431c",
+        "wire": "e3eff748138da277509bbb15a35d998717a3f0537098591757389b899213743e"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "state taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://oui.doleta.gov/unemploy/laws.asp"
+        ],
+        "url": "https://oui.doleta.gov/dmstree/pl/pl_94-566.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://oui.doleta.gov/unemploy/EB_law_for_web.pdf": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
+      "documents": [],
+      "layers": {
+        "body": "db10906492ea6254f92ac1eb1f636f45e9a166e8bf29afcbb500727b785e340d",
+        "wire": "6571ff580f2a2213f673fa1583cc2313e185647dc1281ffdf035cd19beaf8fab"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "state taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://oui.doleta.gov/unemploy/laws.asp"
+        ],
+        "url": "https://oui.doleta.gov/unemploy/EB_law_for_web.pdf"
+      },
+      "status": "baseline"
     },
     "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "35f0b7356037fa24f6d9d73989ebb55fdfde84047a3d2eb8117d57f8e002b7f3",
-        "wire": "5f0d323c913de6dbcee2132302321d2684a71d2e5052c521b291c6cbba65cd71"
+        "wire": "ebfe071d9462963f4d5242b265db052ee1b2376af061465c5dc033a171eba572"
       },
       "source": {
         "alternates": [],
@@ -53,14 +168,14 @@
         ],
         "url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://oui.doleta.gov/unemploy/content/strpt/2019/strpt19-Cumulative.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "0b7a9548fff41c16245e3dca49851d4532f1032039635630e802d53e420565b7",
-        "wire": "7c43b2e8cc91bf98ef2de4025b07bba91ce3add4a09ae11818467c07df397630"
+        "wire": "8e600214e28cb059da36282dff67929d21394161689606599ded1c7c443545c7"
       },
       "source": {
         "alternates": [],
@@ -74,14 +189,14 @@
         ],
         "url": "https://oui.doleta.gov/unemploy/content/strpt/2019/strpt19-Cumulative.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
-    "https://oui.doleta.gov/unemploy/pdf/partnership.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+    "https://oui.doleta.gov/unemploy/docs/app_form.pdf": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
-        "body": "e7657e95f56ce6b02c9dad927b5fc5ec8f48a6bddb2ec951a18f5f6654e22ebf",
-        "wire": "a6c59c630db6897bacb622865c926863b5ef05c41714633eb42bd99707d7b2a1"
+        "body": "8bc2b6d3f1a17765f90ade4fb830c63e0db353d4f1d7466249cefaa5bd58bf25",
+        "wire": "901778dd396aa7e9e456e00df34bf384b444315a3e873debdf90d8b722c49cae"
       },
       "source": {
         "alternates": [],
@@ -91,14 +206,222 @@
         "discover": false,
         "files": [],
         "parents": [
+          "https://oui.doleta.gov/unemploy/laws.asp"
+        ],
+        "url": "https://oui.doleta.gov/unemploy/docs/app_form.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://oui.doleta.gov/unemploy/laws.asp": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
+      "documents": [
+        "https://oui.doleta.gov/dmstree/pl/blue_book.pdf",
+        "https://oui.doleta.gov/dmstree/pl/brown_book.pdf",
+        "https://oui.doleta.gov/dmstree/pl/orangebookhr14705.pdf",
+        "https://oui.doleta.gov/dmstree/pl/pl_94-566.pdf",
+        "https://oui.doleta.gov/unemploy/EB_law_for_web.pdf",
+        "https://oui.doleta.gov/unemploy/docs/app_form.pdf",
+        "https://oui.doleta.gov/unemploy/pdf/agree_us_and_canada.pdf",
+        "https://oui.doleta.gov/unemploy/pdf/chronfedlaws.pdf",
+        "https://oui.doleta.gov/unemploy/pdf/istate_agree_bene_payment.pdf",
+        "https://oui.doleta.gov/unemploy/pdf/istate_agree_greatlakes.pdf",
+        "https://oui.doleta.gov/unemploy/pdf/istate_agree_maritime.pdf",
+        "https://oui.doleta.gov/unemploy/pdf/istate_agree_recip_cov.pdf",
+        "https://oui.doleta.gov/unemploy/pdf/partnership.pdf",
+        "https://oui.doleta.gov/unemploy/pdf/section301info.pdf",
+        "https://www.gpo.gov/fdsys/pkg/USCODE-2011-title2/pdf/USCODE-2011-title2-chap20-subchapI-sec906.pdf"
+      ],
+      "layers": {
+        "assets": "b7e67b472aa30a119d166894632fc26b5434eacab6a3a2c2fe582f033038923f",
+        "body": "2f7839d44c5da8a01940afec025a3ae9da35364e2168fd87d9bf36103ea8a656",
+        "dom": "90e185ddabd4b43dd8d754cf722c2ea7efb66083478a5d93fef34274cd541c33",
+        "screenshot": "acf8e01454c391cc032edaa2f493900fffe84f9151969fd7cc8a302dd5709bfd",
+        "styles": "25467acf1db079d397aa1056065d3c98435a1c64c4ab0e207c85b8eaa9a1d9e1",
+        "wire": "89352f7d2e1bb46c7c5cbb8f468fbcc23833f9f3f6e3bbaedd07ffb9298af3ab"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "state taxes"
+        ],
+        "files": [],
+        "kind": "index",
+        "title": "U.S. Department of Labor state unemployment law comparison",
+        "url": "https://oui.doleta.gov/unemploy/laws.asp"
+      },
+      "status": "baseline"
+    },
+    "https://oui.doleta.gov/unemploy/pdf/agree_us_and_canada.pdf": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
+      "documents": [],
+      "layers": {
+        "body": "2468e1cf6831811e0825381586915b01f282beda663bc2ef732e9debdf73e42b",
+        "wire": "c4ed5ab562672660ce622faf559274461b1d0f53a41b1b07b410932a6c83c886"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "state taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://oui.doleta.gov/unemploy/laws.asp"
+        ],
+        "url": "https://oui.doleta.gov/unemploy/pdf/agree_us_and_canada.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://oui.doleta.gov/unemploy/pdf/chronfedlaws.pdf": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
+      "documents": [],
+      "layers": {
+        "body": "a77b18acc04b17488d1dc98354ea37d458f1cb8bbcb842ff17729725de0995ff",
+        "wire": "9736a35a2bcd5e4c1e1912b53f677d2e4183912efb81215589ab1db5315a4bed"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "state taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://oui.doleta.gov/unemploy/laws.asp"
+        ],
+        "url": "https://oui.doleta.gov/unemploy/pdf/chronfedlaws.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://oui.doleta.gov/unemploy/pdf/istate_agree_bene_payment.pdf": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
+      "documents": [],
+      "layers": {
+        "body": "f73aacf3d30eecf3a263464d378653f4b86373a703f8c4eb504caab0dc3ddd27",
+        "wire": "041c77d316005a7445ace100db8cb7dc3847c36e893448a0a54a28d1991f78b7"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "state taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://oui.doleta.gov/unemploy/laws.asp"
+        ],
+        "url": "https://oui.doleta.gov/unemploy/pdf/istate_agree_bene_payment.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://oui.doleta.gov/unemploy/pdf/istate_agree_greatlakes.pdf": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
+      "documents": [],
+      "layers": {
+        "body": "4ac23101b20a997731da2077ff9f70ae1ff35b93aeb232de8abdffb4a29c2a44",
+        "wire": "156dc5c6c3cc587e0fbbc31e6aeee510b3a72a6260c10ea38ecd4a09c6f27541"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "state taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://oui.doleta.gov/unemploy/laws.asp"
+        ],
+        "url": "https://oui.doleta.gov/unemploy/pdf/istate_agree_greatlakes.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://oui.doleta.gov/unemploy/pdf/istate_agree_maritime.pdf": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
+      "documents": [],
+      "layers": {
+        "body": "cfd5f78682927012b8e4c8af447bd01dd2be77b67e91a948a9270020307a0884",
+        "wire": "3395c8ef8e57b44bb6cb5a9868834ae4144bfaa43da5b8e08f7c2ec2669077ab"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "state taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://oui.doleta.gov/unemploy/laws.asp"
+        ],
+        "url": "https://oui.doleta.gov/unemploy/pdf/istate_agree_maritime.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://oui.doleta.gov/unemploy/pdf/istate_agree_recip_cov.pdf": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
+      "documents": [],
+      "layers": {
+        "body": "f37bf376d023505a248883cd6b48e73950fd26e0356962be360dc85a54b81978",
+        "wire": "14ee1363a8561e6a1e5d6ad4268e22f1d2d5de00fba711a8f15b76505161c4e0"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "state taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://oui.doleta.gov/unemploy/laws.asp"
+        ],
+        "url": "https://oui.doleta.gov/unemploy/pdf/istate_agree_recip_cov.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://oui.doleta.gov/unemploy/pdf/partnership.pdf": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
+      "documents": [],
+      "layers": {
+        "body": "e7657e95f56ce6b02c9dad927b5fc5ec8f48a6bddb2ec951a18f5f6654e22ebf",
+        "wire": "cca9f25bc2894f625917b910bf0b60918f407b40da129b9de5e725e4d908e2b9"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "state taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://oui.doleta.gov/unemploy/laws.asp",
           "https://oui.doleta.gov/unemploy/statelaws.asp"
         ],
         "url": "https://oui.doleta.gov/unemploy/pdf/partnership.pdf"
       },
+      "status": "changed"
+    },
+    "https://oui.doleta.gov/unemploy/pdf/section301info.pdf": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
+      "documents": [],
+      "layers": {
+        "body": "185f479f759fa306ec670e204fffe0fa68d86e3b8867e5e47f0dd2538bcad9ce",
+        "wire": "b967d5dab518d51166f0ea2892098f64d213bb02a51589ac27390719c335f19b"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "state taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://oui.doleta.gov/unemploy/laws.asp"
+        ],
+        "url": "https://oui.doleta.gov/unemploy/pdf/section301info.pdf"
+      },
       "status": "baseline"
     },
     "https://oui.doleta.gov/unemploy/statelaws.asp": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [
         "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
         "https://oui.doleta.gov/unemploy/content/strpt/2019/strpt19-Cumulative.pdf",
@@ -109,8 +432,8 @@
         "body": "4cb1c0e8072e67b74bd16ed8e8df327f03bd69c36e61b288e778b3bccec48572",
         "dom": "7614646739db907b6b3ac276ae99e23c6aeab9a391fd880bdbe1ecfdf53c08a8",
         "screenshot": "ebca7167448f1b6a22ef2faf47523ba7a82e4df81fb461b882ca27f1fa4e6b3e",
-        "styles": "0d239b540b831761fdb00d88d26d5f88ae36a5f64d7bdde11531b94e19a54d08",
-        "wire": "29c6a92bdd2aaaadafa90e4678115d3c47d4e14fba700483de659b8cc3c4b179"
+        "styles": "696c9311cd8f19d8dbde2fc9c71ddeb60e4b0a755a86d34cafb2f80a2600c9a6",
+        "wire": "886978c749215c065ce0bf66d8e374afb25232b5cfd53b46658a733dca182761"
       },
       "source": {
         "alternates": [],
@@ -122,18 +445,146 @@
         "title": "U.S. Department of Labor state unemployment insurance laws",
         "url": "https://oui.doleta.gov/unemploy/statelaws.asp"
       },
-      "status": "baseline"
+      "status": "changed"
     },
-    "https://www.dol.gov/agencies/whd/fact-sheets/30-cppa": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+    "https://tax.ohio.gov/business/ohio-business-taxes/online-services/thefinderschooldistrict": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
+      "documents": [],
+      "layers": {},
+      "source": {
+        "alternates": [],
+        "categories": [
+          "local taxes"
+        ],
+        "files": [],
+        "kind": "index",
+        "title": "Ohio Department of Taxation school district Finder",
+        "url": "https://tax.ohio.gov/business/ohio-business-taxes/online-services/thefinderschooldistrict"
+      },
+      "status": "failed"
+    },
+    "https://web.sos.ky.gov/Forms/OccupationalTax/Form OL-S Single District.pdf": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
-        "assets": "e147ee80e5683bf78d0d27dbac175cf62c04888d44197ee100d267740b77c812",
-        "body": "8a95ad6aa8b4549fadfa2a56ab1d343f332f720c490b82618e7576433e1c8c1b",
-        "dom": "84df1dc0593d2bae08ab8d837a6a2302adb858ad0ff39d23411d5dc8062bce2d",
+        "body": "38201f24e8d7963613606bc37fa663e5df938fedce1123b456272194186216cd",
+        "wire": "1a16ea0a52f536c3fc1a5306100dfb1633cfaef56115b017b55f15a50989c6b7"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "local taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://web.sos.ky.gov/occupationaltax/"
+        ],
+        "url": "https://web.sos.ky.gov/Forms/OccupationalTax/Form OL-S Single District.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://web.sos.ky.gov/Forms/OccupationalTax/OL-D Dual District.pdf": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
+      "documents": [],
+      "layers": {
+        "body": "f37de5aa0558ca34d236af4dd41167234ddd5be2603b69bc72181ae8cf7fbca6",
+        "wire": "19a50d1ae1c347df1733a40d256bb4faf6c298b7e3194b60e2d3289a62428482"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "local taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://web.sos.ky.gov/occupationaltax/"
+        ],
+        "url": "https://web.sos.ky.gov/Forms/OccupationalTax/OL-D Dual District.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://web.sos.ky.gov/Forms/OccupationalTax/OL-D Instructions.pdf": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
+      "documents": [],
+      "layers": {
+        "body": "ec582eb461335a2b4e90665810cceea74b8c5d3e2f27259a69fb9603dce4284e",
+        "wire": "9b370e4790ab6fc11014216b325b524dc17649623d4556924ca82bf6d924c1f2"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "local taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://web.sos.ky.gov/occupationaltax/"
+        ],
+        "url": "https://web.sos.ky.gov/Forms/OccupationalTax/OL-D Instructions.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://web.sos.ky.gov/Forms/OccupationalTax/OL-S Single Tax District Instructions.docx": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
+      "documents": [],
+      "layers": {
+        "body": "d4db28289975d826311f7b6b1761f28761a00d0d71f53003c4fef3c0792eb141",
+        "wire": "0edc5d11022eb776d112c9643d208b996fee4ed68c4ac1d99d1d5524f78d9ff5"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "local taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://web.sos.ky.gov/occupationaltax/"
+        ],
+        "url": "https://web.sos.ky.gov/Forms/OccupationalTax/OL-S Single Tax District Instructions.docx"
+      },
+      "status": "baseline"
+    },
+    "https://web.sos.ky.gov/occupationaltax/": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
+      "documents": [
+        "https://web.sos.ky.gov/Forms/OccupationalTax/Form OL-S Single District.pdf",
+        "https://web.sos.ky.gov/Forms/OccupationalTax/OL-D Dual District.pdf",
+        "https://web.sos.ky.gov/Forms/OccupationalTax/OL-D Instructions.pdf",
+        "https://web.sos.ky.gov/Forms/OccupationalTax/OL-S Single Tax District Instructions.docx"
+      ],
+      "layers": {
+        "assets": "e49595a8aab8e5b2ab2cd47e520422236846830de1f3a8b62ac49251eef61d72",
+        "body": "82e3bb369f8ab8ad5eb61f9b2fdae6f0ec681fc1cf12db12744902a7e3eec95b",
+        "dom": "1f02059a157204d5e7321aaf46dbb4dbca54e96eb3e22b379e5542e77d5de8a6",
+        "screenshot": "d1ddebf9633301e0b6fc0c60f88b7bb1d65991bf03c9d6fd6d83a0bc12599ce7",
+        "styles": "d617467d748e0d1c078269a26507dcbafd1a44ad8374afece3e588b06cb1fc8c",
+        "wire": "762517879a3c23ee61aa5deab7f82a608cc45df4e50aa76c8d0dd3deb327c6d7"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "local taxes"
+        ],
+        "files": [],
+        "kind": "index",
+        "title": "Kentucky Secretary of State occupational tax district forms",
+        "url": "https://web.sos.ky.gov/occupationaltax/"
+      },
+      "status": "partial"
+    },
+    "https://www.dol.gov/agencies/whd/fact-sheets/30-cppa": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
+      "documents": [],
+      "layers": {
+        "assets": "890744cdac92108156e22de02da891b3d5f5de5bb54088e194808f7363088b81",
+        "body": "e7425965a3c01bd2a44451a2a95a8b4baa2dbaa6cf3b085d8069ebfc2368e40b",
+        "dom": "cc8b5d59b6c50ea57122595ba9228c32e20582268ae1664bcf17957674aad9e7",
         "screenshot": "cec46c7c1923159086f56f78b108914165367dffd81b2041f8d96dd58ee9a775",
-        "styles": "d7358b1905ec1873ec4fef7c380eebcafe893ed63e1021eaa2aa387194db1af1",
-        "wire": "a52b1e592a8244f924aff10e42d85396da608794cd560c77808835536db0a4a7"
+        "styles": "fabf70aae78913b9cdbbf9d6af1ba5710ec28f8750a2d55b2ca64e753c5f558a",
+        "wire": "47ac312fe217329cd70491e23f107fa6a54ebb9b8d4736bd31ca6ca2865d8db4"
       },
       "source": {
         "alternates": [],
@@ -148,7 +599,7 @@
       "status": "partial"
     },
     "https://www.dol.gov/agencies/whd/minimum-wage": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [
         "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FLSAPosterPolish.pdf",
         "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FLSAPosterRuss.pdf",
@@ -168,12 +619,12 @@
         "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/minwagecn.pdf"
       ],
       "layers": {
-        "assets": "487016e2b11e5d14d8bc96d1e5d47df93e989ce7c4e306c6e7859de47bdf2507",
-        "body": "33250e99b207373072ca704fbd29e8e78d7ca0d81bedbe5e14970754d3aafa44",
-        "dom": "00940aad724b387f40c3a7d4fb26172405e6cf797c5927fa70f1c841006b0543",
+        "assets": "3d7b70cc71318e5a6d01e1fcd0a639c3bfb5b85e158acc37fed739b5977f4dfc",
+        "body": "866a4ef282044b7e555fc749d3a80ef4ab431bba20aeaca953849df0e2bb5631",
+        "dom": "21d915f6ec9195911edd1f4f77a8a1b6fecda76cbbb88eabc55b55daebaf3d36",
         "screenshot": "cd671eed73c5ed090d87164c9a4246327e531131b12588f3ce96fcd34c1fa6fc",
-        "styles": "71d2c1a1c1e58e49685741604fab508af43ce04c32b39194a6546233789b779a",
-        "wire": "0f479b22d6b2c0f084ff1209b97a3899ad99bfb4cc7568218f9a107484b3d243"
+        "styles": "011df6497a91ebe194192f59030c0a595af77dac32209ff6d1e3464430c4a6c1",
+        "wire": "fd8d9bec804a976bb5b8e18228ae6cc55441c701eaef6c0e62800e9c06e70d67"
       },
       "source": {
         "alternates": [],
@@ -188,15 +639,15 @@
       "status": "partial"
     },
     "https://www.dol.gov/agencies/whd/minimum-wage/state": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
-        "assets": "a7bb1bc8ad4768694999b1c5b2430eefef0fb44adf520e6609852424a7de584b",
-        "body": "928cc6812ef4111859466aa56935ada76062873d9f37685d5b4906275ed6a1cb",
-        "dom": "0de4fbe3ce33974138a716151f14238d4b70a6a497c6c638ce4445b55622b8da",
+        "assets": "34c1075c1479124563543f7a295cb12cd6a03fe31575423828368c063dbe304c",
+        "body": "2b1cb61b3882040d7a85852aa2df962c0fdd7cc5db3e3379f61d81404c454c7f",
+        "dom": "67ca69344094df1b96849fd4e1cce553e8e9d520731e331b75a4e06cf7927d5f",
         "screenshot": "4cb54b016714b6f4b35644cab9d5d9a79be399b3eef277384010c8dd50bc35f9",
-        "styles": "fcb8fae2e2cbd1acd246ebdae12d471d9c2a897de6fcdae4b59b1b5b1d8941ec",
-        "wire": "ff9af8e88d9c413dc1a14b0c5c5d47498de51f838d5b2e3e1cac370269e077f5"
+        "styles": "342374d333e8c20ec31865867e18b0bb9b8b9fa6c8c30c8c891c0e1a39879420",
+        "wire": "0a44644c9ea4da859f7e8f067fcbd153c07a160148130723e2d8780b24457f73"
       },
       "source": {
         "alternates": [],
@@ -211,7 +662,7 @@
       "status": "partial"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FLSAPosterPolish.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {},
       "source": {
@@ -229,7 +680,7 @@
       "status": "failed"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FLSAPosterRuss.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {},
       "source": {
@@ -247,7 +698,7 @@
       "status": "failed"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch10.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {},
       "source": {
@@ -265,7 +716,7 @@
       "status": "failed"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch11.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {},
       "source": {
@@ -283,7 +734,7 @@
       "status": "failed"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch12.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {},
       "source": {
@@ -301,7 +752,7 @@
       "status": "failed"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch21.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {},
       "source": {
@@ -319,7 +770,7 @@
       "status": "failed"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch23.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {},
       "source": {
@@ -337,7 +788,7 @@
       "status": "failed"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch25.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {},
       "source": {
@@ -355,7 +806,7 @@
       "status": "failed"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch30.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {},
       "source": {
@@ -373,7 +824,7 @@
       "status": "failed"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch31.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {},
       "source": {
@@ -391,7 +842,7 @@
       "status": "failed"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/MinWageHmong.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {},
       "source": {
@@ -409,7 +860,7 @@
       "status": "failed"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/minwageHait.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {},
       "source": {
@@ -427,7 +878,7 @@
       "status": "failed"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/minwageKorean.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {},
       "source": {
@@ -445,7 +896,7 @@
       "status": "failed"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/minwageThai.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {},
       "source": {
@@ -463,7 +914,7 @@
       "status": "failed"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/minwageViet.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {},
       "source": {
@@ -481,7 +932,7 @@
       "status": "failed"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/minwagecn.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {},
       "source": {
@@ -498,16 +949,56 @@
       },
       "status": "failed"
     },
-    "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+    "https://www.gpo.gov/fdsys/pkg/USCODE-2011-title2/pdf/USCODE-2011-title2-chap20-subchapI-sec906.pdf": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
-        "assets": "6d8c976ede80484f7ed95de24e37006ce6800f139707920a9e9d21eeafde0420",
-        "body": "18461707213cf600ea8938983fdfb346a37ad04e8afa768c5e43a5a803cc8467",
-        "dom": "ef977d068a77442e1832fba2a9aac417de1668a9ec54106a052cbc8e574515b7",
+        "body": "b19a4f7d50497b563f5ce6ed9c43740daddc63eb96616f891d9e4eeff3082df8",
+        "wire": "956c709936759d527ecae140d32a2b5bb5d3fb58ab35339da2b313f43f0186cb"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "state taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://oui.doleta.gov/unemploy/laws.asp"
+        ],
+        "url": "https://www.gpo.gov/fdsys/pkg/USCODE-2011-title2/pdf/USCODE-2011-title2-chap20-subchapI-sec906.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.in.gov/dor/files/dn01.pdf?lv=true": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
+      "documents": [],
+      "layers": {
+        "body": "5eb64923aaa1b0f21c105dd64ab318fef290b232864109cd571d7bb9375b5315",
+        "wire": "99847105e6ab66cf7e15ea4f450c2f3098d0316828fc98775e9820fb5ee90886"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "local taxes"
+        ],
+        "files": [],
+        "kind": "index",
+        "title": "Indiana Department of Revenue state and county withholding notice",
+        "url": "https://www.in.gov/dor/files/dn01.pdf?lv=true"
+      },
+      "status": "baseline"
+    },
+    "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
+      "documents": [],
+      "layers": {
+        "assets": "c769dc27badf041185d619d9737602cf9a72727379925f4a7900d14571131349",
+        "body": "b34b5632dfe6f1ac2c0f7180d445cf8dc0326d88f46b930e9634438ebdd9c935",
+        "dom": "ffd8592a5a72c74ee22b94cb425e35e9a78273a553b873dffed8a7c4bcde9183",
         "screenshot": "361c738ca8df0ca0993da9ccba4550f44aebe3921bed203f671a307e0176ec75",
-        "styles": "d0353159930cac02d0a5ad45b3a2c0e8c98e55fa69793c432e5818ff6c890ab2",
-        "wire": "7d6e86eb4630107613598868e93d9493849f85b77cdea576e1382910c1fc19fc"
+        "styles": "ee9a6c4302438d30f123d3969d8671d65e1f0ae2e987f9fdef10c5817221c729",
+        "wire": "bd1a61dd8833b649ae41c88817e6bca78f47a64bd96bc2fda4f6b2fee3bcc20d"
       },
       "source": {
         "alternates": [],
@@ -522,7 +1013,7 @@
       "status": "partial"
     },
     "https://www.irs.gov/irb": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [
         "https://www.irs.gov/pub/irs-irbs/irb25-52.pdf",
         "https://www.irs.gov/pub/irs-irbs/irb26-01.pdf",
@@ -576,12 +1067,12 @@
         "https://www.irs.gov/pub/irs-irbs/irb26-49.pdf"
       ],
       "layers": {
-        "assets": "d301f69331b034a75626b557a70037b0fdd73eb810915e4772eda212d5ec24a1",
+        "assets": "9dc90340a1cec94a9ff3ba6915dfbfee4bd126758efd29bc15065ed7429d3540",
         "body": "e8dbf8cd7c8bf1dc3dcf4f4cde604d381bc47bc6415bc885f17dae27953e045a",
-        "dom": "314010b53117756c15bf6dbbacf23980e20e77f7aa0c0e37ce30ff85dc5fb2be",
+        "dom": "3e493f45909bd4a7b1c1951eb4036e6654e9389976db219562ca88845a1ea02e",
         "screenshot": "f82190f764e9717dd7f292e3e7931b752cf86518ce3a732796f645d9283ebeaf",
-        "styles": "dda1556946f5cd15efed208b300ce84a0f73ac5990129470ed75b89ef5c80023",
-        "wire": "99a831e8e0a8654e1521736883ccd66dfdf094d257b746d36805113b20276742"
+        "styles": "031b432a0752d682a853d1b05c8105ac81e705c4b035af4c891d0dcb9b3d8a54",
+        "wire": "abd1907b2f27fe19f7123cb887d22159bde260041cb67f3905e7e47017bfbe21"
       },
       "source": {
         "alternates": [],
@@ -596,11 +1087,11 @@
       "status": "partial"
     },
     "https://www.irs.gov/pub/irs-irbs/irb25-52.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "d49ba1fb4b4e696568d391180a85da1da413b52b770f54974b9b7f42669b1588",
-        "wire": "bec8e59c0b2598bfab3f709f75bdf4df968f6a2c25c2d4a70f49104842db948d"
+        "wire": "f22ec0c31d09feeaff44a808e5e329be97d745726551a9fb01f644d6b399733f"
       },
       "source": {
         "alternates": [],
@@ -614,14 +1105,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb25-52.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-01.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "96433b7038faca2706633cd59f7a6d8a6c784408710e069830868e348237f044",
-        "wire": "28f9caff1a0c8bbb77b7f605bad68b97e12391101f140aab87e16c33313e1e08"
+        "wire": "7014004712f7824f7fe20419781948abdf6896e5aa1bbf740b73996c085f3ed0"
       },
       "source": {
         "alternates": [],
@@ -635,14 +1126,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-01.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-02.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "6a9f27be10120ff2de34f1e9748119a871a57b546d31fe3264edcfe54d445443",
-        "wire": "7d008ca717bc5600f5bfdfbd037d147bbfe40766f9dd2163d9ef00c712a9e9ad"
+        "wire": "91eb525199b2923b1ac5d425eb6b3fef59b991f06772a7d23b8f60bfce4a35fc"
       },
       "source": {
         "alternates": [],
@@ -656,14 +1147,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-02.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-03.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "19e070df0e4565afea64d09fd72d9194b8a62f96bd04943bb0406a4c77ce0f0c",
-        "wire": "b33b816700e9abcef490aef5eb07c73e812d8ee5cffb2f23a93177bf73db1c87"
+        "wire": "3504e3c6914333aed15c3dd98b590b56bfa96512a7cbbf8a8ae390f2635bd088"
       },
       "source": {
         "alternates": [],
@@ -677,14 +1168,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-03.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-04.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "8144aab7a17f535ade69238bc670caa7336d4e8e6cfee494a02f4bb8b691d199",
-        "wire": "eac743ca694ca0cd43ee06892cad4a02d44d2793fbd56ebf53c56413fa515d32"
+        "wire": "a5339d5fa0c5661e196213069691f734a05a467c2be44ac0ac20c3ccbcf63673"
       },
       "source": {
         "alternates": [],
@@ -698,14 +1189,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-04.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-05.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "cc6bb495e9502b5e6d79ca592f686f9a44a1f9996b27a4bad1a4f82c5ca0a54c",
-        "wire": "92de1baf337340d6d6b0fd8afaba1d2b742ced277ca53d49c3d13d11d82313c4"
+        "wire": "284850d89a709ceb36ceef5ecc69c2cdfd1faf70a48880e10255ca01fb90c13b"
       },
       "source": {
         "alternates": [],
@@ -719,14 +1210,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-05.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-06.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "de89e2ed782de1212fb60c811eb6ba043072ccdf06b4c8587c07e769106c0a5f",
-        "wire": "dc37f04d6bf16ccd91ecc8374cb9856806ea3b4f9a197063a560cdfe8bd23d34"
+        "wire": "4305b0c5fa6d2b96503fbe90cdd97967b229a05e22a579c6351291dfcb6fb137"
       },
       "source": {
         "alternates": [],
@@ -740,14 +1231,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-06.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-07.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "1e00f2644ebbe1979607ab82c5849c2bad3450be53195c623891daf813e37853",
-        "wire": "2fdb9b7e79a95198912ca4bd80233d5851ebc112b4ef735377c9bfd192769070"
+        "wire": "b7c171312c33c58ae578c27ca0ef07d3e293b82c20d6f892cc330f68fdb19e91"
       },
       "source": {
         "alternates": [],
@@ -761,14 +1252,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-07.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-08.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "ac3604bf1e9fdc5714a6201e6afa287a5b83b7b0553902033f7a163d73cfc0bc",
-        "wire": "56d1a9b2ce723b59e1e6163c56734a698faee8b0ec6e02e477673f01a8d7404f"
+        "wire": "4410aff7477e652ff7147e0db0bdb8b0bd8372214bfebdfa9dd8938c8d640ff4"
       },
       "source": {
         "alternates": [],
@@ -782,14 +1273,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-08.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-09.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "3e045fd585fc3cf3044d613b2274acfab3ef80361c952e75a0560cccc1067be3",
-        "wire": "10023ecc8e318e581828556326cd6c7d02c37dfe0b360edf0aa6a317f765a02d"
+        "wire": "c7927b8d178344c9cde8c5751b4c947ad49583a2f7b3750fad678b8eaf51e135"
       },
       "source": {
         "alternates": [],
@@ -803,14 +1294,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-09.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-10.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "1daac44649ff595e456677a585170b537c204274a9b8c53745db56f2c4d17d9d",
-        "wire": "adaaa73be3016b60bb2da2a6a8f2a94c73f50ecae2d8dcebf924fa8f4104f8bc"
+        "wire": "4aa676fc527c09690de8f0109e14ca288887037e2b12930c2e22300bd16932fa"
       },
       "source": {
         "alternates": [],
@@ -824,14 +1315,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-10.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-11.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "28826a3a92c47ce31d3842828095bc008a8eee35b1bc2557948c7a4602689f3b",
-        "wire": "2da5e00bba53bcd0a63cfaf083218ef5605036bf8154231c6d720e53d6bdcbdb"
+        "wire": "87fb9c282707cdee175ef4494aba5d88c7dbbbc78aa0cf2346500ad4f95ac4e0"
       },
       "source": {
         "alternates": [],
@@ -845,14 +1336,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-11.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-12.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "e535047ad71a5236d8d9e93d6b1999e117892c9db974f15d800d46b11bef99ea",
-        "wire": "6ba88cabc305efdd0c94b8ac530e4b43775e1cf9a30a5b0cf723893994ab8ec8"
+        "wire": "31b5f667a1717026f5d2e3e9067bb7b443931f9f30a504f8a24e668b52b25578"
       },
       "source": {
         "alternates": [],
@@ -866,14 +1357,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-12.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-13.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "6908fb940a309dc47af1a2cf2ec046da1b8df4ea5319fa1b90afa91a9baaf8f8",
-        "wire": "17aa2ef455fe007b4054ef6c4c8f2c2f8fe06b7c005602d89c9cce39366d94e4"
+        "wire": "2a7ab6a9dfd721465b92b250f3e314d134d7db23b3c076f08f76f7288af2f70a"
       },
       "source": {
         "alternates": [],
@@ -887,14 +1378,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-13.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-14.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "ab8c89fbfc7016720b58b6bcf15beff813954e33b7c6151241800ec1cc4a9e52",
-        "wire": "d20fd0e5767fdd33c3c6fc33d9855fa0cf79ad2ddd0b472599da6e5af938cd42"
+        "wire": "1dad62708ccb9b06517fb335abefbab7bb344151f19dcb5f3375cebbcc1fd9cc"
       },
       "source": {
         "alternates": [],
@@ -908,14 +1399,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-14.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-15.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "0fa3faef0f046b83488156ce905e9023b4a09491aa69a62f0a35a82b3856cb68",
-        "wire": "ac91d6430507fd3bf2a6edb90fb8bc0d4cb4aa35083745039981e762df7a835f"
+        "wire": "921ad708a6f1f00dea7fb36f86f143d5cea94dca092f832bddca57121329eb21"
       },
       "source": {
         "alternates": [],
@@ -929,14 +1420,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-15.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-16.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "702aa8c7f76a7b6af66ae450ebd46ed3b901c723e4fdd94a660c28359d18121d",
-        "wire": "10f931330494aba797d63e02533a4b0a5e72d93f910c1c6f0fff240914f74073"
+        "wire": "d3c0c259c6ffcd9f8f9b5e6f0261cc838490c0b8714818edbf1ad46518aa0b36"
       },
       "source": {
         "alternates": [],
@@ -950,14 +1441,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-16.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-17.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "6538b0a59688afdfcd4c496fdbdd9821ccc108432d1ab9c92be6ee5c489ecda2",
-        "wire": "a4fc44c3d67f77f4b78bb68e3e44f4e0b4df2e33951d33e3f6ebb893aec5e0df"
+        "wire": "8efcff5c4604d08097183d3b9a8d2c061837dbe7918afc562c5df763bac94ea3"
       },
       "source": {
         "alternates": [],
@@ -971,14 +1462,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-17.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-18.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "7a424e393915da2218968067bcd0a1c1ab758e13102c07796e2ca37a4b1f6cb0",
-        "wire": "d9a7645e2543e3b5cae52a2d0155e99d68cce7198bae798335cf75375e1fd74a"
+        "wire": "a99003fc75c9bdce4f46737b2e7d16e9341dc356a4c5c7fb2735dd6a7f481e70"
       },
       "source": {
         "alternates": [],
@@ -992,14 +1483,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-18.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-19.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "9eedef15a7fef7ad7320e2918921378bba7df4adf049c41619fc73292887434a",
-        "wire": "a5a4226d51c827b0dfe9581b3b07c6ecd0d3df2d567e4f2d130c1d99890843ab"
+        "wire": "18ec4bc2014837dd5701e4ac8b2b2f1da7ddaa64b3ebf3c5685f4831bf2d52b9"
       },
       "source": {
         "alternates": [],
@@ -1013,14 +1504,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-19.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-20.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "51c4b1cb642c4d9703b9b6ff077f9bae5066fce53b6941e473acfd373532d766",
-        "wire": "b733c3e3379baa9898837866595c7f96c1dfa2b7253a89f5ea29fb1a61212831"
+        "wire": "c2dd00b1c549c9b1c7c1f209ba4b5da9263088042c2e58e3b09989b95810cf9d"
       },
       "source": {
         "alternates": [],
@@ -1034,14 +1525,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-20.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-21.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "4b94a846f9fe115141d78eaec7eb98991c35954c9d1d3b0c131e1788afa807b2",
-        "wire": "f9efd00ced1253b4fe404f0022e1612f1308d182c192bbce014ce65c6e09bf24"
+        "wire": "ff664279ba1aeb6cdc01883c7f6baf7d62366a09ed4e272e9725ff0f3b14f55a"
       },
       "source": {
         "alternates": [],
@@ -1055,14 +1546,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-21.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-22.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "ee364d94f3b589274e36cdc7ce6bd9cb3c7a6c3d13599ccce297e2aef62c55ae",
-        "wire": "41dfe3e89b2b9cd7da46672fad8bd86ba49ed774856d0f963dfecffa5f89099d"
+        "wire": "943cd66e9dd0b38d961783d3cf166d5ceea23fcdcc0be05fba8ee655bd7fc150"
       },
       "source": {
         "alternates": [],
@@ -1076,14 +1567,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-22.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-23.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "44191d4a0fed41e7ed0568d8b8492639d1ee995b966bf6d8f516fb43060975f3",
-        "wire": "3eee0779e8d29fbd89efd1ff91711095977e11cb0d1af637535557d5c60c1876"
+        "wire": "0f8939131e2a75d7658739fa38e2331befc7e31d199217ceda4968c77b7f8d71"
       },
       "source": {
         "alternates": [],
@@ -1097,14 +1588,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-23.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-24.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "28dbffafdb20722d27c7a5c5ee161296d7002be65dd3e540d3ac065e0f1d3aa9",
-        "wire": "7a9978c2eb536377f228388584a447eb5c6d902541905dc928193f2fad32aebd"
+        "wire": "d72ae56a69cfcee903e3ad6d082ad767e2c1c80f1e3d8c0a5e423c5c725a25c2"
       },
       "source": {
         "alternates": [],
@@ -1118,14 +1609,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-24.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-25.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "ac44adfae41aa4190e0d5dac2e9dd9490180592023fe94c7f35237b1129aceed",
-        "wire": "0fab7e250197e38df0069bbe98f5d113d6e6ec45b39e0f9fce6c855d1479f755"
+        "wire": "25249fe18c1724056478d3f3be9aa6c58010cbd48f7976272fb811d49882a833"
       },
       "source": {
         "alternates": [],
@@ -1139,14 +1630,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-25.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-26.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "9c7d7728a75e4cbbb52eca6e0f26ef846d37d0fd801a1ca056573c49721391ae",
-        "wire": "b1f11ce4fa5d90c658ed95533a5811ed64688bd888f13a448a8d19317549fa88"
+        "wire": "078dc50a82507f705d638df360302c444024fb35d76912ed8165f3f77c372733"
       },
       "source": {
         "alternates": [],
@@ -1160,14 +1651,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-26.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-27.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "4ceb96a78a360e1e28987a3d2c305abaa6292c87f910064b5d3918f0af121246",
-        "wire": "9a52cae2abb425340a1e57e41b9ac97865559397159628004cc8c4c8d3e69911"
+        "wire": "b9f1f480cd1f4978b55df50de67d42756bb286b5eca72aa9c746e09f8d7e67b1"
       },
       "source": {
         "alternates": [],
@@ -1181,14 +1672,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-27.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-28.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "728e8928229341ae4fa4d157874bfb14591e2eca03a347b2de7facfd5a1fb12a",
-        "wire": "7fa06929bc66b05137e6bfc34344ceaa84ad61d338aba81e40f3cd219d5495e4"
+        "wire": "ca86466c00ba330ba872e91d6eb2a6423165b8f53d24a10e2403a80ba83659cf"
       },
       "source": {
         "alternates": [],
@@ -1202,14 +1693,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-28.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-29.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "ba14ab76bf382cad90b7feb20fc443c4bda5e3743878fb4f6b2d79b8c8ef18cd",
-        "wire": "c5c438c8174eed1132f2a999c73d41fca2b99083ef9e8f61dbff6bb2a7933074"
+        "wire": "89d831872f1a44a69405d5863689d526cb28ee0d944f6b8c13c292ef1fa63f6e"
       },
       "source": {
         "alternates": [],
@@ -1223,14 +1714,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-29.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-30.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "1ff685c5665f7374d2b5c53f9d2f06c44432cc6c7baff7f12171a807319bb2d6",
-        "wire": "05b5eaabf0e86e10f0679da1b1b5c4b61284a3ceb71a84dc30d674b7a605557c"
+        "wire": "b6696c39e0214690c863c637d4f9fb680689e53dba138f6e25eb40196e692ae8"
       },
       "source": {
         "alternates": [],
@@ -1244,14 +1735,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-30.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-31.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "d1c8054229ad1430346847f8dac38d46fcde3bf3842aa58a9ca435531c12c3a0",
-        "wire": "561e0a3008fc64dd5cf5a444a18f9d4957ae8a10fc4caa1f987fc3ecd6eac5c4"
+        "wire": "6005e07b08cc71848cd4ea6db0e3cebdef55d1823ed372e2463707616499be1e"
       },
       "source": {
         "alternates": [],
@@ -1265,14 +1756,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-31.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-32.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "47a3fc48ef26db7319281dd1bac32e50286bbf3723acd9ff0640a38e1e68e76f",
-        "wire": "b600233b613c88ba0d10aeedbd68a2019ea5cef2996926e9d06bdc5e7823a0f3"
+        "wire": "bc9de504e3adbfe57d4e04809048c91c4dd27f1c93a243aa95a456e29079a3c1"
       },
       "source": {
         "alternates": [],
@@ -1286,14 +1777,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-32.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-33.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "7ac7e959560b9b891eef6933c5ffb56407e162662535d89c6cab180406a7f671",
-        "wire": "29c133f93c8d3c162ca651910c2a80d95eefc620e9869b8ce142d5510a910525"
+        "wire": "d0015100ba9f98580bde9da6d78f94c55ba17cd91dd93c7c66bd8435a830c0ae"
       },
       "source": {
         "alternates": [],
@@ -1307,14 +1798,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-33.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-34.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "8750b9a0d69d9b28f31d3a5dc8c1fe180dd3e27a9f93eb186667221e6bfe10a3",
-        "wire": "e32eb3b31c9f81f93aef3cf4a2e6a61447d93674ca6ee5eeb827e5d5df174373"
+        "wire": "5461defb1e947f15efd4b1b8c99e593087c3784bbcf289c28f997b410e787ee6"
       },
       "source": {
         "alternates": [],
@@ -1328,14 +1819,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-34.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-35.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "57481dd67f7209f2fd3bfedde3459375f36dae3c9236f1d3bfa2c69183f915db",
-        "wire": "ec6b139e3c30859b6ce079402f0f5988df0da9718fb7f56f62682299e1a84429"
+        "wire": "2a857c3f30afd20d6cf1cb09fd89746059bc864435eea1e67e365e8a85c1b950"
       },
       "source": {
         "alternates": [],
@@ -1349,14 +1840,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-35.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-36.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "cf281b729b65f45607f06d89a3056e21187193f82879c9e0fc3143c401a502e3",
-        "wire": "1e64b4d202e2c738a5a63c16e455e43556066dbfc59c6f5cc3f370a68ae6890a"
+        "wire": "8fcb4a55e602f99976e5f67580af59b021144de39a485979d4451d9734a4fe82"
       },
       "source": {
         "alternates": [],
@@ -1370,14 +1861,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-36.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-37.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "2692c05ac49fb8889256275dd98843501c1d67a1d56b8cb86a0d4a856d0d8654",
-        "wire": "ccc9f7a209b4a4971dd915082326e64b5db0cd9deaf98211ec38f1809d0d9ca3"
+        "wire": "04790c38ed382239b26bead31b2f0aea0009627143c9231d84ff76e38985072a"
       },
       "source": {
         "alternates": [],
@@ -1391,14 +1882,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-37.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-38.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "cbdb71565f7d672977a5f8823e854745c3b241c8862f76d35b24fa394c3e3a01",
-        "wire": "e486eb594a83293445ac93c8af4add8c19ff357a15f3009bd15ca49e67dff8e4"
+        "wire": "df58b436edca43a00d50a41f0e8a652d1438d3a7854de3d59d934dc01576051c"
       },
       "source": {
         "alternates": [],
@@ -1412,14 +1903,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-38.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-39.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "d7771a6ba17cb11242ac1dfeb23c71b5ac042b6d58666f16181b66b859a530a1",
-        "wire": "d3633b46c5ec56f59789f29729097997ae6d4845877cb7312e8c5474f1de9e6c"
+        "wire": "56e1e7648a8310f1f43bca2771997c13946b0c31c654c30fdc901ce2e0a33bc7"
       },
       "source": {
         "alternates": [],
@@ -1433,14 +1924,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-39.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-40.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "f254bb8d45a803e16295a1079ee8da90b19b9d22f2de84d19caeb16c47bc5125",
-        "wire": "36b2368d0da559c12ff3fac70b5cf647a1c81a939c6a4265976bd4d27f3902a2"
+        "wire": "9d7d7d95042cd788b04e07cfb0e942b877b5e0af3051e83b8c7712c21e87c50d"
       },
       "source": {
         "alternates": [],
@@ -1454,14 +1945,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-40.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-41.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "51f7a6c18f2867834001dc5469d4bc89909926dab883ae6459f51ee970e4c329",
-        "wire": "150302c394806a8662cfff279d9b95d46c1f1a0f1ea73a0cad784783291fd9dc"
+        "wire": "1df2c6a73d228816b45cc68c4f80f00f038384b7466153014d9796236f6a5c10"
       },
       "source": {
         "alternates": [],
@@ -1475,14 +1966,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-41.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-42.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "2c465606b0237fc58d86a9895e2223dd7ecc3646c8745353e3be655a90da694e",
-        "wire": "3c7c0cbb9a320bcaea2d607b83f4aa4426d680006fac4621af04acb682ba960f"
+        "wire": "86dd2570f2d68b8c4f4d51c5e4de41ffb5361f5278bb06cea59aefea7386b038"
       },
       "source": {
         "alternates": [],
@@ -1496,14 +1987,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-42.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-43.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "eb43afb12d6a7f0ee348f56dc366b5f096eb167003175016b6b36d1e4affd68d",
-        "wire": "cff23c90573127c232c73b7d3cd6e8146f18755a0e05a7161469651084e3607a"
+        "wire": "7cfac016cd306fb7fb03f0227cdfbe5780180acd1bdb24ca2e024e1c7e7a19f0"
       },
       "source": {
         "alternates": [],
@@ -1517,14 +2008,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-43.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-44.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "05a5389671bfe4922a18d76a284cd5f7310b10c893804cf31741509379e2cdab",
-        "wire": "0b4cbc435fabe04821e0794d8c52c22ce20ac6077d52707b506bd79af5b82ef1"
+        "wire": "bbb27cc9a050ee11a6a155120aa59130f86a1604c9cdb4f1cec0c7806f06e25e"
       },
       "source": {
         "alternates": [],
@@ -1538,14 +2029,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-44.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-45.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "e0bc575d6ba9866f64b82a20ee99c40af7a48f8fbcf7e68736de802cc636d275",
-        "wire": "858600755b46f62e05e3774c29029dde753420e57f5d2e9a1e39ec48f92ad024"
+        "wire": "46cdd893cc923296afe25d97aefd0795948718ec025e260cbd042afa73b726a7"
       },
       "source": {
         "alternates": [],
@@ -1559,14 +2050,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-45.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-46.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "579afc8283d48ab4482fb7836a5c9e388d771d3d28300428d2d40845e36f8394",
-        "wire": "cbb3e138fa2c2757a76f90825647836090da286ed4ac76070add230949383e97"
+        "wire": "edc48c5a0c678082c56431b021817f479fb0a9ea867b0a70582ee34fb61f64cd"
       },
       "source": {
         "alternates": [],
@@ -1580,14 +2071,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-46.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-47.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "47a4ad7a9867973b644f06886aa2cf5d153e5d4b6d506e9d82be392dd750e971",
-        "wire": "b2cfa9a9fb6f41fd660abf7f88469b2d5f27ff0f56c900eaaa9fda0a3d70694c"
+        "wire": "82e259c57e0ca15282ab0a68eae4bf689c58693c46e2db8a2b1125656f8e388a"
       },
       "source": {
         "alternates": [],
@@ -1601,14 +2092,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-47.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-48.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "83d433950576ca5a70bdab530ac52a2e439ee7bcc2d900cb418c97f1888d973e",
-        "wire": "c152cdc55effb1c70d93cb23875d77e403759a072646486ed2fd025083857598"
+        "wire": "9fe17fc5096b318d21125e80b08b94a87168fc0e5a056f6fd591df509b42f013"
       },
       "source": {
         "alternates": [],
@@ -1622,14 +2113,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-48.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-49.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "9aa7095e623789425a1ca9e03dd1eec0bb04393d20ebfe857e85d13b3818fe3d",
-        "wire": "c1d027689b2012ff0bf3fe7829b098326868e97ee63191eac9a141cea517c686"
+        "wire": "5f83ab86c9b853cb304e3891253fa5ee11e10a14ef3c153bde80255160e302cc"
       },
       "source": {
         "alternates": [],
@@ -1643,14 +2134,14 @@
         ],
         "url": "https://www.irs.gov/pub/irs-irbs/irb26-49.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
     },
     "https://www.irs.gov/pub/irs-pdf/p1494.pdf": {
-      "checked_at": "2026-11-27T21:13:47+00:00",
+      "checked_at": "2026-11-27T23:32:34+00:00",
       "documents": [],
       "layers": {
         "body": "32037d77704eca9e49c283e293a38f4456e717745c039e5f04e00c36905ab956",
-        "wire": "8e379efd076b3ae9632280e567ffd305657271f6725c3de933a1154ee22a62c2"
+        "wire": "bdbdfed59bcec4b3806266bdb97071783bfd122766099dbeaae107fdf0823600"
       },
       "source": {
         "alternates": [],
@@ -1662,7 +2153,30 @@
         "title": "IRS levy exempt amount tables",
         "url": "https://www.irs.gov/pub/irs-pdf/p1494.pdf"
       },
-      "status": "baseline"
+      "status": "changed"
+    },
+    "https://www.michigan.gov/taxes/questions/iit/accordion/general/what-cities-impose-an-income-tax": {
+      "checked_at": "2026-11-27T23:32:34+00:00",
+      "documents": [],
+      "layers": {
+        "assets": "98f8f56e93cf1b6c949f229da57c69f90a9fa5dccdd448bfcb935c2e442a49ef",
+        "body": "4b0da6bd93d7eef1eab70d0947f50e582d0f3fff1192c554f302fb61bd8abb31",
+        "dom": "252f7fe9598caf3b49a0c779745547dcf4a66b73bc9be1daf134d4b0ff39835e",
+        "screenshot": "87992db723d56e2026565ab46f16b0f48bbb63271809624a2fa6a2e902239b05",
+        "styles": "b472e71921a31c9f9f99f6c0cc4c75b3f69b86a93f2383cc24b648d03d6ab91e",
+        "wire": "02823810978b3200a8da7ffacc75433885df6c736624bb9a0eeade90862c1a8c"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "local taxes"
+        ],
+        "files": [],
+        "kind": "index",
+        "title": "Michigan Treasury city income taxes",
+        "url": "https://www.michigan.gov/taxes/questions/iit/accordion/general/what-cities-impose-an-income-tax"
+      },
+      "status": "partial"
     }
   }
 }

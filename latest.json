@@ -1,47 +1,42 @@
 {
   "checks": [
     {
-      "added_layers": [],
+      "added_layers": [
+        "assets",
+        "body",
+        "dom",
+        "screenshot",
+        "styles",
+        "wire"
+      ],
       "alternate_results": [],
       "alternates": [],
-      "captured": [],
+      "captured": [
+        "assets",
+        "body",
+        "dom",
+        "screenshot",
+        "styles",
+        "wire"
+      ],
       "categories": [
-        "garnishments"
+        "local taxes"
       ],
       "changes": [],
       "documents_added": [],
       "documents_removed": [],
-      "error": "empty response body",
+      "error": null,
       "files": [],
       "kind": "index",
       "recovered": false,
-      "status": "failed",
-      "title": "HHS child support income withholding",
-      "url": "https://acf.gov/css/employers/income-withholding",
+      "status": "partial",
+      "title": "Pennsylvania DCED local withholding and PSD lookup",
+      "url": "https://apps.dced.pa.gov/Munstats-public/FindLocalTax.aspx",
       "warnings": [
-        "browser: HTTP 403"
-      ]
-    },
-    {
-      "added_layers": [],
-      "alternate_results": [],
-      "alternates": [],
-      "captured": [],
-      "categories": [
-        "state taxes"
-      ],
-      "changes": [],
-      "documents_added": [],
-      "documents_removed": [],
-      "error": "HTTP 404",
-      "files": [],
-      "kind": "index",
-      "recovered": false,
-      "status": "failed",
-      "title": "U.S. Department of Labor state unemployment law comparison",
-      "url": "https://oui.doleta.gov/unemploy/compare.asp",
-      "warnings": [
-        "browser: HTTP 404"
+        "resource HTTP 404: https://apps.dced.pa.gov/Munstats-public/images/LeftSide.gif",
+        "resource HTTP 404: https://apps.dced.pa.gov/Munstats-public/images/foot_bg.png",
+        "resource HTTP 404: https://apps.dced.pa.gov/Munstats-public/images/foot_li_bg.png",
+        "resource HTTP 404: https://apps.dced.pa.gov/Munstats-public/images/top_bg.png"
       ]
     },
     {
@@ -55,20 +50,18 @@
         "wire"
       ],
       "categories": [
-        "state taxes"
+        "garnishments"
       ],
       "changes": [],
-      "discover": false,
       "documents_added": [],
       "documents_removed": [],
       "error": null,
       "files": [],
-      "parents": [
-        "https://oui.doleta.gov/unemploy/statelaws.asp"
-      ],
+      "kind": "index",
       "recovered": false,
       "status": "baseline",
-      "url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
+      "title": "HHS state child support income withholding guide",
+      "url": "https://ocsp.acf.hhs.gov/irg/irgpdf.pdf?addrClassType=EMP&addrType=EIW&geoType=OGP&groupCode=EMP",
       "warnings": []
     },
     {
@@ -91,10 +84,184 @@
       "error": null,
       "files": [],
       "parents": [
-        "https://oui.doleta.gov/unemploy/statelaws.asp"
+        "https://oui.doleta.gov/unemploy/laws.asp"
       ],
       "recovered": false,
       "status": "baseline",
+      "url": "https://oui.doleta.gov/dmstree/pl/blue_book.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [
+        "body",
+        "wire"
+      ],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "state taxes"
+      ],
+      "changes": [],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://oui.doleta.gov/unemploy/laws.asp"
+      ],
+      "recovered": false,
+      "status": "baseline",
+      "url": "https://oui.doleta.gov/dmstree/pl/brown_book.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [
+        "body",
+        "wire"
+      ],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "state taxes"
+      ],
+      "changes": [],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://oui.doleta.gov/unemploy/laws.asp"
+      ],
+      "recovered": false,
+      "status": "baseline",
+      "url": "https://oui.doleta.gov/dmstree/pl/orangebookhr14705.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [
+        "body",
+        "wire"
+      ],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "state taxes"
+      ],
+      "changes": [],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://oui.doleta.gov/unemploy/laws.asp"
+      ],
+      "recovered": false,
+      "status": "baseline",
+      "url": "https://oui.doleta.gov/dmstree/pl/pl_94-566.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [
+        "body",
+        "wire"
+      ],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "state taxes"
+      ],
+      "changes": [],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://oui.doleta.gov/unemploy/laws.asp"
+      ],
+      "recovered": false,
+      "status": "baseline",
+      "url": "https://oui.doleta.gov/unemploy/EB_law_for_web.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "state taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/30d1a120a61b85993b547146/wire.after.json",
+          "after_sha256": "ebfe071d9462963f4d5242b265db052ee1b2376af061465c5dc033a171eba572",
+          "before": "changes/30d1a120a61b85993b547146/wire.before.json",
+          "before_sha256": "5f0d323c913de6dbcee2132302321d2684a71d2e5052c521b291c6cbba65cd71",
+          "diff": "changes/30d1a120a61b85993b547146/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://oui.doleta.gov/unemploy/statelaws.asp"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "state taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/4e12e10ece811ba52a9dbfdc/wire.after.json",
+          "after_sha256": "8e600214e28cb059da36282dff67929d21394161689606599ded1c7c443545c7",
+          "before": "changes/4e12e10ece811ba52a9dbfdc/wire.before.json",
+          "before_sha256": "7c43b2e8cc91bf98ef2de4025b07bba91ce3add4a09ae11818467c07df397630",
+          "diff": "changes/4e12e10ece811ba52a9dbfdc/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://oui.doleta.gov/unemploy/statelaws.asp"
+      ],
+      "recovered": false,
+      "status": "changed",
       "url": "https://oui.doleta.gov/unemploy/content/strpt/2019/strpt19-Cumulative.pdf",
       "warnings": []
     },
@@ -118,11 +285,11 @@
       "error": null,
       "files": [],
       "parents": [
-        "https://oui.doleta.gov/unemploy/statelaws.asp"
+        "https://oui.doleta.gov/unemploy/laws.asp"
       ],
       "recovered": false,
       "status": "baseline",
-      "url": "https://oui.doleta.gov/unemploy/pdf/partnership.pdf",
+      "url": "https://oui.doleta.gov/unemploy/docs/app_form.pdf",
       "warnings": []
     },
     {
@@ -154,8 +321,404 @@
       "kind": "index",
       "recovered": false,
       "status": "baseline",
+      "title": "U.S. Department of Labor state unemployment law comparison",
+      "url": "https://oui.doleta.gov/unemploy/laws.asp",
+      "warnings": []
+    },
+    {
+      "added_layers": [
+        "body",
+        "wire"
+      ],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "state taxes"
+      ],
+      "changes": [],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://oui.doleta.gov/unemploy/laws.asp"
+      ],
+      "recovered": false,
+      "status": "baseline",
+      "url": "https://oui.doleta.gov/unemploy/pdf/agree_us_and_canada.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [
+        "body",
+        "wire"
+      ],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "state taxes"
+      ],
+      "changes": [],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://oui.doleta.gov/unemploy/laws.asp"
+      ],
+      "recovered": false,
+      "status": "baseline",
+      "url": "https://oui.doleta.gov/unemploy/pdf/chronfedlaws.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [
+        "body",
+        "wire"
+      ],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "state taxes"
+      ],
+      "changes": [],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://oui.doleta.gov/unemploy/laws.asp"
+      ],
+      "recovered": false,
+      "status": "baseline",
+      "url": "https://oui.doleta.gov/unemploy/pdf/istate_agree_bene_payment.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [
+        "body",
+        "wire"
+      ],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "state taxes"
+      ],
+      "changes": [],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://oui.doleta.gov/unemploy/laws.asp"
+      ],
+      "recovered": false,
+      "status": "baseline",
+      "url": "https://oui.doleta.gov/unemploy/pdf/istate_agree_greatlakes.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [
+        "body",
+        "wire"
+      ],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "state taxes"
+      ],
+      "changes": [],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://oui.doleta.gov/unemploy/laws.asp"
+      ],
+      "recovered": false,
+      "status": "baseline",
+      "url": "https://oui.doleta.gov/unemploy/pdf/istate_agree_maritime.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [
+        "body",
+        "wire"
+      ],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "state taxes"
+      ],
+      "changes": [],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://oui.doleta.gov/unemploy/laws.asp"
+      ],
+      "recovered": false,
+      "status": "baseline",
+      "url": "https://oui.doleta.gov/unemploy/pdf/istate_agree_recip_cov.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "state taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/d36331ddd8360c96ec5505f5/wire.after.json",
+          "after_sha256": "cca9f25bc2894f625917b910bf0b60918f407b40da129b9de5e725e4d908e2b9",
+          "before": "changes/d36331ddd8360c96ec5505f5/wire.before.json",
+          "before_sha256": "a6c59c630db6897bacb622865c926863b5ef05c41714633eb42bd99707d7b2a1",
+          "diff": "changes/d36331ddd8360c96ec5505f5/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://oui.doleta.gov/unemploy/laws.asp",
+        "https://oui.doleta.gov/unemploy/statelaws.asp"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://oui.doleta.gov/unemploy/pdf/partnership.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [
+        "body",
+        "wire"
+      ],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "state taxes"
+      ],
+      "changes": [],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://oui.doleta.gov/unemploy/laws.asp"
+      ],
+      "recovered": false,
+      "status": "baseline",
+      "url": "https://oui.doleta.gov/unemploy/pdf/section301info.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "assets",
+        "body",
+        "dom",
+        "screenshot",
+        "styles",
+        "wire"
+      ],
+      "categories": [
+        "state taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/3044181771e0336d2808e052/styles.after.json",
+          "after_sha256": "696c9311cd8f19d8dbde2fc9c71ddeb60e4b0a755a86d34cafb2f80a2600c9a6",
+          "before": "changes/3044181771e0336d2808e052/styles.before.json",
+          "before_sha256": "0d239b540b831761fdb00d88d26d5f88ae36a5f64d7bdde11531b94e19a54d08",
+          "diff": "changes/3044181771e0336d2808e052/styles.diff",
+          "part": "styles"
+        },
+        {
+          "after": "changes/3044181771e0336d2808e052/wire.after.json",
+          "after_sha256": "886978c749215c065ce0bf66d8e374afb25232b5cfd53b46658a733dca182761",
+          "before": "changes/3044181771e0336d2808e052/wire.before.json",
+          "before_sha256": "29c6a92bdd2aaaadafa90e4678115d3c47d4e14fba700483de659b8cc3c4b179",
+          "diff": "changes/3044181771e0336d2808e052/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "kind": "index",
+      "recovered": false,
+      "status": "changed",
       "title": "U.S. Department of Labor state unemployment insurance laws",
       "url": "https://oui.doleta.gov/unemploy/statelaws.asp",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternate_results": [],
+      "alternates": [],
+      "captured": [],
+      "categories": [
+        "local taxes"
+      ],
+      "changes": [],
+      "documents_added": [],
+      "documents_removed": [],
+      "error": "HTTP 404",
+      "files": [],
+      "kind": "index",
+      "recovered": false,
+      "status": "failed",
+      "title": "Ohio Department of Taxation school district Finder",
+      "url": "https://tax.ohio.gov/business/ohio-business-taxes/online-services/thefinderschooldistrict",
+      "warnings": [
+        "browser: HTTP 404"
+      ]
+    },
+    {
+      "added_layers": [
+        "body",
+        "wire"
+      ],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "local taxes"
+      ],
+      "changes": [],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://web.sos.ky.gov/occupationaltax/"
+      ],
+      "recovered": false,
+      "status": "baseline",
+      "url": "https://web.sos.ky.gov/Forms/OccupationalTax/Form OL-S Single District.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [
+        "body",
+        "wire"
+      ],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "local taxes"
+      ],
+      "changes": [],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://web.sos.ky.gov/occupationaltax/"
+      ],
+      "recovered": false,
+      "status": "baseline",
+      "url": "https://web.sos.ky.gov/Forms/OccupationalTax/OL-D Dual District.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [
+        "body",
+        "wire"
+      ],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "local taxes"
+      ],
+      "changes": [],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://web.sos.ky.gov/occupationaltax/"
+      ],
+      "recovered": false,
+      "status": "baseline",
+      "url": "https://web.sos.ky.gov/Forms/OccupationalTax/OL-D Instructions.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [
+        "body",
+        "wire"
+      ],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "local taxes"
+      ],
+      "changes": [],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://web.sos.ky.gov/occupationaltax/"
+      ],
+      "recovered": false,
+      "status": "baseline",
+      "url": "https://web.sos.ky.gov/Forms/OccupationalTax/OL-S Single Tax District Instructions.docx",
       "warnings": []
     },
     {
@@ -178,9 +741,90 @@
         "wire"
       ],
       "categories": [
-        "garnishments"
+        "local taxes"
       ],
       "changes": [],
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "kind": "index",
+      "recovered": false,
+      "status": "partial",
+      "title": "Kentucky Secretary of State occupational tax district forms",
+      "url": "https://web.sos.ky.gov/occupationaltax/",
+      "warnings": [
+        "resource HTTP 404: https://web.sos.ky.gov/occupationaltax/land.css",
+        "resource HTTP 404: https://web.sos.ky.gov/sos/images/iconize/icon_doc.gif",
+        "resource HTTP 404: https://web.sos.ky.gov/sos/images/iconize/icon_externalLink.gif",
+        "resource HTTP 404: https://web.sos.ky.gov/sos/images/iconize/icon_pdf.gif",
+        "resource HTTP 404: https://web.sos.ky.gov/sos/styles/ki.css.overrides.css",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-KBNZKY6482&gtm=45je6bh1v9133099614za200zd9133099614xf1&_p=1795822360959&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=1664379442.1795822361&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=2&tag_exp=115616986~115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034~124411063&sid=1795822361&sct=1&seg=0&dl=https%3A%2F%2Fweb.sos.ky.gov%2Foccupationaltax%2F&dt=Kentucky%3A%20Secretary%20of%20State%20-%20Fast%20Track%20Annual%20Elections&en=scroll&epn.percent_scrolled=90&_et=34&tfd=5416 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-KBNZKY6482&gtm=45je6bh1v9133099614za208zd9133099614xf1&_p=1795822360959&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1664379442.1795822361&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034~124411063&sid=1795822361&sct=1&seg=0&dl=https%3A%2F%2Fweb.sos.ky.gov%2Foccupationaltax%2F&dt=Kentucky%3A%20Secretary%20of%20State%20-%20Fast%20Track%20Annual%20Elections&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=375 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource request failed: https://web.sos.ky.gov/occupationaltax/land.css (net::ERR_ABORTED)",
+        "resource request failed: https://web.sos.ky.gov/sos/styles/ki.css.overrides.css (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-KBNZKY6482&gtm=45je6bh1v9133099614za200zd9133099614xf1&_p=1795822360959&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=1664379442.1795822361&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=2&tag_exp=115616986~115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034~124411063&sid=1795822361&sct=1&seg=0&dl=https%3A%2F%2Fweb.sos.ky.gov%2Foccupationaltax%2F&dt=Kentucky%3A%20Secretary%20of%20State%20-%20Fast%20Track%20Annual%20Elections&en=scroll&epn.percent_scrolled=90&_et=34&tfd=5416 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-KBNZKY6482&gtm=45je6bh1v9133099614za208zd9133099614xf1&_p=1795822360959&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1664379442.1795822361&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034~124411063&sid=1795822361&sct=1&seg=0&dl=https%3A%2F%2Fweb.sos.ky.gov%2Foccupationaltax%2F&dt=Kentucky%3A%20Secretary%20of%20State%20-%20Fast%20Track%20Annual%20Elections&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=375 (net::ERR_ABORTED)",
+        "resource request failed: https://www.sos.ky.gov/Style%20Library/agency.js (net::ERR_BLOCKED_BY_ORB)"
+      ]
+    },
+    {
+      "added_layers": [],
+      "alternate_results": [],
+      "alternates": [],
+      "captured": [
+        "assets",
+        "body",
+        "dom",
+        "screenshot",
+        "styles",
+        "wire"
+      ],
+      "categories": [
+        "garnishments"
+      ],
+      "changes": [
+        {
+          "after": "changes/e844289d5ba53ff94eda5dc5/body.after.bin",
+          "after_sha256": "e7425965a3c01bd2a44451a2a95a8b4baa2dbaa6cf3b085d8069ebfc2368e40b",
+          "before": "changes/e844289d5ba53ff94eda5dc5/body.before.bin",
+          "before_sha256": "8a95ad6aa8b4549fadfa2a56ab1d343f332f720c490b82618e7576433e1c8c1b",
+          "diff": "changes/e844289d5ba53ff94eda5dc5/body.diff",
+          "part": "body"
+        },
+        {
+          "after": "changes/e844289d5ba53ff94eda5dc5/dom.after.html",
+          "after_sha256": "cc8b5d59b6c50ea57122595ba9228c32e20582268ae1664bcf17957674aad9e7",
+          "before": "changes/e844289d5ba53ff94eda5dc5/dom.before.html",
+          "before_sha256": "84df1dc0593d2bae08ab8d837a6a2302adb858ad0ff39d23411d5dc8062bce2d",
+          "diff": "changes/e844289d5ba53ff94eda5dc5/dom.diff",
+          "part": "dom"
+        },
+        {
+          "after": "changes/e844289d5ba53ff94eda5dc5/styles.after.json",
+          "after_sha256": "fabf70aae78913b9cdbbf9d6af1ba5710ec28f8750a2d55b2ca64e753c5f558a",
+          "before": "changes/e844289d5ba53ff94eda5dc5/styles.before.json",
+          "before_sha256": "d7358b1905ec1873ec4fef7c380eebcafe893ed63e1021eaa2aa387194db1af1",
+          "diff": "changes/e844289d5ba53ff94eda5dc5/styles.diff",
+          "part": "styles"
+        },
+        {
+          "after": "changes/e844289d5ba53ff94eda5dc5/assets.after.json",
+          "after_sha256": "890744cdac92108156e22de02da891b3d5f5de5bb54088e194808f7363088b81",
+          "before": "changes/e844289d5ba53ff94eda5dc5/assets.before.json",
+          "before_sha256": "e147ee80e5683bf78d0d27dbac175cf62c04888d44197ee100d267740b77c812",
+          "diff": "changes/e844289d5ba53ff94eda5dc5/assets.diff",
+          "part": "assets"
+        },
+        {
+          "after": "changes/e844289d5ba53ff94eda5dc5/wire.after.json",
+          "after_sha256": "47ac312fe217329cd70491e23f107fa6a54ebb9b8d4736bd31ca6ca2865d8db4",
+          "before": "changes/e844289d5ba53ff94eda5dc5/wire.before.json",
+          "before_sha256": "a52b1e592a8244f924aff10e42d85396da608794cd560c77808835536db0a4a7",
+          "diff": "changes/e844289d5ba53ff94eda5dc5/wire.diff",
+          "part": "wire"
+        }
+      ],
       "documents_added": [],
       "documents_removed": [],
       "error": null,
@@ -191,31 +835,24 @@
       "title": "U.S. Department of Labor CCPA wage garnishment limits",
       "url": "https://www.dol.gov/agencies/whd/fact-sheets/30-cppa",
       "warnings": [
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-8D6G2LK2BW&gtm=45je6bh1v881180973za20ozb6481133zd6481133xf1&_p=1795814031238&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=250066461.1795814032&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795814032&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=3951 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1v894779627za20ozb832164468zd832164468xf1&_p=1795814031238&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=250066461.1795814032&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938468~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795814032&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4165 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zd9131934939xf1&_p=1795814031238&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=250066461.1795814032&frm=0&ngs=1&pscdl=noapi&rcb=6&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~118012008~120213116~120385423~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795814031&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=3613 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-HZ8Y6WJF2K&gtm=45je6bh1v898460108za20ozb6481133zd6481133xf1&_p=1795814031238&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=250066461.1795814032&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795814032&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4041 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1v894779505za20ozb832164468zd832164468xf1&_p=1795814031238&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=250066461.1795814032&frm=0&ngs=1&pscdl=noapi&rcb=10&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938468~118012008~119793974~120213116~120385422~120469145~120469153~121246026~121246034~124325910&sid=1795814032&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4240 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-P7V59WHBJK&gtm=45je6bh1v899266418za20ozb6481133zd6481133xf1&_p=1795814031238&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=250066461.1795814032&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795814032&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=3834 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-8D6G2LK2BW&gtm=45je6bh1v881180973za20ozb6481133zd6481133xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938468~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=3657 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1v894779627za20ozb832164468zd832164468xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=8&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4300 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zd9131934939xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~119793973~120213116~120385423~120469145~120469153~121246026~121246034~123785234&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795822359&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=3529 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-HZ8Y6WJF2K&gtm=45je6bh1v898460108za20ozb6481133zd6481133xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=3855 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1v894779505za20ozb832164468zd832164468xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822360&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4596 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-P7V59WHBJK&gtm=45je6bh1v899266418za20ozb6481133zd6481133xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938468~120213116~120385423~120469145~120469153~121246026~121246034~123785234&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4066 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
         "resource request failed: https://script.crazyegg.com/pages/scripts/0074/6572.js (net::ERR_BLOCKED_BY_ORB)",
         "resource request failed: https://script.crazyegg.com/pages/scripts/0119/2371.js (net::ERR_BLOCKED_BY_ORB)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-8D6G2LK2BW&gtm=45je6bh1v881180973za20ozb6481133zd6481133xf1&_p=1795814031238&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=250066461.1795814032&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795814032&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=3951 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1v894779627za20ozb832164468zd832164468xf1&_p=1795814031238&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=250066461.1795814032&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938468~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795814032&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4165 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zd9131934939xf1&_p=1795814031238&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=250066461.1795814032&frm=0&ngs=1&pscdl=noapi&rcb=6&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~118012008~120213116~120385423~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795814031&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=3613 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-HZ8Y6WJF2K&gtm=45je6bh1v898460108za20ozb6481133zd6481133xf1&_p=1795814031238&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=250066461.1795814032&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795814032&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4041 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1v894779505za20ozb832164468zd832164468xf1&_p=1795814031238&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=250066461.1795814032&frm=0&ngs=1&pscdl=noapi&rcb=10&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938468~118012008~119793974~120213116~120385422~120469145~120469153~121246026~121246034~124325910&sid=1795814032&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4240 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-P7V59WHBJK&gtm=45je6bh1v899266418za20ozb6481133zd6481133xf1&_p=1795814031238&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=250066461.1795814032&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795814032&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=3834 (net::ERR_ABORTED)"
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-8D6G2LK2BW&gtm=45je6bh1v881180973za20ozb6481133zd6481133xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938468~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=3657 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1v894779627za20ozb832164468zd832164468xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=8&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4300 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zd9131934939xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~119793973~120213116~120385423~120469145~120469153~121246026~121246034~123785234&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795822359&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=3529 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-HZ8Y6WJF2K&gtm=45je6bh1v898460108za20ozb6481133zd6481133xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=3855 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1v894779505za20ozb832164468zd832164468xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822360&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4596 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-P7V59WHBJK&gtm=45je6bh1v899266418za20ozb6481133zd6481133xf1&_p=1795822358070&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1963328239.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938468~120213116~120385423~120469145~120469153~121246026~121246034~123785234&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Ffact-sheets%2F30-cppa&dt=Fact%20Sheet%20%2330%3A%20Wage%20Garnishment%20Protections%20of%20the%20Consumer%20Credit%20Protection%20Act%20(CCPA)%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4066 (net::ERR_ABORTED)"
       ]
     },
     {
-      "added_layers": [
-        "assets",
-        "body",
-        "dom",
-        "screenshot",
-        "styles",
-        "wire"
-      ],
+      "added_layers": [],
       "alternate_results": [],
       "alternates": [],
       "captured": [
@@ -229,7 +866,48 @@
       "categories": [
         "minimum wage"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/4c054bf0da7a990c87911ea7/body.after.bin",
+          "after_sha256": "866a4ef282044b7e555fc749d3a80ef4ab431bba20aeaca953849df0e2bb5631",
+          "before": "changes/4c054bf0da7a990c87911ea7/body.before.bin",
+          "before_sha256": "33250e99b207373072ca704fbd29e8e78d7ca0d81bedbe5e14970754d3aafa44",
+          "diff": "changes/4c054bf0da7a990c87911ea7/body.diff",
+          "part": "body"
+        },
+        {
+          "after": "changes/4c054bf0da7a990c87911ea7/dom.after.html",
+          "after_sha256": "21d915f6ec9195911edd1f4f77a8a1b6fecda76cbbb88eabc55b55daebaf3d36",
+          "before": "changes/4c054bf0da7a990c87911ea7/dom.before.html",
+          "before_sha256": "00940aad724b387f40c3a7d4fb26172405e6cf797c5927fa70f1c841006b0543",
+          "diff": "changes/4c054bf0da7a990c87911ea7/dom.diff",
+          "part": "dom"
+        },
+        {
+          "after": "changes/4c054bf0da7a990c87911ea7/styles.after.json",
+          "after_sha256": "011df6497a91ebe194192f59030c0a595af77dac32209ff6d1e3464430c4a6c1",
+          "before": "changes/4c054bf0da7a990c87911ea7/styles.before.json",
+          "before_sha256": "71d2c1a1c1e58e49685741604fab508af43ce04c32b39194a6546233789b779a",
+          "diff": "changes/4c054bf0da7a990c87911ea7/styles.diff",
+          "part": "styles"
+        },
+        {
+          "after": "changes/4c054bf0da7a990c87911ea7/assets.after.json",
+          "after_sha256": "3d7b70cc71318e5a6d01e1fcd0a639c3bfb5b85e158acc37fed739b5977f4dfc",
+          "before": "changes/4c054bf0da7a990c87911ea7/assets.before.json",
+          "before_sha256": "487016e2b11e5d14d8bc96d1e5d47df93e989ce7c4e306c6e7859de47bdf2507",
+          "diff": "changes/4c054bf0da7a990c87911ea7/assets.diff",
+          "part": "assets"
+        },
+        {
+          "after": "changes/4c054bf0da7a990c87911ea7/wire.after.json",
+          "after_sha256": "fd8d9bec804a976bb5b8e18228ae6cc55441c701eaef6c0e62800e9c06e70d67",
+          "before": "changes/4c054bf0da7a990c87911ea7/wire.before.json",
+          "before_sha256": "0f479b22d6b2c0f084ff1209b97a3899ad99bfb4cc7568218f9a107484b3d243",
+          "diff": "changes/4c054bf0da7a990c87911ea7/wire.diff",
+          "part": "wire"
+        }
+      ],
       "documents_added": [],
       "documents_removed": [],
       "error": null,
@@ -240,33 +918,24 @@
       "title": "U.S. Department of Labor federal minimum wage",
       "url": "https://www.dol.gov/agencies/whd/minimum-wage",
       "warnings": [
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-8D6G2LK2BW&gtm=45je6bh1v881180973za20ozb6481133zd6481133xf1&_p=1795814030994&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1345927448.1795814031&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034~123785233&sid=1795814031&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=3747 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1v894779627za20ozb832164468zd832164468xf1&_p=1795814030994&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1345927448.1795814031&frm=0&ngs=1&pscdl=noapi&rcb=4&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795814032&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4073 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1h1v9131934939za208zd9131934939xf1&_p=1795814028861&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1345927448.1795814031&frm=0&ngs=1&pscdl=noapi&rcb=15&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795814030&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=2303 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-HZ8Y6WJF2K&gtm=45je6bh1v898460108za20ozb6481133zd6481133xf1&_p=1795814030994&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1345927448.1795814031&frm=0&ngs=1&pscdl=noapi&rcb=2&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034~124411064&sid=1795814032&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=3862 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1v894779505za20ozb832164468zd832164468xf1&_p=1795814030994&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1345927448.1795814031&frm=0&ngs=1&pscdl=noapi&rcb=18&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034~124411063&sid=1795814032&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=3965 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-P7V59WHBJK&gtm=45je6bh1v899266418za20ozb6481133zd6481133xf1&_p=1795814030994&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1345927448.1795814031&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795814031&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=3660 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-8D6G2LK2BW&gtm=45je6bh1v881180973za20ozb6481133zd6481133xf1&_p=1795822358517&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034~123785233&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4024 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1v894779627za20ozb832164468zd832164468xf1&_p=1795822358517&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822360&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4819 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zd9131934939xf1&_p=1795822355715&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=6&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795822357&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=2161 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-HZ8Y6WJF2K&gtm=45je6bh1v898460108za20ozb6481133zd6481133xf1&_p=1795822358517&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4177 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1v894779505za20ozb832164468zd832164468xf1&_p=1795822358517&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=13&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123785232&sid=1795822360&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4670 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-P7V59WHBJK&gtm=45je6bh1v899266418za20ozb6481133zd6481133xf1&_p=1795822358517&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=2&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4326 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
         "resource request failed: https://script.crazyegg.com/pages/scripts/0074/6572.js (net::ERR_BLOCKED_BY_ORB)",
         "resource request failed: https://script.crazyegg.com/pages/scripts/0119/2371.js (net::ERR_BLOCKED_BY_ORB)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-8D6G2LK2BW&gtm=45je6bh1v881180973za20ozb6481133zd6481133xf1&_p=1795814030994&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1345927448.1795814031&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034~123785233&sid=1795814031&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=3747 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1v894779627za20ozb832164468zd832164468xf1&_p=1795814030994&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1345927448.1795814031&frm=0&ngs=1&pscdl=noapi&rcb=4&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795814032&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4073 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1h1v9131934939za208zd9131934939xf1&_p=1795814028861&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1345927448.1795814031&frm=0&ngs=1&pscdl=noapi&rcb=15&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795814030&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=2303 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-HZ8Y6WJF2K&gtm=45je6bh1v898460108za20ozb6481133zd6481133xf1&_p=1795814030994&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1345927448.1795814031&frm=0&ngs=1&pscdl=noapi&rcb=2&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034~124411064&sid=1795814032&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=3862 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1v894779505za20ozb832164468zd832164468xf1&_p=1795814030994&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1345927448.1795814031&frm=0&ngs=1&pscdl=noapi&rcb=18&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034~124411063&sid=1795814032&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=3965 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-P7V59WHBJK&gtm=45je6bh1v899266418za20ozb6481133zd6481133xf1&_p=1795814030994&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1345927448.1795814031&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795814031&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=3660 (net::ERR_ABORTED)",
-        "resource request failed: https://{account_id}.global.siteimproveanalytics.io/image.aspx?url=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&title=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&res=1440x1000&accountid=%7BACCOUNT_ID%7D&rt=1776&prev=6c119eee-48cd-9d4d-bcb0-9a393eec347f&luid=ec732fb6-29a4-20b1-e388-b1ada2da4d5c&rnd=55026 (net::ERR_FAILED)",
-        "resource unavailable: https://{account_id}.global.siteimproveanalytics.io/image.aspx?url=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&title=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&res=1440x1000&accountid=%7BACCOUNT_ID%7D&rt=1776&prev=6c119eee-48cd-9d4d-bcb0-9a393eec347f&luid=ec732fb6-29a4-20b1-e388-b1ada2da4d5c&rnd=55026"
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-8D6G2LK2BW&gtm=45je6bh1v881180973za20ozb6481133zd6481133xf1&_p=1795822358517&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034~123785233&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4024 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1v894779627za20ozb832164468zd832164468xf1&_p=1795822358517&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822360&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4819 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zd9131934939xf1&_p=1795822355715&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=6&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795822357&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=2161 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-HZ8Y6WJF2K&gtm=45je6bh1v898460108za20ozb6481133zd6481133xf1&_p=1795822358517&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4177 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1v894779505za20ozb832164468zd832164468xf1&_p=1795822358517&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=13&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123785232&sid=1795822360&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4670 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-P7V59WHBJK&gtm=45je6bh1v899266418za20ozb6481133zd6481133xf1&_p=1795822358517&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=169757713.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=2&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage&dt=Minimum%20Wage%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4326 (net::ERR_ABORTED)"
       ]
     },
     {
-      "added_layers": [
-        "assets",
-        "body",
-        "dom",
-        "screenshot",
-        "styles",
-        "wire"
-      ],
+      "added_layers": [],
       "alternate_results": [],
       "alternates": [],
       "captured": [
@@ -280,7 +949,48 @@
       "categories": [
         "minimum wage"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/7c2bbc5c19ed4e3e516970ef/body.after.bin",
+          "after_sha256": "2b1cb61b3882040d7a85852aa2df962c0fdd7cc5db3e3379f61d81404c454c7f",
+          "before": "changes/7c2bbc5c19ed4e3e516970ef/body.before.bin",
+          "before_sha256": "928cc6812ef4111859466aa56935ada76062873d9f37685d5b4906275ed6a1cb",
+          "diff": "changes/7c2bbc5c19ed4e3e516970ef/body.diff",
+          "part": "body"
+        },
+        {
+          "after": "changes/7c2bbc5c19ed4e3e516970ef/dom.after.html",
+          "after_sha256": "67ca69344094df1b96849fd4e1cce553e8e9d520731e331b75a4e06cf7927d5f",
+          "before": "changes/7c2bbc5c19ed4e3e516970ef/dom.before.html",
+          "before_sha256": "0de4fbe3ce33974138a716151f14238d4b70a6a497c6c638ce4445b55622b8da",
+          "diff": "changes/7c2bbc5c19ed4e3e516970ef/dom.diff",
+          "part": "dom"
+        },
+        {
+          "after": "changes/7c2bbc5c19ed4e3e516970ef/styles.after.json",
+          "after_sha256": "342374d333e8c20ec31865867e18b0bb9b8b9fa6c8c30c8c891c0e1a39879420",
+          "before": "changes/7c2bbc5c19ed4e3e516970ef/styles.before.json",
+          "before_sha256": "fcb8fae2e2cbd1acd246ebdae12d471d9c2a897de6fcdae4b59b1b5b1d8941ec",
+          "diff": "changes/7c2bbc5c19ed4e3e516970ef/styles.diff",
+          "part": "styles"
+        },
+        {
+          "after": "changes/7c2bbc5c19ed4e3e516970ef/assets.after.json",
+          "after_sha256": "34c1075c1479124563543f7a295cb12cd6a03fe31575423828368c063dbe304c",
+          "before": "changes/7c2bbc5c19ed4e3e516970ef/assets.before.json",
+          "before_sha256": "a7bb1bc8ad4768694999b1c5b2430eefef0fb44adf520e6609852424a7de584b",
+          "diff": "changes/7c2bbc5c19ed4e3e516970ef/assets.diff",
+          "part": "assets"
+        },
+        {
+          "after": "changes/7c2bbc5c19ed4e3e516970ef/wire.after.json",
+          "after_sha256": "0a44644c9ea4da859f7e8f067fcbd153c07a160148130723e2d8780b24457f73",
+          "before": "changes/7c2bbc5c19ed4e3e516970ef/wire.before.json",
+          "before_sha256": "ff9af8e88d9c413dc1a14b0c5c5d47498de51f838d5b2e3e1cac370269e077f5",
+          "diff": "changes/7c2bbc5c19ed4e3e516970ef/wire.diff",
+          "part": "wire"
+        }
+      ],
       "documents_added": [],
       "documents_removed": [],
       "error": null,
@@ -291,14 +1001,14 @@
       "title": "U.S. Department of Labor minimum wage by state",
       "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
       "warnings": [
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1h1v894779627za20ozb832164468zd832164468xf1&_p=1795814031432&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=993588199.1795814030&frm=0&ngs=1&pscdl=noapi&rcb=18&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795814032&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4066 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zb6481133zd6481133xf1&_p=1795814028856&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=993588199.1795814030&frm=0&ngs=1&pscdl=noapi&rcb=4&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385422~120469145~120469153~121246026~121246034~123785232&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795814030&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=1901 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1h1v894779505za20ozb832164468zd832164468xf1&_p=1795814031432&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=993588199.1795814030&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~119793974~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795814032&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=3945 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1v894779627za20ozb832164468zd832164468xf1&_p=1795822358205&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=972403258.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=9&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385422~120469145~120469153~121246026~121246034~123785234&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4161 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zd9131934939xf1&_p=1795822355716&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=972403258.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123785233&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795822358&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=2693 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1v894779505za20ozb832164468zd832164468xf1&_p=1795822358205&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=972403258.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938469~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4356 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
         "resource request failed: https://script.crazyegg.com/pages/scripts/0074/6572.js (net::ERR_BLOCKED_BY_ORB)",
         "resource request failed: https://script.crazyegg.com/pages/scripts/0119/2371.js (net::ERR_BLOCKED_BY_ORB)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1h1v894779627za20ozb832164468zd832164468xf1&_p=1795814031432&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=993588199.1795814030&frm=0&ngs=1&pscdl=noapi&rcb=18&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795814032&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4066 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zb6481133zd6481133xf1&_p=1795814028856&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=993588199.1795814030&frm=0&ngs=1&pscdl=noapi&rcb=4&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385422~120469145~120469153~121246026~121246034~123785232&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795814030&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=1901 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1h1v894779505za20ozb832164468zd832164468xf1&_p=1795814031432&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=993588199.1795814030&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~119793974~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795814032&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=3945 (net::ERR_ABORTED)"
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-988WLCRHJJ&gtm=45je6bh1v894779627za20ozb832164468zd832164468xf1&_p=1795822358205&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=972403258.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=9&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385422~120469145~120469153~121246026~121246034~123785234&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4161 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zd9131934939xf1&_p=1795822355716&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=972403258.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123785233&dl=https%3A%2F%2Fdol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&dr=&sid=1795822358&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.agency=DOL&ep.subagency=DOL.GOV&ep.site_topic=unspecified%3Adol.gov&ep.site_platform=unspecified%3Adol.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=dol.gov&tfd=2693 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-LTGX1LSENR&gtm=45je6bh1v894779505za20ozb832164468zd832164468xf1&_p=1795822358205&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=972403258.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938469~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.dol.gov%2Fagencies%2Fwhd%2Fminimum-wage%2Fstate&dt=State%20Minimum%20Wage%20Laws%20%7C%20U.S.%20Department%20of%20Labor&en=page_view&_fv=1&_ss=1&tfd=4356 (net::ERR_ABORTED)"
       ]
     },
     {
@@ -687,13 +1397,58 @@
     },
     {
       "added_layers": [
-        "assets",
         "body",
-        "dom",
-        "screenshot",
-        "styles",
         "wire"
       ],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "state taxes"
+      ],
+      "changes": [],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://oui.doleta.gov/unemploy/laws.asp"
+      ],
+      "recovered": false,
+      "status": "baseline",
+      "url": "https://www.gpo.gov/fdsys/pkg/USCODE-2011-title2/pdf/USCODE-2011-title2-chap20-subchapI-sec906.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [
+        "body",
+        "wire"
+      ],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "local taxes"
+      ],
+      "changes": [],
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "kind": "index",
+      "recovered": false,
+      "status": "baseline",
+      "title": "Indiana Department of Revenue state and county withholding notice",
+      "url": "https://www.in.gov/dor/files/dn01.pdf?lv=true",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
       "alternate_results": [],
       "alternates": [],
       "captured": [
@@ -707,7 +1462,48 @@
       "categories": [
         "federal taxes"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "after": "changes/1cbf66428bd0282099405c2a/body.after.bin",
+          "after_sha256": "b34b5632dfe6f1ac2c0f7180d445cf8dc0326d88f46b930e9634438ebdd9c935",
+          "before": "changes/1cbf66428bd0282099405c2a/body.before.bin",
+          "before_sha256": "18461707213cf600ea8938983fdfb346a37ad04e8afa768c5e43a5a803cc8467",
+          "diff": "changes/1cbf66428bd0282099405c2a/body.diff",
+          "part": "body"
+        },
+        {
+          "after": "changes/1cbf66428bd0282099405c2a/dom.after.html",
+          "after_sha256": "ffd8592a5a72c74ee22b94cb425e35e9a78273a553b873dffed8a7c4bcde9183",
+          "before": "changes/1cbf66428bd0282099405c2a/dom.before.html",
+          "before_sha256": "ef977d068a77442e1832fba2a9aac417de1668a9ec54106a052cbc8e574515b7",
+          "diff": "changes/1cbf66428bd0282099405c2a/dom.diff",
+          "part": "dom"
+        },
+        {
+          "after": "changes/1cbf66428bd0282099405c2a/styles.after.json",
+          "after_sha256": "ee9a6c4302438d30f123d3969d8671d65e1f0ae2e987f9fdef10c5817221c729",
+          "before": "changes/1cbf66428bd0282099405c2a/styles.before.json",
+          "before_sha256": "d0353159930cac02d0a5ad45b3a2c0e8c98e55fa69793c432e5818ff6c890ab2",
+          "diff": "changes/1cbf66428bd0282099405c2a/styles.diff",
+          "part": "styles"
+        },
+        {
+          "after": "changes/1cbf66428bd0282099405c2a/assets.after.json",
+          "after_sha256": "c769dc27badf041185d619d9737602cf9a72727379925f4a7900d14571131349",
+          "before": "changes/1cbf66428bd0282099405c2a/assets.before.json",
+          "before_sha256": "6d8c976ede80484f7ed95de24e37006ce6800f139707920a9e9d21eeafde0420",
+          "diff": "changes/1cbf66428bd0282099405c2a/assets.diff",
+          "part": "assets"
+        },
+        {
+          "after": "changes/1cbf66428bd0282099405c2a/wire.after.json",
+          "after_sha256": "bd1a61dd8833b649ae41c88817e6bca78f47a64bd96bc2fda4f6b2fee3bcc20d",
+          "before": "changes/1cbf66428bd0282099405c2a/wire.before.json",
+          "before_sha256": "7d6e86eb4630107613598868e93d9493849f85b77cdea576e1382910c1fc19fc",
+          "diff": "changes/1cbf66428bd0282099405c2a/wire.diff",
+          "part": "wire"
+        }
+      ],
       "documents_added": [],
       "documents_removed": [],
       "error": null,
@@ -718,11 +1514,1757 @@
       "title": "IRS employment taxes",
       "url": "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes",
       "warnings": [
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zb76811980zd76811980xf1&_p=1795814029041&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=826837527.1795814030&frm=0&ngs=1&pscdl=noapi&rcb=8&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385422~120469145~120469153~121246026~121246034~124325909~124411063&dl=https%3A%2F%2Firs.gov%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&dt=Employment%20taxes%20%7C%20Internal%20Revenue%20Service&dr=&sid=1795814030&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_ss=1&_ee=1&ep.agency=IRS&ep.subagency=IRS.GOV&ep.site_topic=unspecified%3Airs.gov&ep.site_platform=unspecified%3Airs.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=irs.gov&tfd=1599 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-ZY6FM95CS5&gtm=45je6bh1v879551436z876811980za20gzb76811980zd76811980xf1&_p=1795814029041&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=826837527.1795814030&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385423~120469145~120469153~121246026~121246034&dr=&sid=1795814029&sct=1&seg=0&dl=https%3A%2F%2Fwww.irs.gov%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&dt=Employment%20taxes%20%7C%20Internal%20Revenue%20Service&en=page_view&_fv=1&_nsi=1&_ss=1&ep.page_entityId=17147&ep.page_entityLangcode=en&ep.page_pup_organization=14106-SE%3AS&ep.page_pup_navigation=17876-Small%20business&ep.page_primaryCategory=businesses&ep.page_canonical=%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&ep.page_entityVid=6376741&ep.page_fragment=&ep.gtm_tag=PUP%20-%20GA4%20%7C%20page_view%20%7C%20DOM-Ready&tfd=893 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zb76811980zd76811980xf1&_p=1795814029041&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=826837527.1795814030&frm=0&ngs=1&pscdl=noapi&rcb=8&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385422~120469145~120469153~121246026~121246034~124325909~124411063&dl=https%3A%2F%2Firs.gov%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&dt=Employment%20taxes%20%7C%20Internal%20Revenue%20Service&dr=&sid=1795814030&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_ss=1&_ee=1&ep.agency=IRS&ep.subagency=IRS.GOV&ep.site_topic=unspecified%3Airs.gov&ep.site_platform=unspecified%3Airs.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=irs.gov&tfd=1599 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-ZY6FM95CS5&gtm=45je6bh1v879551436z876811980za20gzb76811980zd76811980xf1&_p=1795814029041&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=826837527.1795814030&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385423~120469145~120469153~121246026~121246034&dr=&sid=1795814029&sct=1&seg=0&dl=https%3A%2F%2Fwww.irs.gov%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&dt=Employment%20taxes%20%7C%20Internal%20Revenue%20Service&en=page_view&_fv=1&_nsi=1&_ss=1&ep.page_entityId=17147&ep.page_entityLangcode=en&ep.page_pup_organization=14106-SE%3AS&ep.page_pup_navigation=17876-Small%20business&ep.page_primaryCategory=businesses&ep.page_canonical=%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&ep.page_entityVid=6376741&ep.page_fragment=&ep.gtm_tag=PUP%20-%20GA4%20%7C%20page_view%20%7C%20DOM-Ready&tfd=893 (net::ERR_ABORTED)"
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1h1v9131934939za208zb76811980zd76811980xf1&_p=1795822357465&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=78678532.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=13&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Firs.gov%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&dt=Employment%20taxes%20%7C%20Internal%20Revenue%20Service&dr=&sid=1795822360&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_ss=1&_ee=1&ep.agency=IRS&ep.subagency=IRS.GOV&ep.site_topic=unspecified%3Airs.gov&ep.site_platform=unspecified%3Airs.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=irs.gov&tfd=4135 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-ZY6FM95CS5&gtm=45je6bh1h1v879551436z876811980za20gzb76811980zd76811980xf1&_p=1795822357465&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=78678532.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=10&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&dr=&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.irs.gov%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&dt=Employment%20taxes%20%7C%20Internal%20Revenue%20Service&en=page_view&_fv=1&_nsi=1&_ss=1&ep.page_entityId=17147&ep.page_entityLangcode=en&ep.page_pup_organization=14106-SE%3AS&ep.page_pup_navigation=17876-Small%20business&ep.page_primaryCategory=businesses&ep.page_canonical=%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&ep.page_entityVid=6376741&ep.page_fragment=&ep.gtm_tag=PUP%20-%20GA4%20%7C%20page_view%20%7C%20DOM-Ready&tfd=3574 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1h1v9131934939za208zb76811980zd76811980xf1&_p=1795822357465&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=78678532.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=13&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Firs.gov%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&dt=Employment%20taxes%20%7C%20Internal%20Revenue%20Service&dr=&sid=1795822360&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_ss=1&_ee=1&ep.agency=IRS&ep.subagency=IRS.GOV&ep.site_topic=unspecified%3Airs.gov&ep.site_platform=unspecified%3Airs.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=irs.gov&tfd=4135 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-ZY6FM95CS5&gtm=45je6bh1h1v879551436z876811980za20gzb76811980zd76811980xf1&_p=1795822357465&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=78678532.1795822359&frm=0&ngs=1&pscdl=noapi&rcb=10&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&dr=&sid=1795822359&sct=1&seg=0&dl=https%3A%2F%2Fwww.irs.gov%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&dt=Employment%20taxes%20%7C%20Internal%20Revenue%20Service&en=page_view&_fv=1&_nsi=1&_ss=1&ep.page_entityId=17147&ep.page_entityLangcode=en&ep.page_pup_organization=14106-SE%3AS&ep.page_pup_navigation=17876-Small%20business&ep.page_primaryCategory=businesses&ep.page_canonical=%2Fbusinesses%2Fsmall-businesses-self-employed%2Femployment-taxes&ep.page_entityVid=6376741&ep.page_fragment=&ep.gtm_tag=PUP%20-%20GA4%20%7C%20page_view%20%7C%20DOM-Ready&tfd=3574 (net::ERR_ABORTED)"
       ]
+    },
+    {
+      "added_layers": [],
+      "alternate_results": [],
+      "alternates": [],
+      "captured": [
+        "assets",
+        "body",
+        "dom",
+        "screenshot",
+        "styles",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/33aae8c40df044a4b9e1d603/dom.after.html",
+          "after_sha256": "3e493f45909bd4a7b1c1951eb4036e6654e9389976db219562ca88845a1ea02e",
+          "before": "changes/33aae8c40df044a4b9e1d603/dom.before.html",
+          "before_sha256": "314010b53117756c15bf6dbbacf23980e20e77f7aa0c0e37ce30ff85dc5fb2be",
+          "diff": "changes/33aae8c40df044a4b9e1d603/dom.diff",
+          "part": "dom"
+        },
+        {
+          "after": "changes/33aae8c40df044a4b9e1d603/styles.after.json",
+          "after_sha256": "031b432a0752d682a853d1b05c8105ac81e705c4b035af4c891d0dcb9b3d8a54",
+          "before": "changes/33aae8c40df044a4b9e1d603/styles.before.json",
+          "before_sha256": "dda1556946f5cd15efed208b300ce84a0f73ac5990129470ed75b89ef5c80023",
+          "diff": "changes/33aae8c40df044a4b9e1d603/styles.diff",
+          "part": "styles"
+        },
+        {
+          "after": "changes/33aae8c40df044a4b9e1d603/assets.after.json",
+          "after_sha256": "9dc90340a1cec94a9ff3ba6915dfbfee4bd126758efd29bc15065ed7429d3540",
+          "before": "changes/33aae8c40df044a4b9e1d603/assets.before.json",
+          "before_sha256": "d301f69331b034a75626b557a70037b0fdd73eb810915e4772eda212d5ec24a1",
+          "diff": "changes/33aae8c40df044a4b9e1d603/assets.diff",
+          "part": "assets"
+        },
+        {
+          "after": "changes/33aae8c40df044a4b9e1d603/wire.after.json",
+          "after_sha256": "abd1907b2f27fe19f7123cb887d22159bde260041cb67f3905e7e47017bfbe21",
+          "before": "changes/33aae8c40df044a4b9e1d603/wire.before.json",
+          "before_sha256": "99a831e8e0a8654e1521736883ccd66dfdf094d257b746d36805113b20276742",
+          "diff": "changes/33aae8c40df044a4b9e1d603/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "kind": "index",
+      "recovered": false,
+      "status": "partial",
+      "title": "IRS Internal Revenue Bulletin",
+      "url": "https://www.irs.gov/irb",
+      "warnings": [
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zb76811980zd76811980xf1&_p=1795822356186&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=247982081.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Firs.gov%2Firb&dt=IRB%20%7C%20Internal%20Revenue%20Service&dr=&sid=1795822358&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_ss=1&_ee=1&ep.agency=IRS&ep.subagency=IRS.GOV&ep.site_topic=unspecified%3Airs.gov&ep.site_platform=unspecified%3Airs.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=irs.gov&tfd=3138 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-ZY6FM95CS5&gtm=45je6bh1v879551436z876811980za20gzb76811980zd76811980xf1&_p=1795822356186&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=247982081.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=6&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034~123785232&dr=&sid=1795822358&sct=1&seg=0&dl=https%3A%2F%2Fwww.irs.gov%2Firb&dt=IRB%20%7C%20Internal%20Revenue%20Service&en=page_view&_fv=1&_nsi=1&_ss=1&ep.page_canonical=%2Firb&ep.page_fragment=&ep.gtm_tag=PUP%20-%20GA4%20%7C%20page_view%20%7C%20DOM-Ready&tfd=2598 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1v9131934939za208zb76811980zd76811980xf1&_p=1795822356186&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=247982081.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Firs.gov%2Firb&dt=IRB%20%7C%20Internal%20Revenue%20Service&dr=&sid=1795822358&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_ss=1&_ee=1&ep.agency=IRS&ep.subagency=IRS.GOV&ep.site_topic=unspecified%3Airs.gov&ep.site_platform=unspecified%3Airs.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=irs.gov&tfd=3138 (net::ERR_ABORTED)",
+        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-ZY6FM95CS5&gtm=45je6bh1v879551436z876811980za20gzb76811980zd76811980xf1&_p=1795822356186&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=247982081.1795822358&frm=0&ngs=1&pscdl=noapi&rcb=6&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938468~120213116~120385422~120469145~120469153~121246026~121246034~123785232&dr=&sid=1795822358&sct=1&seg=0&dl=https%3A%2F%2Fwww.irs.gov%2Firb&dt=IRB%20%7C%20Internal%20Revenue%20Service&en=page_view&_fv=1&_nsi=1&_ss=1&ep.page_canonical=%2Firb&ep.page_fragment=&ep.gtm_tag=PUP%20-%20GA4%20%7C%20page_view%20%7C%20DOM-Ready&tfd=2598 (net::ERR_ABORTED)"
+      ]
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/22cab3e6fa24d524ebf02659/wire.after.json",
+          "after_sha256": "f22ec0c31d09feeaff44a808e5e329be97d745726551a9fb01f644d6b399733f",
+          "before": "changes/22cab3e6fa24d524ebf02659/wire.before.json",
+          "before_sha256": "bec8e59c0b2598bfab3f709f75bdf4df968f6a2c25c2d4a70f49104842db948d",
+          "diff": "changes/22cab3e6fa24d524ebf02659/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb25-52.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/d1faaee47b385932384c8ad2/wire.after.json",
+          "after_sha256": "7014004712f7824f7fe20419781948abdf6896e5aa1bbf740b73996c085f3ed0",
+          "before": "changes/d1faaee47b385932384c8ad2/wire.before.json",
+          "before_sha256": "28f9caff1a0c8bbb77b7f605bad68b97e12391101f140aab87e16c33313e1e08",
+          "diff": "changes/d1faaee47b385932384c8ad2/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-01.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/a9ca81c66bf445d5a1ada10c/wire.after.json",
+          "after_sha256": "91eb525199b2923b1ac5d425eb6b3fef59b991f06772a7d23b8f60bfce4a35fc",
+          "before": "changes/a9ca81c66bf445d5a1ada10c/wire.before.json",
+          "before_sha256": "7d008ca717bc5600f5bfdfbd037d147bbfe40766f9dd2163d9ef00c712a9e9ad",
+          "diff": "changes/a9ca81c66bf445d5a1ada10c/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-02.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/9db0d87babeb53cbe0cff693/wire.after.json",
+          "after_sha256": "3504e3c6914333aed15c3dd98b590b56bfa96512a7cbbf8a8ae390f2635bd088",
+          "before": "changes/9db0d87babeb53cbe0cff693/wire.before.json",
+          "before_sha256": "b33b816700e9abcef490aef5eb07c73e812d8ee5cffb2f23a93177bf73db1c87",
+          "diff": "changes/9db0d87babeb53cbe0cff693/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-03.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/54d93040f300d260711eb1cf/wire.after.json",
+          "after_sha256": "a5339d5fa0c5661e196213069691f734a05a467c2be44ac0ac20c3ccbcf63673",
+          "before": "changes/54d93040f300d260711eb1cf/wire.before.json",
+          "before_sha256": "eac743ca694ca0cd43ee06892cad4a02d44d2793fbd56ebf53c56413fa515d32",
+          "diff": "changes/54d93040f300d260711eb1cf/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-04.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/2619d1be1b82f25500775e2f/wire.after.json",
+          "after_sha256": "284850d89a709ceb36ceef5ecc69c2cdfd1faf70a48880e10255ca01fb90c13b",
+          "before": "changes/2619d1be1b82f25500775e2f/wire.before.json",
+          "before_sha256": "92de1baf337340d6d6b0fd8afaba1d2b742ced277ca53d49c3d13d11d82313c4",
+          "diff": "changes/2619d1be1b82f25500775e2f/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-05.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/7a4330de3cb28c7bd9930f94/wire.after.json",
+          "after_sha256": "4305b0c5fa6d2b96503fbe90cdd97967b229a05e22a579c6351291dfcb6fb137",
+          "before": "changes/7a4330de3cb28c7bd9930f94/wire.before.json",
+          "before_sha256": "dc37f04d6bf16ccd91ecc8374cb9856806ea3b4f9a197063a560cdfe8bd23d34",
+          "diff": "changes/7a4330de3cb28c7bd9930f94/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-06.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/6f9516b86c5fb20570df87be/wire.after.json",
+          "after_sha256": "b7c171312c33c58ae578c27ca0ef07d3e293b82c20d6f892cc330f68fdb19e91",
+          "before": "changes/6f9516b86c5fb20570df87be/wire.before.json",
+          "before_sha256": "2fdb9b7e79a95198912ca4bd80233d5851ebc112b4ef735377c9bfd192769070",
+          "diff": "changes/6f9516b86c5fb20570df87be/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-07.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/4f34adf30cf10dd3c8c7316b/wire.after.json",
+          "after_sha256": "4410aff7477e652ff7147e0db0bdb8b0bd8372214bfebdfa9dd8938c8d640ff4",
+          "before": "changes/4f34adf30cf10dd3c8c7316b/wire.before.json",
+          "before_sha256": "56d1a9b2ce723b59e1e6163c56734a698faee8b0ec6e02e477673f01a8d7404f",
+          "diff": "changes/4f34adf30cf10dd3c8c7316b/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-08.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/dbd32ead2d7caed431769526/wire.after.json",
+          "after_sha256": "c7927b8d178344c9cde8c5751b4c947ad49583a2f7b3750fad678b8eaf51e135",
+          "before": "changes/dbd32ead2d7caed431769526/wire.before.json",
+          "before_sha256": "10023ecc8e318e581828556326cd6c7d02c37dfe0b360edf0aa6a317f765a02d",
+          "diff": "changes/dbd32ead2d7caed431769526/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-09.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/5e031ca4e433bfebef26b819/wire.after.json",
+          "after_sha256": "4aa676fc527c09690de8f0109e14ca288887037e2b12930c2e22300bd16932fa",
+          "before": "changes/5e031ca4e433bfebef26b819/wire.before.json",
+          "before_sha256": "adaaa73be3016b60bb2da2a6a8f2a94c73f50ecae2d8dcebf924fa8f4104f8bc",
+          "diff": "changes/5e031ca4e433bfebef26b819/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-10.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/431c16330db003d6328d2b71/wire.after.json",
+          "after_sha256": "87fb9c282707cdee175ef4494aba5d88c7dbbbc78aa0cf2346500ad4f95ac4e0",
+          "before": "changes/431c16330db003d6328d2b71/wire.before.json",
+          "before_sha256": "2da5e00bba53bcd0a63cfaf083218ef5605036bf8154231c6d720e53d6bdcbdb",
+          "diff": "changes/431c16330db003d6328d2b71/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-11.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/00b4011581a4ef100463484e/wire.after.json",
+          "after_sha256": "31b5f667a1717026f5d2e3e9067bb7b443931f9f30a504f8a24e668b52b25578",
+          "before": "changes/00b4011581a4ef100463484e/wire.before.json",
+          "before_sha256": "6ba88cabc305efdd0c94b8ac530e4b43775e1cf9a30a5b0cf723893994ab8ec8",
+          "diff": "changes/00b4011581a4ef100463484e/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-12.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/1f902dc330f3cade0354321e/wire.after.json",
+          "after_sha256": "2a7ab6a9dfd721465b92b250f3e314d134d7db23b3c076f08f76f7288af2f70a",
+          "before": "changes/1f902dc330f3cade0354321e/wire.before.json",
+          "before_sha256": "17aa2ef455fe007b4054ef6c4c8f2c2f8fe06b7c005602d89c9cce39366d94e4",
+          "diff": "changes/1f902dc330f3cade0354321e/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-13.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/b2f6fe1f4302be697b10bb52/wire.after.json",
+          "after_sha256": "1dad62708ccb9b06517fb335abefbab7bb344151f19dcb5f3375cebbcc1fd9cc",
+          "before": "changes/b2f6fe1f4302be697b10bb52/wire.before.json",
+          "before_sha256": "d20fd0e5767fdd33c3c6fc33d9855fa0cf79ad2ddd0b472599da6e5af938cd42",
+          "diff": "changes/b2f6fe1f4302be697b10bb52/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-14.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/c6d3d214ae60cfd721211374/wire.after.json",
+          "after_sha256": "921ad708a6f1f00dea7fb36f86f143d5cea94dca092f832bddca57121329eb21",
+          "before": "changes/c6d3d214ae60cfd721211374/wire.before.json",
+          "before_sha256": "ac91d6430507fd3bf2a6edb90fb8bc0d4cb4aa35083745039981e762df7a835f",
+          "diff": "changes/c6d3d214ae60cfd721211374/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-15.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/60af6a56278312bd8de56610/wire.after.json",
+          "after_sha256": "d3c0c259c6ffcd9f8f9b5e6f0261cc838490c0b8714818edbf1ad46518aa0b36",
+          "before": "changes/60af6a56278312bd8de56610/wire.before.json",
+          "before_sha256": "10f931330494aba797d63e02533a4b0a5e72d93f910c1c6f0fff240914f74073",
+          "diff": "changes/60af6a56278312bd8de56610/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-16.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/4b1d3a8a163467833f99e617/wire.after.json",
+          "after_sha256": "8efcff5c4604d08097183d3b9a8d2c061837dbe7918afc562c5df763bac94ea3",
+          "before": "changes/4b1d3a8a163467833f99e617/wire.before.json",
+          "before_sha256": "a4fc44c3d67f77f4b78bb68e3e44f4e0b4df2e33951d33e3f6ebb893aec5e0df",
+          "diff": "changes/4b1d3a8a163467833f99e617/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-17.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/4f901b88b949cce1ea1cbf30/wire.after.json",
+          "after_sha256": "a99003fc75c9bdce4f46737b2e7d16e9341dc356a4c5c7fb2735dd6a7f481e70",
+          "before": "changes/4f901b88b949cce1ea1cbf30/wire.before.json",
+          "before_sha256": "d9a7645e2543e3b5cae52a2d0155e99d68cce7198bae798335cf75375e1fd74a",
+          "diff": "changes/4f901b88b949cce1ea1cbf30/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-18.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/cc4473d1f062ec26d1636874/wire.after.json",
+          "after_sha256": "18ec4bc2014837dd5701e4ac8b2b2f1da7ddaa64b3ebf3c5685f4831bf2d52b9",
+          "before": "changes/cc4473d1f062ec26d1636874/wire.before.json",
+          "before_sha256": "a5a4226d51c827b0dfe9581b3b07c6ecd0d3df2d567e4f2d130c1d99890843ab",
+          "diff": "changes/cc4473d1f062ec26d1636874/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-19.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/4ef0765a38e81f767d2f1acd/wire.after.json",
+          "after_sha256": "c2dd00b1c549c9b1c7c1f209ba4b5da9263088042c2e58e3b09989b95810cf9d",
+          "before": "changes/4ef0765a38e81f767d2f1acd/wire.before.json",
+          "before_sha256": "b733c3e3379baa9898837866595c7f96c1dfa2b7253a89f5ea29fb1a61212831",
+          "diff": "changes/4ef0765a38e81f767d2f1acd/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-20.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/09f996805bf66f592610475b/wire.after.json",
+          "after_sha256": "ff664279ba1aeb6cdc01883c7f6baf7d62366a09ed4e272e9725ff0f3b14f55a",
+          "before": "changes/09f996805bf66f592610475b/wire.before.json",
+          "before_sha256": "f9efd00ced1253b4fe404f0022e1612f1308d182c192bbce014ce65c6e09bf24",
+          "diff": "changes/09f996805bf66f592610475b/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-21.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/c23eebd6c82bba9fd04f8e25/wire.after.json",
+          "after_sha256": "943cd66e9dd0b38d961783d3cf166d5ceea23fcdcc0be05fba8ee655bd7fc150",
+          "before": "changes/c23eebd6c82bba9fd04f8e25/wire.before.json",
+          "before_sha256": "41dfe3e89b2b9cd7da46672fad8bd86ba49ed774856d0f963dfecffa5f89099d",
+          "diff": "changes/c23eebd6c82bba9fd04f8e25/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-22.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/39f8b2329c87ba9b551c01cd/wire.after.json",
+          "after_sha256": "0f8939131e2a75d7658739fa38e2331befc7e31d199217ceda4968c77b7f8d71",
+          "before": "changes/39f8b2329c87ba9b551c01cd/wire.before.json",
+          "before_sha256": "3eee0779e8d29fbd89efd1ff91711095977e11cb0d1af637535557d5c60c1876",
+          "diff": "changes/39f8b2329c87ba9b551c01cd/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-23.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/38ff63886b717d94b3db095f/wire.after.json",
+          "after_sha256": "d72ae56a69cfcee903e3ad6d082ad767e2c1c80f1e3d8c0a5e423c5c725a25c2",
+          "before": "changes/38ff63886b717d94b3db095f/wire.before.json",
+          "before_sha256": "7a9978c2eb536377f228388584a447eb5c6d902541905dc928193f2fad32aebd",
+          "diff": "changes/38ff63886b717d94b3db095f/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-24.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/78e7de07ad53f97100747219/wire.after.json",
+          "after_sha256": "25249fe18c1724056478d3f3be9aa6c58010cbd48f7976272fb811d49882a833",
+          "before": "changes/78e7de07ad53f97100747219/wire.before.json",
+          "before_sha256": "0fab7e250197e38df0069bbe98f5d113d6e6ec45b39e0f9fce6c855d1479f755",
+          "diff": "changes/78e7de07ad53f97100747219/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-25.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/562656389168f90f840d112b/wire.after.json",
+          "after_sha256": "078dc50a82507f705d638df360302c444024fb35d76912ed8165f3f77c372733",
+          "before": "changes/562656389168f90f840d112b/wire.before.json",
+          "before_sha256": "b1f11ce4fa5d90c658ed95533a5811ed64688bd888f13a448a8d19317549fa88",
+          "diff": "changes/562656389168f90f840d112b/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-26.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/1919b20fb2991a75d1a8f768/wire.after.json",
+          "after_sha256": "b9f1f480cd1f4978b55df50de67d42756bb286b5eca72aa9c746e09f8d7e67b1",
+          "before": "changes/1919b20fb2991a75d1a8f768/wire.before.json",
+          "before_sha256": "9a52cae2abb425340a1e57e41b9ac97865559397159628004cc8c4c8d3e69911",
+          "diff": "changes/1919b20fb2991a75d1a8f768/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-27.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/048790519ce80769ad8f40a7/wire.after.json",
+          "after_sha256": "ca86466c00ba330ba872e91d6eb2a6423165b8f53d24a10e2403a80ba83659cf",
+          "before": "changes/048790519ce80769ad8f40a7/wire.before.json",
+          "before_sha256": "7fa06929bc66b05137e6bfc34344ceaa84ad61d338aba81e40f3cd219d5495e4",
+          "diff": "changes/048790519ce80769ad8f40a7/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-28.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/e64b2b61ab9eb609b6ddb7a0/wire.after.json",
+          "after_sha256": "89d831872f1a44a69405d5863689d526cb28ee0d944f6b8c13c292ef1fa63f6e",
+          "before": "changes/e64b2b61ab9eb609b6ddb7a0/wire.before.json",
+          "before_sha256": "c5c438c8174eed1132f2a999c73d41fca2b99083ef9e8f61dbff6bb2a7933074",
+          "diff": "changes/e64b2b61ab9eb609b6ddb7a0/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-29.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/edd6dc10e32d373d3bba4d99/wire.after.json",
+          "after_sha256": "b6696c39e0214690c863c637d4f9fb680689e53dba138f6e25eb40196e692ae8",
+          "before": "changes/edd6dc10e32d373d3bba4d99/wire.before.json",
+          "before_sha256": "05b5eaabf0e86e10f0679da1b1b5c4b61284a3ceb71a84dc30d674b7a605557c",
+          "diff": "changes/edd6dc10e32d373d3bba4d99/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-30.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/fbd1188042f37bfd945cc5b3/wire.after.json",
+          "after_sha256": "6005e07b08cc71848cd4ea6db0e3cebdef55d1823ed372e2463707616499be1e",
+          "before": "changes/fbd1188042f37bfd945cc5b3/wire.before.json",
+          "before_sha256": "561e0a3008fc64dd5cf5a444a18f9d4957ae8a10fc4caa1f987fc3ecd6eac5c4",
+          "diff": "changes/fbd1188042f37bfd945cc5b3/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-31.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/0ecfda4070f57df6d7260c1b/wire.after.json",
+          "after_sha256": "bc9de504e3adbfe57d4e04809048c91c4dd27f1c93a243aa95a456e29079a3c1",
+          "before": "changes/0ecfda4070f57df6d7260c1b/wire.before.json",
+          "before_sha256": "b600233b613c88ba0d10aeedbd68a2019ea5cef2996926e9d06bdc5e7823a0f3",
+          "diff": "changes/0ecfda4070f57df6d7260c1b/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-32.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/457e80478e614843f90337cf/wire.after.json",
+          "after_sha256": "d0015100ba9f98580bde9da6d78f94c55ba17cd91dd93c7c66bd8435a830c0ae",
+          "before": "changes/457e80478e614843f90337cf/wire.before.json",
+          "before_sha256": "29c133f93c8d3c162ca651910c2a80d95eefc620e9869b8ce142d5510a910525",
+          "diff": "changes/457e80478e614843f90337cf/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-33.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/2e844beb65e5a35fb76b84eb/wire.after.json",
+          "after_sha256": "5461defb1e947f15efd4b1b8c99e593087c3784bbcf289c28f997b410e787ee6",
+          "before": "changes/2e844beb65e5a35fb76b84eb/wire.before.json",
+          "before_sha256": "e32eb3b31c9f81f93aef3cf4a2e6a61447d93674ca6ee5eeb827e5d5df174373",
+          "diff": "changes/2e844beb65e5a35fb76b84eb/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-34.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/507f6a9233d305b774e4111d/wire.after.json",
+          "after_sha256": "2a857c3f30afd20d6cf1cb09fd89746059bc864435eea1e67e365e8a85c1b950",
+          "before": "changes/507f6a9233d305b774e4111d/wire.before.json",
+          "before_sha256": "ec6b139e3c30859b6ce079402f0f5988df0da9718fb7f56f62682299e1a84429",
+          "diff": "changes/507f6a9233d305b774e4111d/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-35.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/bc241185ff4b16342e770c6e/wire.after.json",
+          "after_sha256": "8fcb4a55e602f99976e5f67580af59b021144de39a485979d4451d9734a4fe82",
+          "before": "changes/bc241185ff4b16342e770c6e/wire.before.json",
+          "before_sha256": "1e64b4d202e2c738a5a63c16e455e43556066dbfc59c6f5cc3f370a68ae6890a",
+          "diff": "changes/bc241185ff4b16342e770c6e/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-36.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/b5171daa2a15f5382ee79c69/wire.after.json",
+          "after_sha256": "04790c38ed382239b26bead31b2f0aea0009627143c9231d84ff76e38985072a",
+          "before": "changes/b5171daa2a15f5382ee79c69/wire.before.json",
+          "before_sha256": "ccc9f7a209b4a4971dd915082326e64b5db0cd9deaf98211ec38f1809d0d9ca3",
+          "diff": "changes/b5171daa2a15f5382ee79c69/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-37.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/8cf80c021be1f68b60d09bc4/wire.after.json",
+          "after_sha256": "df58b436edca43a00d50a41f0e8a652d1438d3a7854de3d59d934dc01576051c",
+          "before": "changes/8cf80c021be1f68b60d09bc4/wire.before.json",
+          "before_sha256": "e486eb594a83293445ac93c8af4add8c19ff357a15f3009bd15ca49e67dff8e4",
+          "diff": "changes/8cf80c021be1f68b60d09bc4/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-38.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/32ffe17148a2206cdcaf6cbc/wire.after.json",
+          "after_sha256": "56e1e7648a8310f1f43bca2771997c13946b0c31c654c30fdc901ce2e0a33bc7",
+          "before": "changes/32ffe17148a2206cdcaf6cbc/wire.before.json",
+          "before_sha256": "d3633b46c5ec56f59789f29729097997ae6d4845877cb7312e8c5474f1de9e6c",
+          "diff": "changes/32ffe17148a2206cdcaf6cbc/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-39.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/6b7ddc36c74ebad97ffff0fa/wire.after.json",
+          "after_sha256": "9d7d7d95042cd788b04e07cfb0e942b877b5e0af3051e83b8c7712c21e87c50d",
+          "before": "changes/6b7ddc36c74ebad97ffff0fa/wire.before.json",
+          "before_sha256": "36b2368d0da559c12ff3fac70b5cf647a1c81a939c6a4265976bd4d27f3902a2",
+          "diff": "changes/6b7ddc36c74ebad97ffff0fa/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-40.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/03a39439574beb106f555aed/wire.after.json",
+          "after_sha256": "1df2c6a73d228816b45cc68c4f80f00f038384b7466153014d9796236f6a5c10",
+          "before": "changes/03a39439574beb106f555aed/wire.before.json",
+          "before_sha256": "150302c394806a8662cfff279d9b95d46c1f1a0f1ea73a0cad784783291fd9dc",
+          "diff": "changes/03a39439574beb106f555aed/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-41.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/137f264f78a0c8b7794af33e/wire.after.json",
+          "after_sha256": "86dd2570f2d68b8c4f4d51c5e4de41ffb5361f5278bb06cea59aefea7386b038",
+          "before": "changes/137f264f78a0c8b7794af33e/wire.before.json",
+          "before_sha256": "3c7c0cbb9a320bcaea2d607b83f4aa4426d680006fac4621af04acb682ba960f",
+          "diff": "changes/137f264f78a0c8b7794af33e/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-42.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/c00bf72a13c644312b286541/wire.after.json",
+          "after_sha256": "7cfac016cd306fb7fb03f0227cdfbe5780180acd1bdb24ca2e024e1c7e7a19f0",
+          "before": "changes/c00bf72a13c644312b286541/wire.before.json",
+          "before_sha256": "cff23c90573127c232c73b7d3cd6e8146f18755a0e05a7161469651084e3607a",
+          "diff": "changes/c00bf72a13c644312b286541/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-43.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/8e954853787b70585f68027e/wire.after.json",
+          "after_sha256": "bbb27cc9a050ee11a6a155120aa59130f86a1604c9cdb4f1cec0c7806f06e25e",
+          "before": "changes/8e954853787b70585f68027e/wire.before.json",
+          "before_sha256": "0b4cbc435fabe04821e0794d8c52c22ce20ac6077d52707b506bd79af5b82ef1",
+          "diff": "changes/8e954853787b70585f68027e/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-44.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/a0612fff9366289f8b6e3445/wire.after.json",
+          "after_sha256": "46cdd893cc923296afe25d97aefd0795948718ec025e260cbd042afa73b726a7",
+          "before": "changes/a0612fff9366289f8b6e3445/wire.before.json",
+          "before_sha256": "858600755b46f62e05e3774c29029dde753420e57f5d2e9a1e39ec48f92ad024",
+          "diff": "changes/a0612fff9366289f8b6e3445/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-45.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/959bdcc6637f5097f57715da/wire.after.json",
+          "after_sha256": "edc48c5a0c678082c56431b021817f479fb0a9ea867b0a70582ee34fb61f64cd",
+          "before": "changes/959bdcc6637f5097f57715da/wire.before.json",
+          "before_sha256": "cbb3e138fa2c2757a76f90825647836090da286ed4ac76070add230949383e97",
+          "diff": "changes/959bdcc6637f5097f57715da/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-46.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/cc49c784780452c949ea6ecc/wire.after.json",
+          "after_sha256": "82e259c57e0ca15282ab0a68eae4bf689c58693c46e2db8a2b1125656f8e388a",
+          "before": "changes/cc49c784780452c949ea6ecc/wire.before.json",
+          "before_sha256": "b2cfa9a9fb6f41fd660abf7f88469b2d5f27ff0f56c900eaaa9fda0a3d70694c",
+          "diff": "changes/cc49c784780452c949ea6ecc/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-47.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/a789be013a3fe633ca197fd9/wire.after.json",
+          "after_sha256": "9fe17fc5096b318d21125e80b08b94a87168fc0e5a056f6fd591df509b42f013",
+          "before": "changes/a789be013a3fe633ca197fd9/wire.before.json",
+          "before_sha256": "c152cdc55effb1c70d93cb23875d77e403759a072646486ed2fd025083857598",
+          "diff": "changes/a789be013a3fe633ca197fd9/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-48.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "federal taxes"
+      ],
+      "changes": [
+        {
+          "after": "changes/4850b19ce1d3fcdffc9471d4/wire.after.json",
+          "after_sha256": "5f83ab86c9b853cb304e3891253fa5ee11e10a14ef3c153bde80255160e302cc",
+          "before": "changes/4850b19ce1d3fcdffc9471d4/wire.before.json",
+          "before_sha256": "c1d027689b2012ff0bf3fe7829b098326868e97ee63191eac9a141cea517c686",
+          "diff": "changes/4850b19ce1d3fcdffc9471d4/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "discover": false,
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "parents": [
+        "https://www.irs.gov/irb"
+      ],
+      "recovered": false,
+      "status": "changed",
+      "url": "https://www.irs.gov/pub/irs-irbs/irb26-49.pdf",
+      "warnings": []
+    },
+    {
+      "added_layers": [],
+      "alternates": [],
+      "captured": [
+        "body",
+        "wire"
+      ],
+      "categories": [
+        "garnishments"
+      ],
+      "changes": [
+        {
+          "after": "changes/dcd80541451e917ba0877575/wire.after.json",
+          "after_sha256": "bdbdfed59bcec4b3806266bdb97071783bfd122766099dbeaae107fdf0823600",
+          "before": "changes/dcd80541451e917ba0877575/wire.before.json",
+          "before_sha256": "8e379efd076b3ae9632280e567ffd305657271f6725c3de933a1154ee22a62c2",
+          "diff": "changes/dcd80541451e917ba0877575/wire.diff",
+          "part": "wire"
+        }
+      ],
+      "documents_added": [],
+      "documents_removed": [],
+      "error": null,
+      "files": [],
+      "kind": "index",
+      "recovered": false,
+      "status": "changed",
+      "title": "IRS levy exempt amount tables",
+      "url": "https://www.irs.gov/pub/irs-pdf/p1494.pdf",
+      "warnings": []
     },
     {
       "added_layers": [
@@ -744,7 +3286,7 @@
         "wire"
       ],
       "categories": [
-        "federal taxes"
+        "local taxes"
       ],
       "changes": [],
       "documents_added": [],
@@ -754,1389 +3296,14 @@
       "kind": "index",
       "recovered": false,
       "status": "partial",
-      "title": "IRS Internal Revenue Bulletin",
-      "url": "https://www.irs.gov/irb",
+      "title": "Michigan Treasury city income taxes",
+      "url": "https://www.michigan.gov/taxes/questions/iit/accordion/general/what-cities-impose-an-income-tax",
       "warnings": [
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1h1v9131934939za208zb76811980zd76811980xf1&_p=1795814029306&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=62670820.1795814030&frm=0&ngs=1&pscdl=noapi&rcb=15&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385423~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Firs.gov%2Firb&dt=IRB%20%7C%20Internal%20Revenue%20Service&dr=&sid=1795814030&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_ss=1&_ee=1&ep.agency=IRS&ep.subagency=IRS.GOV&ep.site_topic=unspecified%3Airs.gov&ep.site_platform=unspecified%3Airs.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=irs.gov&tfd=1918 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource could not be captured: https://www.google-analytics.com/g/collect?v=2&tid=G-ZY6FM95CS5&gtm=45je6bh1h1v879551436z876811980za20gzb76811980zd76811980xf1&_p=1795814029306&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=62670820.1795814030&frm=0&ngs=1&pscdl=noapi&rcb=7&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385422~120469145~120469153~121246026~121246034&dr=&sid=1795814030&sct=1&seg=0&dl=https%3A%2F%2Fwww.irs.gov%2Firb&dt=IRB%20%7C%20Internal%20Revenue%20Service&en=page_view&_fv=1&_nsi=1&_ss=1&ep.page_canonical=%2Firb&ep.page_fragment=&ep.gtm_tag=PUP%20-%20GA4%20%7C%20page_view%20%7C%20DOM-Ready&tfd=1567 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-CSLL4ZEK4L&gtm=45je6bh1h1v9131934939za208zb76811980zd76811980xf1&_p=1795814029306&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=62670820.1795814030&frm=0&ngs=1&pscdl=noapi&rcb=15&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385423~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Firs.gov%2Firb&dt=IRB%20%7C%20Internal%20Revenue%20Service&dr=&sid=1795814030&sct=1&seg=0&_tu=wA&en=page_view&_fv=1&_ss=1&_ee=1&ep.agency=IRS&ep.subagency=IRS.GOV&ep.site_topic=unspecified%3Airs.gov&ep.site_platform=unspecified%3Airs.gov&ep.script_source=https%3A%2F%2Fdap.digitalgov.gov%2Funiversal-federated-analytics-min.js&ep.version=20260107%20v8.8%20-%20ga4&ep.protocol=https%3A&ep.using_parallel_tracker=no&ep.hostname_dimension=irs.gov&tfd=1918 (net::ERR_ABORTED)",
-        "resource request failed: https://www.google-analytics.com/g/collect?v=2&tid=G-ZY6FM95CS5&gtm=45je6bh1h1v879551436z876811980za20gzb76811980zd76811980xf1&_p=1795814029306&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dMDhkMT&are=1&cid=62670820.1795814030&frm=0&ngs=1&pscdl=noapi&rcb=7&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385422~120469145~120469153~121246026~121246034&dr=&sid=1795814030&sct=1&seg=0&dl=https%3A%2F%2Fwww.irs.gov%2Firb&dt=IRB%20%7C%20Internal%20Revenue%20Service&en=page_view&_fv=1&_nsi=1&_ss=1&ep.page_canonical=%2Firb&ep.page_fragment=&ep.gtm_tag=PUP%20-%20GA4%20%7C%20page_view%20%7C%20DOM-Ready&tfd=1567 (net::ERR_ABORTED)"
+        "resource could not be captured: https://analytics.google.com/g/collect?v=2&tid=G-4J9PNJBB6G&gtm=45je6bh1v895204603za20ozb72160542zd72160542xf1&_p=1795822361231&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGA&are=1&cid=1615212189.1795822362&frm=0&pscdl=noapi&rcb=3&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822361&sct=1&seg=0&dl=https%3A%2F%2Fwww.michigan.gov%2Ftaxes%2Fquestions%2Fiit%2Faccordion%2Fgeneral%2Fwhat-cities-impose-an-income-tax&dt=Which%20cities%20impose%20an%20income%20tax%3F&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=1020 (Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier)",
+        "resource could not be captured: https://static.cloud.coveo.com/atomic/v2/lang/en.json (TimeoutError)",
+        "resource could not be captured: https://static.cloud.coveo.com/atomic/v2/p-80dbf9c6.entry.js (TimeoutError)",
+        "resource request failed: https://analytics.google.com/g/collect?v=2&tid=G-4J9PNJBB6G&gtm=45je6bh1v895204603za20ozb72160542zd72160542xf1&_p=1795822361231&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGA&are=1&cid=1615212189.1795822362&frm=0&pscdl=noapi&rcb=3&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B141.0.7390.37%7CNot%253FA_Brand%3B8.0.0.0%7CChromium%3B141.0.7390.37&uam=&uamb=0&uap=Linux&uapv=7.0.0&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795822361&sct=1&seg=0&dl=https%3A%2F%2Fwww.michigan.gov%2Ftaxes%2Fquestions%2Fiit%2Faccordion%2Fgeneral%2Fwhat-cities-impose-an-income-tax&dt=Which%20cities%20impose%20an%20income%20tax%3F&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=1020 (net::ERR_ABORTED)"
       ]
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb25-52.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-01.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-02.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-03.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-04.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-05.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-06.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-07.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-08.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-09.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-10.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-11.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-12.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-13.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-14.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-15.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-16.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-17.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-18.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-19.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-20.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-21.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-22.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-23.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-24.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-25.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-26.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-27.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-28.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-29.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-30.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-31.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-32.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-33.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-34.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-35.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-36.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-37.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-38.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-39.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-40.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-41.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-42.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-43.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-44.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-45.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-46.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-47.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-48.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "federal taxes"
-      ],
-      "changes": [],
-      "discover": false,
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "parents": [
-        "https://www.irs.gov/irb"
-      ],
-      "recovered": false,
-      "status": "baseline",
-      "url": "https://www.irs.gov/pub/irs-irbs/irb26-49.pdf",
-      "warnings": []
-    },
-    {
-      "added_layers": [
-        "body",
-        "wire"
-      ],
-      "alternates": [],
-      "captured": [
-        "body",
-        "wire"
-      ],
-      "categories": [
-        "garnishments"
-      ],
-      "changes": [],
-      "documents_added": [],
-      "documents_removed": [],
-      "error": null,
-      "files": [],
-      "kind": "index",
-      "recovered": false,
-      "status": "baseline",
-      "title": "IRS levy exempt amount tables",
-      "url": "https://www.irs.gov/pub/irs-pdf/p1494.pdf",
-      "warnings": []
     }
   ],
   "deferred": [],
@@ -2149,18 +3316,21 @@
     "live": false,
     "previous_commit": null
   },
-  "removed": [],
-  "time_utc": "2026-11-27T21:13:47+00:00",
+  "removed": [
+    "https://acf.gov/css/employers/income-withholding",
+    "https://oui.doleta.gov/unemploy/compare.asp"
+  ],
+  "time_utc": "2026-11-27T23:32:34+00:00",
   "totals": {
-    "attempted": 78,
-    "baseline": 55,
-    "changed": 0,
+    "attempted": 101,
+    "baseline": 21,
+    "changed": 60,
     "deferred": 0,
     "engine_files_changed": 0,
     "engine_live": false,
-    "failed": 18,
-    "partial": 5,
-    "removed": 0,
+    "failed": 17,
+    "partial": 8,
+    "removed": 2,
     "unchanged": 0
   }
 }
