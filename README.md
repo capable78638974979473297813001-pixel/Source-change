@@ -6,6 +6,10 @@ The source list comes from the payroll tax engine's federal, state, local, and t
 
 ## Reports
 
+**Paycheck impact** lists discrepancies the official source confirms twice for a paycheck dated today in Eastern time. Future effective dates and numeric changes that still need review appear on separate lines. This uses the payroll engine's existing state and local verification rules and checks the federal Social Security wage base, minimum wage, and ordinary garnishment limits. Other changed payroll documents are reviewed for changed dollar amounts, percentages, and minimum-wage multiples. Failed and unconfirmed comparisons are counted so a report can show gaps in verification.
+
+The impact check runs in report-only mode with read-only payroll access. The full report still includes styling, headings, text, and all other source changes. In the public repository, impact reports include official values and source links, with engine file details available in a private watcher.
+
 - `report.md` shows every changed source, changes to linked documents, and failed, partial, or deferred checks.
 - `report.json` lists the checks and their results. For a public watcher linked to a private engine, unchanged and baseline checks are counted without publishing the full engine-derived inventory.
 - `changes/` holds before/after evidence and text diffs where possible. The captures compare response bytes, HTTP headers and redirects, rendered HTML, computed styles and layout, screenshots, and loaded resource hashes. PDFs, spreadsheets, and downloads are compared byte for byte. A rotating banner, timestamp, or tiny style change can appear in the report.
