@@ -129,7 +129,7 @@ class Capture:
             host = urlsplit(url).hostname
             if api_key and (host != "legislation.nysenate.gov" or urlsplit(url).scheme != "https"):
                 raise ValueError("credentialed API redirected away from its official HTTPS host")
-            async with self.host_slots[host], self.http_slots:
+            async with self.host_slots[host], self.http_slots, asyncio.timeout(35):
                 async with self.client.stream("GET", url) as response:
                     status = response.status_code
                     hop = {"url": str(response.url), "status": status, "headers": headers_map(response.headers.multi_items())}
@@ -199,8 +199,12 @@ class Capture:
 
         def on_response(response):
             # The navigation body is captured once in its own snapshot.
-            if response.request.resource_type == "document" and response.request.frame == page.main_frame:
-                return
+            if response.request.resource_type == "document":
+                try:
+                    if response.request.frame == page.main_frame:
+                        return
+                except BrowserError:
+                    return
             task = asyncio.create_task(resource(response))
             tasks.add(task)
             pending[task] = response.url
@@ -214,7 +218,7 @@ class Capture:
         await context.route("**/*", route_request)
         page.on("response", on_response)
         page.on("requestfailed", request_failed)
-        response = await page.goto(url, wait_until="load", timeout=21000)
+        response = await page.goto(url, wait_until="domcontentloaded", timeout=21000)
         if response is None:
             raise ValueError("browser returned no main document response")
         headers = await response.all_headers()
@@ -312,7 +316,7 @@ class Capture:
             return capture, {}, documents, "DNS failed or destination is outside public HTTP(S)", warnings
         for attempt in range(2):
             try:
-                body, wire = await asyncio.wait_for(self.direct(url, api_key), timeout=35)
+                body, wire = await self.direct(url, api_key)
                 capture["body"] = body
                 error = None
                 break

@@ -282,7 +282,7 @@ def write_reports(output, results, deferred, removed, engine, now, repository, r
         f"### Payroll source watch\n\n{len(results)} attempted · **{len(changed)} changed** · "
         f"**{statuses['failed']} failed** · **{statuses['partial']} partial** · "
         f"{len(deferred)} deferred · {totals['engine_files_changed']} payroll files changed.\n\n"
-        f"Payroll engine checkout: {'live' if engine['live'] else 'pinned inventory only'}. "
+        f"Payroll engine checkout: {'live' if engine['live'] else 'standalone public sources only'}. "
         "Download the report artifact for every change, the evidence, and every incomplete check.\n"
     )
     print(summary)
