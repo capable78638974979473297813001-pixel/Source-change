@@ -1,16 +1,15 @@
-name: Payroll source watch
+name: Payroll source watch safe test
 
 on:
-  schedule:
-    - cron: '0 1 * * *'
-      timezone: America/New_York
-  workflow_dispatch:
+  push:
+    branches: [verify/payroll-source-watch]
+    paths: ['.github/workflows/source-watch.yml']
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: payroll-source-watch
+  group: payroll-source-watch-safe-test
   cancel-in-progress: false
 
 env:
@@ -20,7 +19,7 @@ env:
 jobs:
   watch:
     runs-on: ubuntu-24.04
-    timeout-minutes: 350
+    timeout-minutes: 115
     steps:
       - uses: actions/checkout@v5
         with:
@@ -43,7 +42,6 @@ jobs:
       - name: Read the payroll tax engine
         if: steps.access.outputs.configured == 'true'
         id: engine
-        continue-on-error: true
         uses: actions/checkout@v5
         with:
           repository: ${{ env.ENGINE_REPOSITORY }}
@@ -52,6 +50,12 @@ jobs:
           path: .payroll-engine
           fetch-depth: 0
           persist-credentials: false
+
+      - name: Require a working read-only payroll checkout
+        if: steps.engine.outcome != 'success'
+        run: |
+          echo "::error::The payroll engine checkout did not succeed. Check the configured read-only token and capture key."
+          exit 1
 
       - uses: actions/setup-python@v6
         with:
@@ -83,11 +87,8 @@ jobs:
           fi
           echo "WATCH_STATE_BRANCH=$branch" >> "$GITHUB_ENV"
 
-      - name: Restore the last successful captures
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-          WATCH_STATE_KEY: ${{ secrets.WATCH_STATE_KEY }}
-        run: bash scripts/state.sh restore
+      - name: Start with an isolated capture baseline
+        run: mkdir -p .watch-state
 
       - name: Capture and compare
         id: scan
@@ -118,24 +119,57 @@ jobs:
           fi
           python scripts/paycheck_impact.py --output watch-output "${args[@]}"
 
-      - name: Publish all changes and failures
-        if: always()
+      - name: Verify encrypted history locally
+        env:
+          WATCH_STATE_KEY: ${{ secrets.WATCH_STATE_KEY }}
+        run: |
+          python scripts/seal_state.py seal .watch-state .verification-encrypted
+          python scripts/seal_state.py open .verification-restored .verification-encrypted
+          diff -qr .watch-state .verification-restored
+
+      - name: Validate the public report and engine checkout
+        run: |
+          python - <<'PY'
+          import json
+          import subprocess
+          from pathlib import Path
+
+          output = Path("watch-output")
+          report = json.loads((output / "report.json").read_text())
+          inventory = json.loads(Path("inventory.json").read_text())
+          impact = report["paycheck_impact"]
+          assert report["engine"]["live"] and report["engine"]["commit"] == inventory["engine_commit"]
+          assert impact["engine_checked"] and impact["coverage"]["attempted_reads"] > 0
+          assert report["totals"]["attempted"] >= len(inventory["sources"])
+          assert not report["engine"]["files"] and not report["engine"]["diff"]
+          assert all(not row.get("files") for row in report["checks"])
+          assert all("engine_file" not in row and "engine_value" not in row
+                     for section in ("current", "upcoming", "review") for row in impact[section])
+          assert "## Paycheck impact" in (output / "report.md").read_text()
+          assert not subprocess.check_output(
+              ["git", "-C", ".payroll-engine", "status", "--porcelain", "--untracked-files=no"]
+          ).strip()
+
+          summary = {
+              "private_checkout_verified": True,
+              "payroll_files_unchanged": True,
+              "encryption_round_trip": True,
+              "inventory_sources": len(inventory["sources"]),
+              "capture": report["totals"],
+              "paycheck_impact": {
+                  **impact["coverage"],
+                  **{name: len(impact[name]) for name in ("current", "upcoming", "review", "possible", "unreadable_changes")},
+              },
+          }
+          text = json.dumps(summary, indent=2) + "\n"
+          Path("safe-test-summary.json").write_text(text)
+          print(text)
+          PY
+
+      - name: Publish verification counts
         uses: actions/upload-artifact@v6
         with:
-          name: payroll-source-watch-${{ github.run_id }}-${{ github.run_attempt }}
-          path: watch-output/
-          if-no-files-found: warn
-          retention-days: 90
-
-      - name: Save the capture history
-        if: always() && steps.scan.outcome == 'success'
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-          WATCH_STATE_KEY: ${{ secrets.WATCH_STATE_KEY }}
-        run: bash scripts/state.sh save
-
-      - name: Verify configured payroll access
-        if: always() && steps.access.outputs.configured == 'true' && steps.engine.outcome == 'failure'
-        run: |
-          echo "::error::PAYROLL_ENGINE_TOKEN could not read the private payroll repository. Check its resource owner, selected repository, expiration, and Contents read permission."
-          exit 1
+          name: source-watch-safe-test-${{ github.run_id }}
+          path: safe-test-summary.json
+          if-no-files-found: error
+          retention-days: 7
