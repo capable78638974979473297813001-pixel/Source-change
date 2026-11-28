@@ -4,6 +4,19 @@ set -euo pipefail
 state=.watch-state
 history=.watch-history-repo
 branch=${WATCH_STATE_BRANCH:?}
+case "$branch" in
+  watch-encrypted-history|watch-public-starter) ;;
+  watch-history)
+    if [[ "${WATCH_PRIVATE:-false}" != true ]]; then
+      echo "::error::Plaintext engine capture history requires a private watcher repository."
+      exit 2
+    fi
+    ;;
+  *)
+    echo "::error::Refusing to write or restore a branch outside the capture history."
+    exit 2
+    ;;
+esac
 remote="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}.git"
 authorization=$(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 -w 0)
 echo "::add-mask::$authorization"

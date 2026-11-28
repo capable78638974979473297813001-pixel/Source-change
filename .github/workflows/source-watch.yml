@@ -2,7 +2,7 @@ name: Payroll source watch
 
 on:
   schedule:
-    - cron: '0 1 * * *'
+    - cron: '0 4 * * *'
       timezone: America/New_York
   workflow_dispatch:
 
@@ -23,6 +23,7 @@ jobs:
     timeout-minutes: 350
     steps:
       - uses: actions/checkout@v5
+        id: source
         with:
           persist-credentials: false
 
@@ -118,8 +119,30 @@ jobs:
           fi
           python scripts/paycheck_impact.py --output watch-output "${args[@]}"
 
+      - name: Verify both checkouts remained unchanged
+        id: verify_read_only
+        if: always() && steps.source.outcome == 'success'
+        env:
+          SOURCE_COMMIT: ${{ steps.source.outputs.commit }}
+          ENGINE_CHECKOUT: ${{ steps.engine.outcome }}
+          ENGINE_COMMIT: ${{ steps.engine.outputs.commit }}
+        run: |
+          verify_checkout() {
+            local directory=$1 expected=$2 actual changes
+            actual=$(git -C "$directory" rev-parse HEAD)
+            changes=$(git -C "$directory" status --porcelain --untracked-files=no)
+            if [[ "$actual" != "$expected" || -n "$changes" ]]; then
+              echo "::error::The report-only run modified the $directory checkout."
+              return 1
+            fi
+          }
+          verify_checkout . "$SOURCE_COMMIT"
+          if [[ "$ENGINE_CHECKOUT" == success ]]; then
+            verify_checkout .payroll-engine "$ENGINE_COMMIT"
+          fi
+
       - name: Publish all changes and failures
-        if: always()
+        if: always() && steps.verify_read_only.outcome == 'success'
         uses: actions/upload-artifact@v6
         with:
           name: payroll-source-watch-${{ github.run_id }}-${{ github.run_attempt }}
@@ -128,7 +151,7 @@ jobs:
           retention-days: 90
 
       - name: Save the capture history
-        if: always() && steps.scan.outcome == 'success'
+        if: always() && steps.scan.outcome == 'success' && steps.verify_read_only.outcome == 'success'
         env:
           GITHUB_TOKEN: ${{ github.token }}
           WATCH_STATE_KEY: ${{ secrets.WATCH_STATE_KEY }}
