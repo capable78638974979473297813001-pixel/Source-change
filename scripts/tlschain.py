@@ -13,6 +13,7 @@ import asyncio
 import hashlib
 import ssl
 import tempfile
+import warnings
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -65,7 +66,9 @@ def parse_certificates(data):
     except ValueError:
         pass
     try:
-        return pkcs7.load_der_pkcs7_certificates(data)
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore")  # BER-encoded PKCS#7 bundles are common and fine
+            return pkcs7.load_der_pkcs7_certificates(data)
     except ValueError:
         return []
 

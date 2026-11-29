@@ -47,19 +47,43 @@ The inventory retains original URLs and any alternate source listed in the engin
 
 ## How it avoids being blocked
 
-- **Polite pacing.** At most two requests per host at a time, spaced by at least a second plus random jitter, and longer for code-library hosts. A 429, 5xx or block response doubles that host's delay, and `Retry-After` pauses the host.
-- **Browser-realistic requests.** Plain requests use HTTP/2 and a current desktop Chrome header set instead of a monitor user agent, which several agencies reject outright. The browser is Chromium in its modern headless mode with a normal user agent, locale and time zone and no automation flags.
+- **Browser-grade HTTP.** Requests go through `curl_cffi`, which reproduces a real Chrome's TLS and HTTP/2 fingerprint (what WAFs such as Cloudflare, Akamai and CloudFront actually check, and why a plain Python client gets a 403 on `ssa.gov`, `dol.gov` or `courts.ca.gov`). When a site refuses one browser build, the next profile is tried (Chrome, Edge, an older Chrome, Firefox, Safari) and the profile that worked is remembered for that host. Plain `httpx` is the last HTTP client tried.
+- **Warm-up and referrer.** A refusal is retried once after visiting the site's front page (cookies) with a `Referer` and same-origin headers; linked documents present the page that linked them.
+- **Incomplete certificate chains.** Some agencies (for example `ilga.gov`) send only their own certificate. The watcher follows the certificate's "CA Issuers" (AIA) link, downloads the missing intermediate (public hosts only, size capped, never a root), and verifies against the public roots plus those intermediates. Certificate verification is never disabled (Chromium follows AIA links on its own).
+- **Polite pacing.** At most two requests per host at a time, spaced by at least a second plus random jitter, and longer for code-library hosts. A 429, 5xx or block response doubles that host's delay, and `Retry-After` pauses the host. Sources are scheduled round-robin across hosts.
 - **Fallback chain.** HTTP first, then Chromium for pages that fail or need rendering. Files that Chromium treats as downloads (PDFs, spreadsheets) are read from the download. Dead links, DNS failures and oversized files skip the browser.
-- **Backoff.** Rate limits, server errors and dropped connections are retried with exponential backoff and jitter, up to three attempts.
-- **Stops hammering.** After three bot challenges from one host in a run, further browser visits to that host are skipped and reported as blocked.
-- **Resolver that survives bursts.** DNS checks run on a dedicated thread pool with retries, and a slow lookup is never remembered as a failure. Previously a burst of lookups could mark irs.gov and dol.gov unreachable for the entire run.
-- **Safe by default.** Only public HTTP(S) destinations are fetched, including every redirect and every browser subresource.
+- **Backoff and a second try.** Rate limits, server errors, timeouts and dropped connections are retried with exponential backoff and jitter. After the whole list has been read, every source that was blocked, overloaded or unreachable gets one more try after a cool-down, because WAF blocks and overload tend to come in bursts. Large files may keep downloading as long as bytes keep arriving (idle timeout, not a total timeout); files over 50 MB are fingerprinted instead of stored.
+- **Stops hammering.** An interactive challenge is not retried with other profiles. After three bot challenges from one host in a run, further browser visits to that host are skipped. A host that did not answer three requests is not retried further this run. A hung browser page is abandoned after 75 seconds and the browser is restarted after repeated hangs, so one stuck page can never hold the run.
+- **Resolver that survives bursts.** DNS checks run on a dedicated thread pool with retries, and a slow lookup is never remembered as a failure.
+- **Safe by default.** Only public HTTP(S) destinations are fetched, including every redirect, every browser subresource and every certificate download. Reads are GET-only, and the encrypted history branch is unchanged.
 
-A site that serves an interactive challenge (a CAPTCHA or Cloudflare managed challenge) cannot be read from a hosted runner and is reported as blocked with the page's address. This watcher does not solve CAPTCHAs. To read such sites, add a repository secret `WATCH_PROXY_URL` containing an HTTP(S) proxy URL with an egress IP the site accepts, and the watcher uses it for both HTTP and Chromium. Dead links and unreadable sources belong in the engine's data files, not here.
+### What counts as partial, failed or blocked
+
+- **Readable** means the source's own document was captured over HTTP or in the browser and compared. When Chromium is blocked or one of its views fails (screenshot, challenge page) but the raw HTTP document was read, the source is still readable and is counted as **raw only** in the report; the raw bytes, headers, redirects and (when available) rendered layers are compared. Nothing is hidden: the notice is in `report.json`.
+- **Partial** means a capture that was meant to include something and does not: a form download button that produced nothing, or layers that were present before and are missing for a reason other than a blocked browser.
+- **Failed** is a source that could not be read at all, grouped by cause (blocked, dead link, DNS, timeout, server error, TLS, credentials).
+- A site that serves an interactive challenge (CAPTCHA or Cloudflare managed challenge) from a hosted runner cannot be read; this watcher does not solve CAPTCHAs. To read such sites, add a repository secret `WATCH_PROXY_URL` containing an HTTP(S) proxy URL with an egress IP the site accepts, and the watcher uses it for both HTTP and Chromium.
+
+## Official fallbacks for stale engine URLs
+
+The payroll engine is read-only for this watcher, so engine citations that no longer work are mapped to their current official address in `scripts/source-overrides.json`:
+
+```json
+{"original": "https://law.justia.com/codes/missouri/2022/title-xxxvi/chapter-525/section-525-030/",
+ "use": "https://revisor.mo.gov/main/OneSection.aspx?section=525.030",
+ "kind": "official_mirror", "reason": "...", "verified": "2026-11-29", "expect": ["525.030", "garnish"]}
+```
+
+- `kind` is `official_mirror` (a third-party statute or code mirror such as Justia, American Legal, Municode, FindLaw, public.law or LegalConsumer, which sit behind Cloudflare managed challenges, replaced by the legislature, agency or city that publishes the same text), `moved` (the same document at a new address) or `replaced` (a retired page or form replaced by its successor).
+- `inventory.py` swaps the URL in the watch list. The replacement inherits the engine files and categories that cited the original, and the original is kept under `supersedes`, so every report has an **Official fallbacks for stale engine citations** section listing the engine URL, the official URL being watched and when it was verified. When the engine stops citing an original, the inventory prints a warning that the rule can be deleted. Use `inventory.py --no-overrides` to watch the engine's URLs exactly as cited.
+- Every rule needs `expect`: phrases (statute number, form name, heading) the official page must contain. `python scripts/verify_overrides.py` reads every replacement with the production capture stack and checks those phrases, so a redirect to a home page or the wrong document fails. It runs on a hosted runner in the `live-smoke` job.
+- `scripts/supplemental.json` entries may carry `"coverage": {"area": "state pension withholding", "state": "DE"}` to fill a gap in the engine's state-keyed data (the engine lists DE, KS, OR and PA without an official citation).
+
+URLs the engine writes with HTML-looking query parameters (`&paramList=`, `&sectionNum=`, `&section=`) are no longer corrupted into `¶mList`, `§ionNum` and `§ion` while the list is built.
 
 ## Live payroll-engine access
 
-In this repository's **Settings → Secrets and variables → Actions**, add a repository secret named `PAYROLL_ENGINE_TOKEN`. Use a fine-grained GitHub personal access token scoped only to `capable78638974979473297813001-pixel/payroll-tax-engine-` with **Contents: Read-only**. For a public watcher also add `WATCH_STATE_KEY`, a random 32-byte key encoded as 64 hex characters. Keep the same key across runs so the workflow can open its encrypted history. Until live access is configured, the workflow checks the standalone public agency sources in `scripts/supplemental.json`. The optional `NYSENATE_API_KEY` Actions secret enables two New York Senate API sources. The optional `WATCH_PROXY_URL` secret routes requests through a proxy.
+In this repository's **Settings → Secrets and variables → Actions**, add a repository secret named `PAYROLL_ENGINE_TOKEN`. Use a fine-grained GitHub personal access token scoped only to `capable78638974979473297813001-pixel/payroll-tax-engine-` with **Contents: Read-only**. For a public watcher also add `WATCH_STATE_KEY`, a random 32-byte key encoded as 64 hex characters. Keep the same key across runs so the workflow can open its encrypted history. Until live access is configured, the workflow checks the standalone public agency sources in `scripts/supplemental.json`. The optional `NYSENATE_API_KEY` Actions secret enables two New York Senate API sources; without it those two read the same sections on the public nysenate.gov website. The optional `WATCH_PROXY_URL` secret routes requests through a proxy.
 
 The workflow reads the payroll engine and saves capture history in this repository. It does not edit engine rates.
 
