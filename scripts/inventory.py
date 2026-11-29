@@ -9,6 +9,8 @@ import subprocess
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
+import coverage as us_coverage
+
 DATA = {
     "employer-thresholds", "federal", "filing", "garnishment", "local",
     "minimum-wage", "pension", "sources", "states", "territories",
@@ -16,9 +18,26 @@ DATA = {
 REGISTRIES = {
     "watcher/curated.json", "watcher/sources.json",
     "watcher/extractors.json", "watcher/autoupdate.json",
+    "watcher/scope.json", "watcher/autoupdate-coverage.json",
+    "harvester/baseline.json",
 }
+# Engine code and baselines that cite official sources outside data/ (backup withholding,
+# state paid-leave programs, retirement and wage thresholds, the local-tax evidence baseline).
+CODE_TREES = {"payroll", "src"}
+CODE_SUFFIXES = {".ts", ".json", ".md"}
+SKIPPED_PARTS = {"tests", "test", "fixtures", "__tests__", "node_modules", "snapshots", "state", "reports"}
+VENDOR_HOSTS = (
+    "stripe.com", "googleapis.com", "gstatic.com", "w3.org", "omniatax.io", "resend.com",
+    "render.com", "example.com", "example.org", "example.net", "example.gov", "example.test",
+    "paycheckcity.com", "openaddresses.io", "github.com", "githubusercontent.com", "localhost",
+    "schema.org", "npmjs.com", "nodejs.org", "supabase.co", "supabase.com",
+)
 CURATED = {"watcher/curated.json", "watcher/sources.json"}
 URL = re.compile(r"""https?://[^\s<>"'`\\|]+""", re.I)
+# Citations written as prose often drop the scheme: "tax.ny.gov/bus/mctmt/emp.htm".
+BARE_URL = re.compile(
+    r"""(?<![\w@/.:-])((?:[a-z0-9][a-z0-9-]*\.)+(?:gov|us|mil)/[^\s<>"'`\\|)\]]+)""", re.I
+)
 CATEGORIES = {
     "federal": "federal taxes", "states": "state taxes", "local": "local taxes",
     "minimum-wage": "minimum wage", "garnishment": "garnishments",
@@ -26,6 +45,32 @@ CATEGORIES = {
     "employer-thresholds": "employer thresholds", "territories": "territory taxes",
     "sources": "tax registry",
 }
+COMPLIANCE = "payroll compliance"
+
+
+def category_for(path):
+    """The report category of an engine file, or None when it is not categorised."""
+    parts = path.split("/")
+    if parts[0] == "data" and len(parts) > 2:
+        return CATEGORIES.get(parts[1])
+    if parts[0] == "harvester":
+        return CATEGORIES["local"]
+    if parts[0] in CODE_TREES:
+        return COMPLIANCE
+    return None
+
+
+def vendor_url(url):
+    host = urlsplit(url).hostname or ""
+    return any(host == suffix or host.endswith("." + suffix) for suffix in VENDOR_HOSTS)
+
+
+def find_urls(text):
+    """Every http(s) URL in a string, plus scheme-less official (.gov/.us/.mil) citations."""
+    found = {match.group() for match in URL.finditer(text)}
+    for match in BARE_URL.finditer(URL.sub(" ", text)):
+        found.add("https://" + match.group(1))
+    return found
 
 
 def clean_url(value):
@@ -58,34 +103,83 @@ def strings(node):
                 yield from strings(value)
 
 
+def find_urls_in(node):
+    return {url for text in strings(node) for url in find_urls(text)}
+
+
+def tracked_file(path):
+    """Whether an engine file is read for citations, and whether it is code rather than data."""
+    parts = Path(path).parts
+    suffix = Path(path).suffix
+    if path in REGISTRIES:
+        return True
+    if parts[0] == "data":
+        return len(parts) > 2 and parts[1] in DATA and suffix in {".json", ".md"}
+    if parts[0] in CODE_TREES:
+        name = Path(path).name
+        return (
+            suffix in CODE_SUFFIXES and not SKIPPED_PARTS.intersection(parts[:-1])
+            and not name.startswith("test") and ".test." not in name and ".spec." not in name
+        )
+    return False
+
+
 def read_checkout(root):
     def git(*args):
         return subprocess.check_output(["git", "-C", str(root), *args]).decode()
 
     rows = []
-    for row in git("ls-tree", "-rz", "HEAD", "data", "watcher").split("\0"):
+    for row in git("ls-tree", "-rz", "HEAD", "data", "watcher", "harvester", *sorted(CODE_TREES)).split("\0"):
         if not row:
             continue
         meta, path = row.split("\t", 1)
         mode, kind, sha = meta.split()
-        if kind != "blob" or mode == "120000":
-            continue
-        parts = Path(path).parts
-        if path not in REGISTRIES and (
-            parts[0] != "data" or parts[1] not in DATA or Path(path).suffix not in {".json", ".md"}
-        ):
+        if kind != "blob" or mode == "120000" or not tracked_file(path):
             continue
         raw = (root / path).read_text(encoding="utf-8-sig")
         parsed = json.loads(raw) if path.endswith(".json") else raw
         if path in CURATED:
             rows.append({"path": path, "sha": sha, "items": parsed["sources"]})
         else:
-            rows.append({"path": path, "sha": sha, "urls": sorted({
-                match.group() for value in strings(parsed) for match in URL.finditer(value)
-            })})
+            urls = {match for value in strings(parsed) for match in find_urls(value)}
+            if path.split("/")[0] in CODE_TREES:
+                urls = {url for url in urls if clean_url(url) and not vendor_url(clean_url(url))}
+            row = {"path": path, "sha": sha, "urls": sorted(urls)}
+            if any(pattern.match(path) for pattern in us_coverage.KEYED.values()):
+                row["by_state"] = {
+                    code: sorted(find_urls_in(value)) for code, value in (parsed.get("states") or {}).items()
+                }
+            rows.append(row)
     if not rows or not any(row["path"] == "watcher/curated.json" for row in rows):
         raise ValueError("Payroll checkout is missing the source registry")
     return git("rev-parse", "HEAD").strip(), rows
+
+
+def merge_host_variants(sources):
+    """Fold `irs.gov/x` and `www.irs.gov/x` (or http/https) into one source with the other as alternate."""
+    groups = {}
+    for url in sources:
+        parts = urlsplit(url)
+        key = ((parts.hostname or "").removeprefix("www."), parts.path, parts.query)
+        groups.setdefault(key, []).append(url)
+    for urls in groups.values():
+        if len(urls) < 2:
+            continue
+        keep = max(urls, key=lambda url: (
+            "title" in sources[url], url.startswith("https://"), urlsplit(url).hostname.startswith("www."), url,
+        ))
+        for url in urls:
+            if url == keep:
+                continue
+            gone = sources.pop(url)
+            kept = sources[keep]
+            for field in ("files", "categories", "alternates"):
+                kept[field] |= gone[field]
+            for field in ("title", "kind", "button", "button_value"):
+                if field in gone:
+                    kept.setdefault(field, gone[field])
+            kept["alternates"].add(url)
+            kept["alternates"].discard(keep)
 
 
 def build(sha, rows, supplemental):
@@ -99,9 +193,9 @@ def build(sha, rows, supplemental):
         entry = sources.setdefault(url, {"url": url, "files": set(), "categories": set(), "alternates": set()})
         if path:
             entry["files"].add(path)
-            category = path.split("/")[1] if path.startswith("data/") else ""
-            if category in CATEGORIES:
-                entry["categories"].add(CATEGORIES[category])
+            category = category_for(path)
+            if category:
+                entry["categories"].add(category)
         if title:
             entry.setdefault("title", title)
         if kind:
@@ -133,12 +227,15 @@ def build(sha, rows, supplemental):
         entry = add(item["url"], title=item["title"], kind="index")
         entry["categories"].add(item["category"])
 
+    merge_host_variants(sources)
+    listed = [
+        {key: sorted(value) if isinstance(value, set) else value for key, value in entry.items()}
+        for _, entry in sorted(sources.items())
+    ]
+    keyed = {row["path"]: row["by_state"] for row in rows if "by_state" in row}
     return {
-        "engine_commit": sha, "files": files,
-        "sources": [
-            {key: sorted(value) if isinstance(value, set) else value for key, value in entry.items()}
-            for _, entry in sorted(sources.items())
-        ],
+        "engine_commit": sha, "files": files, "sources": listed,
+        "coverage": us_coverage.audit(listed, files, keyed) if files else {"areas": {}, "gaps": 0},
     }
 
 
@@ -152,6 +249,7 @@ def public_inventory(inventory):
         "public": True,
         "files": {opaque(path): opaque(blob) for path, blob in inventory["files"].items()},
         "sources": [{**source, "files": []} for source in inventory["sources"]],
+        "coverage": us_coverage.redact(inventory["coverage"]),
     }
 
 
@@ -179,6 +277,10 @@ def main():
         inventory = public_inventory(inventory)
     args.output.write_text(json.dumps(inventory, ensure_ascii=False, sort_keys=True, indent=2) + "\n")
     print(f"{len(inventory['sources'])} URLs from {len(inventory['files'])} payroll-engine files at {sha}")
+    for name, area in inventory["coverage"]["areas"].items():
+        gaps = area["missing"] or area["files_without_sources"]
+        if gaps:
+            print(f"::warning::Coverage gap in {name}: {gaps if len(str(gaps)) < 300 else len(gaps)}")
 
 
 if __name__ == "__main__":

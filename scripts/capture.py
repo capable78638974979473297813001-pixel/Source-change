@@ -1,4 +1,4 @@
-"""Fetch public sources and capture browser-rendered HTML, pixels and assets."""
+"""Fetch public sources politely and capture browser-rendered HTML, pixels and assets."""
 
 import asyncio
 import hashlib
@@ -7,7 +7,9 @@ import json
 import os
 import re
 import socket
-from collections import defaultdict
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+from dataclasses import dataclass, field
 from html.parser import HTMLParser
 from urllib.parse import quote, unquote, urljoin, urlsplit
 
@@ -15,16 +17,70 @@ import httpx
 from playwright.async_api import Error as BrowserError
 from playwright.async_api import async_playwright
 
+from failures import FetchError, classify_exception, http_error
 from inventory import clean_url
+from throttle import HostThrottle, backoff_delay, parse_retry_after
 
 MAX_BYTES = 50 * 1024 * 1024
+HASH_ONLY_LIMIT = 400 * 1024 * 1024
 DOCUMENT = re.compile(r"\.(pdf|csv|tsv|xls[xmb]?|ods|doc[xm]?|txt|rtf|json|xml|zip)$", re.I)
 DENIED_TITLE = re.compile(
     rb"<title[^>]*>\s*(?:access denied|request rejected|just a moment|attention required|"
     rb"verify (?:you are|that you're) human|captcha|forbidden|request blocked)\b", re.I
 )
-USER_AGENT = "Payroll source monitor (daily public-source change detection)"
-RETRY_STATUS = {408, 425, 429, 500, 502, 503, 504}
+CHALLENGE_TITLE = re.compile(rb"<title[^>]*>\s*just a moment", re.I)
+BROWSER_VERSION = "141"
+USER_AGENT = (
+    f"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
+    f"Chrome/{BROWSER_VERSION}.0.0.0 Safari/537.36"
+)
+BROWSER_HEADERS = {
+    "User-Agent": USER_AGENT,
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Upgrade-Insecure-Requests": "1",
+    "Sec-Fetch-Dest": "document",
+    "Sec-Fetch-Mode": "navigate",
+    "Sec-Fetch-Site": "none",
+    "Sec-Fetch-User": "?1",
+    "sec-ch-ua": f'"Chromium";v="{BROWSER_VERSION}", "Not?A_Brand";v="8"',
+    "sec-ch-ua-mobile": "?0",
+    "sec-ch-ua-platform": '"Linux"',
+}
+STEALTH_SCRIPT = """
+Object.defineProperty(navigator, 'webdriver', {get: () => undefined});
+Object.defineProperty(navigator, 'languages', {get: () => ['en-US', 'en']});
+if (!window.chrome) { window.chrome = {runtime: {}}; }
+"""
+BROWSER_ARGS = ["--disable-blink-features=AutomationControlled", "--disable-dev-shm-usage"]
+# A page that cannot be fixed by retrying in a browser.
+NO_BROWSER_RETRY = {"not_found", "dns", "non_public", "too_large", "credentials"}
+RESOURCE_TYPES = {"stylesheet", "script", "image", "font", "xhr", "fetch"}
+CHALLENGE_WAIT_SECONDS = 8
+HOST_BLOCK_LIMIT = 3
+
+
+def ignore_closed_browser_errors(loop, context):
+    """A page closed mid-capture leaves playwright futures nobody awaits; that is expected."""
+    error = context.get("exception")
+    if error is not None and type(error).__name__ == "TargetClosedError":
+        return
+    loop.default_exception_handler(context)
+
+
+@dataclass
+class Result:
+    """What one source fetch produced. `warnings` degrade a check to partial; `notices` do not."""
+
+    layers: dict = field(default_factory=dict)
+    wire: dict = field(default_factory=dict)
+    documents: set = field(default_factory=set)
+    error: str = None
+    failure: str = None
+    warnings: list = field(default_factory=list)
+    notices: list = field(default_factory=list)
+    via: str = None
+    attempts: int = 0
 
 
 def sha(content):
@@ -39,11 +95,11 @@ def looks_html(content, content_type):
 
 def check_response(status, headers, body):
     if not 200 <= status < 300:
-        raise ValueError(f"HTTP {status}")
+        raise http_error(status, parse_retry_after(headers.get("retry-after")))
     if headers.get("cf-mitigated") == "challenge" or DENIED_TITLE.search(body[:40000]):
-        raise ValueError("access denied or human verification page")
+        raise FetchError("blocked", "access denied or human verification page", status=status)
     if not body:
-        raise ValueError("empty response body")
+        raise FetchError("empty", "empty response body", status=status)
 
 
 class Links(HTMLParser):
@@ -72,64 +128,151 @@ class Links(HTMLParser):
         return urls
 
 
+class PublicResolver:
+    """Resolves hosts on a dedicated thread pool so a burst of lookups cannot starve itself.
+
+    Only definite answers are remembered: a resolved public host, a private destination, or an
+    authoritative "no such host". A timeout or temporary failure is retried and never cached,
+    so one slow lookup can no longer mark a healthy site unreachable for the whole run.
+    """
+
+    def __init__(self, lookup=None, timeout=12, attempts=3, workers=32, pause=0.4):
+        self.lookup = lookup or (lambda host: socket.getaddrinfo(host, None, type=socket.SOCK_STREAM))
+        self.timeout = timeout
+        self.attempts = attempts
+        self.pause = pause
+        self.executor = ThreadPoolExecutor(max_workers=workers, thread_name_prefix="resolve")
+        self.final = {}
+        self.pending = {}
+
+    async def check(self, host):
+        """Return None for a public host, otherwise "dns" or "non_public"."""
+        if host in self.final:
+            return self.final[host]
+        task = self.pending.get(host)
+        if task is None:
+            task = self.pending[host] = asyncio.create_task(self.resolve(host))
+        try:
+            return await asyncio.shield(task)
+        finally:
+            if task.done():
+                self.pending.pop(host, None)
+
+    @staticmethod
+    def classify(addresses):
+        if not addresses:
+            return "dns"
+        return None if all(ipaddress.ip_address(item[4][0]).is_global for item in addresses) else "non_public"
+
+    async def resolve(self, host):
+        try:
+            literal = ipaddress.ip_address(host.strip("[]"))
+        except ValueError:
+            literal = None
+        if literal is not None:
+            self.final[host] = None if literal.is_global else "non_public"
+            return self.final[host]
+        loop = asyncio.get_running_loop()
+        for attempt in range(self.attempts):
+            try:
+                records = await asyncio.wait_for(
+                    loop.run_in_executor(self.executor, self.lookup, host), timeout=self.timeout
+                )
+            except socket.gaierror as exc:
+                if exc.errno == socket.EAI_NONAME and attempt:
+                    self.final[host] = "dns"
+                    return "dns"
+            except (OSError, ValueError, TimeoutError, asyncio.TimeoutError):
+                pass
+            else:
+                self.final[host] = self.classify(records)
+                return self.final[host]
+            await asyncio.sleep(self.pause * (attempt + 1))
+        return "dns"
+
+    def close(self):
+        self.executor.shutdown(wait=False, cancel_futures=True)
+
+
 class Capture:
-    def __init__(self, browser_workers, http_workers):
+    def __init__(self, browser_workers, http_workers, throttle=None, transport=None, resolver=None,
+                 proxy=None, http_attempts=3, sleep=asyncio.sleep):
         self.http_slots = asyncio.Semaphore(http_workers)
         self.browser_slots = asyncio.Semaphore(browser_workers or 1)
-        self.host_slots = defaultdict(lambda: asyncio.Semaphore(3))
-        self.addresses = {}
+        self.throttle = throttle or HostThrottle()
+        self.resolver = resolver or PublicResolver()
+        self.transport = transport
+        self.proxy = proxy if proxy is not None else (os.environ.get("WATCH_PROXY_URL") or None)
+        self.http_attempts = http_attempts
+        self.sleep = sleep
         self.browser_workers = browser_workers
         self.browser = None
+        self.host_blocks = Counter()
+        self.host_successes = Counter()
 
     async def __aenter__(self):
-        self.client = httpx.AsyncClient(
-            follow_redirects=False, timeout=15, headers={"User-Agent": USER_AGENT},
-            limits=httpx.Limits(max_connections=48),
-        )
+        asyncio.get_running_loop().set_exception_handler(ignore_closed_browser_errors)
+        options = {
+            "follow_redirects": False, "timeout": 15, "headers": BROWSER_HEADERS,
+            "limits": httpx.Limits(max_connections=48), "http2": self.transport is None,
+        }
+        if self.transport is not None:
+            options["transport"] = self.transport
+        elif self.proxy:
+            options["proxy"] = self.proxy
+        self.client = httpx.AsyncClient(**options)
         if self.browser_workers:
             self.playwright = await async_playwright().start()
             try:
-                self.browser = await self.playwright.chromium.launch()
+                self.browser = await self.launch_browser()
             except BaseException:
                 await self.playwright.stop()
                 await self.client.aclose()
                 raise
         return self
 
+    async def launch_browser(self):
+        options = {"args": BROWSER_ARGS, "ignore_default_args": ["--enable-automation"]}
+        if self.proxy:
+            options["proxy"] = {"server": self.proxy}
+        try:
+            # The "chromium" channel is the full browser in new headless mode, which
+            # looks like an ordinary desktop Chrome rather than the stripped-down shell.
+            return await self.playwright.chromium.launch(channel="chromium", **options)
+        except BrowserError:
+            return await self.playwright.chromium.launch(**options)
+
     async def __aexit__(self, *_):
         if self.browser is not None:
             await self.browser.close()
             await self.playwright.stop()
         await self.client.aclose()
+        self.resolver.close()
+
+    async def url_problem(self, url):
+        """None when the URL is a public HTTP(S) destination, else the failure category."""
+        if not clean_url(url):
+            return "non_public"
+        return await self.resolver.check(urlsplit(url).hostname)
 
     async def public_url(self, url):
-        if not clean_url(url):
-            return False
-        host = urlsplit(url).hostname
-        if host not in self.addresses:
-            self.addresses[host] = asyncio.create_task(self.public_host(host))
-        return await asyncio.shield(self.addresses[host])
+        return await self.url_problem(url) is None
 
-    @staticmethod
-    async def public_host(host):
-        try:
-            records = await asyncio.wait_for(
-                asyncio.get_running_loop().getaddrinfo(host, None, type=socket.SOCK_STREAM),
-                timeout=6,
-            )
-            return bool(records) and all(ipaddress.ip_address(r[4][0]).is_global for r in records)
-        except (OSError, ValueError, TimeoutError):
-            return False
+    async def require_public(self, url):
+        problem = await self.url_problem(url)
+        if problem == "dns":
+            raise FetchError("dns", f"DNS lookup failed: {urlsplit(url).hostname}")
+        if problem:
+            raise FetchError("non_public", f"destination is outside public HTTP(S): {url}")
 
     async def direct(self, url, api_key=None):
         history = []
         for _ in range(9):
-            if not await self.public_url(url):
-                raise ValueError(f"DNS failed or destination is outside public HTTP(S): {url}")
+            await self.require_public(url)
             host = urlsplit(url).hostname
             if api_key and (host != "legislation.nysenate.gov" or urlsplit(url).scheme != "https"):
-                raise ValueError("credentialed API redirected away from its official HTTPS host")
-            async with self.host_slots[host], self.http_slots, asyncio.timeout(35):
+                raise FetchError("credentials", "credentialed API redirected away from its official HTTPS host")
+            async with self.throttle.request(host), self.http_slots, asyncio.timeout(35):
                 async with self.client.stream("GET", url) as response:
                     status = response.status_code
                     hop = {"url": str(response.url), "status": status, "headers": headers_map(response.headers.multi_items())}
@@ -137,65 +280,124 @@ class Capture:
                         history.append(hop)
                         url = str(response.next_request.url)
                         continue
-                    check_response(status, response.headers, b"response pending")
-                    body = bytearray()
-                    async for chunk in response.aiter_bytes():
-                        body.extend(chunk)
-                        if len(body) > MAX_BYTES:
-                            raise ValueError(f"response exceeds {MAX_BYTES} bytes")
-                    check_response(status, response.headers, body)
-                    return bytes(body), {**hop, "redirects": history}
-        raise ValueError("too many redirects")
+                    try:
+                        check_response(status, response.headers, b"response pending")
+                        body, total = await self.read_body(response)
+                        check_response(status, response.headers, body)
+                    except FetchError as exc:
+                        self.note_response(host, exc)
+                        raise
+                    self.throttle.reward(host)
+                    if total > MAX_BYTES:
+                        hop["oversized_bytes"] = total
+                    return body, {**hop, "redirects": history}
+        raise FetchError("redirect", "too many redirects")
+
+    @staticmethod
+    async def read_body(response):
+        body = bytearray()
+        digest = hashlib.sha256()
+        total = 0
+        async for chunk in response.aiter_bytes():
+            total += len(chunk)
+            if total > HASH_ONLY_LIMIT:
+                raise FetchError("too_large", f"response exceeds {HASH_ONLY_LIMIT} bytes")
+            digest.update(chunk)
+            if total <= MAX_BYTES:
+                body.extend(chunk)
+        if total > MAX_BYTES:
+            # Too big to store, but its fingerprint still reveals a replaced document.
+            return f"OVERSIZED DOCUMENT\nbytes={total}\nsha256={digest.hexdigest()}\n".encode(), total
+        return bytes(body), total
+
+    def note_response(self, host, error):
+        if error.kind in {"rate_limited", "server_error", "blocked"}:
+            self.throttle.penalize(host, error.retry_after)
+
+    async def http_fetch(self, url, api_key):
+        """Direct HTTP with exponential backoff, honouring Retry-After for transient failures."""
+        attempts = 0
+        while True:
+            attempts += 1
+            try:
+                body, wire = await self.direct(url, api_key)
+                return body, wire, attempts
+            except (httpx.HTTPError, TimeoutError, ValueError, OSError) as exc:
+                error = exc if isinstance(exc, FetchError) else FetchError(classify_exception(exc), short_error(exc))
+                if not error.retryable or attempts >= self.http_attempts:
+                    error.attempts = attempts
+                    raise error
+                await self.sleep(backoff_delay(attempts - 1, error.retry_after))
 
     async def render(self, url, source):
-        async with self.browser_slots:
-            return await asyncio.wait_for(self.browser_capture(url, source), timeout=55)
+        host = urlsplit(url).hostname
+        async with self.browser_slots, self.throttle.request(host):
+            return await asyncio.wait_for(self.browser_capture(url, source), timeout=65)
 
     async def browser_capture(self, url, source):
         context = await self.browser.new_context(
-            viewport={"width": 1440, "height": 1000},
+            user_agent=USER_AGENT, viewport={"width": 1440, "height": 1000},
             locale="en-US", timezone_id="America/New_York", accept_downloads=True,
-            service_workers="block",
+            service_workers="block", extra_http_headers={"Accept-Language": "en-US,en;q=0.9"},
         )
+        await context.add_init_script(STEALTH_SCRIPT)
         try:
             return await self.read_page(context, url, source)
         finally:
             await context.close()
+
+    async def clear_challenge(self, page):
+        """Give a JavaScript browser check a few seconds to finish. None if it never does."""
+        for _ in range(CHALLENGE_WAIT_SECONDS):
+            await asyncio.sleep(1)
+            try:
+                content = (await page.content()).encode()
+            except BrowserError:
+                return None
+            if not DENIED_TITLE.search(content[:40000]):
+                return content
+        return None
 
     async def read_page(self, context, url, source):
         resources = {}
         tasks = set()
         pending = {}
         warnings = set()
+        notices = set()
+        downloads = []
         page = await context.new_page()
+        page.on("download", lambda download: downloads.append(download))
 
         async def route_request(route):
-            url = route.request.url
-            if await self.public_url(url):
-                await route.continue_()
-            else:
-                warnings.add(f"resource unavailable: {url}")
-                await route.abort()
+            target = route.request.url
+            try:
+                if await self.public_url(target):
+                    await route.continue_()
+                else:
+                    notices.add(f"resource unavailable: {target}")
+                    await route.abort()
+            except BrowserError:
+                pass
 
         async def resource(response):
-            url = response.url
+            target = response.url
             resource_type = response.request.resource_type
             try:
                 headers = await response.all_headers()
                 size = headers.get("content-length", "")
                 if response.status in range(300, 400) or response.status >= 400:
-                    resources.setdefault(url, []).append([resource_type, response.status, None])
-                    if response.status >= 400 and resource_type in {"stylesheet", "script", "image", "font", "xhr", "fetch"}:
-                        warnings.add(f"resource HTTP {response.status}: {url}")
+                    resources.setdefault(target, []).append([resource_type, response.status, None])
+                    if response.status >= 400 and resource_type in RESOURCE_TYPES:
+                        notices.add(f"resource HTTP {response.status}: {target}")
                     return
                 if size.isdigit() and int(size) > MAX_BYTES:
                     raise ValueError(f"resource exceeds {MAX_BYTES} bytes")
                 body = await asyncio.wait_for(response.body(), timeout=10)
                 if len(body) > MAX_BYTES:
                     raise ValueError(f"resource exceeds {MAX_BYTES} bytes")
-                resources.setdefault(url, []).append([resource_type, response.status, sha(body)])
+                resources.setdefault(target, []).append([resource_type, response.status, sha(body)])
             except (BrowserError, TimeoutError, ValueError) as exc:
-                warnings.add(f"resource could not be captured: {url} ({short_error(exc)})")
+                notices.add(f"resource could not be captured: {target} ({short_error(exc)})")
 
         def on_response(response):
             # The navigation body is captured once in its own snapshot.
@@ -212,20 +414,34 @@ class Capture:
             task.add_done_callback(pending.pop)
 
         def request_failed(request):
-            if request.resource_type in {"stylesheet", "script", "image", "font", "xhr", "fetch"}:
-                warnings.add(f"resource request failed: {request.url} ({request.failure})")
+            if request.resource_type in RESOURCE_TYPES:
+                notices.add(f"resource request failed: {request.url} ({request.failure})")
 
         await context.route("**/*", route_request)
         page.on("response", on_response)
         page.on("requestfailed", request_failed)
-        response = await page.goto(url, wait_until="domcontentloaded", timeout=21000)
+        try:
+            response = await page.goto(url, wait_until="domcontentloaded", timeout=25000)
+        except BrowserError as exc:
+            if "Download is starting" not in str(exc):
+                raise
+            return await self.read_download(page, downloads, url)
         if response is None:
-            raise ValueError("browser returned no main document response")
+            raise FetchError("browser", "browser returned no main document response")
         headers = await response.all_headers()
         body = await response.body()
-        check_response(response.status, headers, body)
+        status = response.status
+        challenged = headers.get("cf-mitigated") == "challenge" or CHALLENGE_TITLE.search(body[:40000])
+        cleared = False
+        if challenged:
+            content = await self.clear_challenge(page)
+            if content is None:
+                raise FetchError("blocked", "bot challenge was not cleared", status=status)
+            body, status, cleared = content, 200, True
+        else:
+            check_response(status, headers, body)
         if len(body) > MAX_BYTES:
-            raise ValueError(f"browser document exceeds {MAX_BYTES} bytes")
+            raise FetchError("too_large", f"browser document exceeds {MAX_BYTES} bytes")
         redirects = []
         request = response.request.redirected_from
         while request:
@@ -234,9 +450,11 @@ class Capture:
                 redirects.insert(0, {"url": hop.url, "status": hop.status,
                                      "headers": headers_map((h["name"], h["value"]) for h in await hop.headers_array())})
             request = request.redirected_from
-        wire = {"url": response.url, "status": response.status,
+        wire = {"url": response.url, "status": status,
                 "headers": headers_map((h["name"], h["value"]) for h in await response.headers_array()),
                 "redirects": redirects}
+        if cleared:
+            wire["challenge_cleared"] = True
 
         # Wait briefly for late assets without treating polling as a page block.
         try:
@@ -263,7 +481,7 @@ class Capture:
             )
             full_page = dimensions[0] * dimensions[1] <= 24_000_000
             if not full_page:
-                warnings.add("full page exceeds screenshot budget; screenshot covers viewport, DOM/styles cover the document")
+                notices.add("full page exceeds screenshot budget; screenshot covers viewport, DOM/styles cover the document")
             layers["screenshot"] = await page.screenshot(full_page=full_page, timeout=8000)
         except (BrowserError, TimeoutError) as exc:
             warnings.add(f"rendered capture incomplete: {short_error(exc)}")
@@ -288,73 +506,124 @@ class Capture:
         if tasks:
             _, waiting = await asyncio.wait(list(tasks), timeout=8)
             for task in waiting:
-                warnings.add(f"resource capture timed out: {pending[task]}")
+                notices.add(f"resource capture timed out: {pending[task]}")
                 task.cancel()
             if waiting:
                 await asyncio.gather(*waiting, return_exceptions=True)
         layers["assets"] = json_bytes({
             key: sorted(values, key=str) for key, values in sorted(resources.items())
         })
-        return layers, wire, sorted(warnings)
+        return layers, wire, sorted(warnings), sorted(notices)
+
+    async def read_download(self, page, downloads, url):
+        """A URL that serves a file is a download to the browser, not a page."""
+        for _ in range(20):
+            if downloads:
+                break
+            await asyncio.sleep(0.25)
+        if not downloads:
+            raise FetchError("browser", "download did not start")
+        path = await downloads[0].path()
+        if path.stat().st_size > MAX_BYTES:
+            raise FetchError("too_large", f"download exceeds {MAX_BYTES} bytes")
+        body = path.read_bytes()
+        if not body:
+            raise FetchError("empty", "empty response body")
+        wire = {"url": url, "status": 200, "headers": {}, "redirects": [], "browser_download": True}
+        return {"body": body}, wire, [], []
 
     async def fetch(self, source):
         url = source["url"]
-        capture = {}
-        warnings = []
-        wire = None
-        documents = set()
+        result = Result()
         api_key = None
         placeholder = "{env:NYSENATE_API_KEY}"
         if url.startswith("https://legislation.nysenate.gov/") and placeholder in url:
             api_key = os.environ.get("NYSENATE_API_KEY")
             if not api_key:
-                return capture, {}, documents, "official API requires NYSENATE_API_KEY", warnings
+                return fail(result, FetchError("credentials", "official API requires NYSENATE_API_KEY"))
             url = url.replace(placeholder, quote(api_key, safe=""))
         elif re.search(r"\$?\{[\w.:-]+\}", url):
-            return capture, {}, documents, "URL requires credentials or parameters", warnings
-        if not await self.public_url(url):
-            return capture, {}, documents, "DNS failed or destination is outside public HTTP(S)", warnings
-        for attempt in range(2):
-            try:
-                body, wire = await self.direct(url, api_key)
-                capture["body"] = body
-                error = None
-                break
-            except (httpx.HTTPError, TimeoutError, ValueError) as exc:
-                error = short_error(exc)
-                if error.startswith("HTTP ") and not any(error == f"HTTP {code}" for code in RETRY_STATUS):
-                    break
-                if attempt == 0:
-                    await asyncio.sleep(2)
+            return fail(result, FetchError("credentials", "URL requires credentials or parameters"))
+        problem = await self.url_problem(url)
+        if problem:
+            return fail(result, FetchError(
+                problem, "DNS lookup failed" if problem == "dns" else "destination is outside public HTTP(S)"))
+
+        host = urlsplit(url).hostname
+        error = None
+        wire = None
+        try:
+            body, wire, result.attempts = await self.http_fetch(url, api_key)
+            result.layers["body"] = body
+            result.via = "http"
+        except FetchError as exc:
+            error = exc
+            result.attempts = getattr(exc, "attempts", result.attempts)
         content_type = (wire or {}).get("headers", {}).get("content-type", [""])[0]
-        html_page = "body" in capture and looks_html(capture["body"], content_type)
-        if self.browser is not None and not api_key and (html_page or source.get("button") or error):
-            try:
-                rendered, browser_wire, warnings = await self.render(url, source)
-                if wire is None:
-                    wire = {**browser_wire}
-                    capture.update(rendered)
-                    error = None
-                    html_page = looks_html(capture["body"], browser_wire["headers"].get("content-type", [""])[0])
-                else:
-                    capture.update({key: value for key, value in rendered.items() if key != "body"})
-                wire["browser"] = browser_wire
-            except (BrowserError, TimeoutError, ValueError) as exc:
-                warnings.append(f"browser: {short_error(exc)}")
+        html_page = "body" in result.layers and looks_html(result.layers["body"], content_type)
+        wants_browser = html_page or source.get("button") or (error and error.kind not in NO_BROWSER_RETRY)
+        if self.browser is not None and not api_key and wants_browser:
+            if error and self.host_blocks[host] >= HOST_BLOCK_LIMIT and not self.host_successes[host]:
+                result.notices.append(f"browser skipped: {host} blocked {self.host_blocks[host]} earlier browser visits this run")
+            else:
+                try:
+                    rendered, browser_wire, warnings, notices = await self.render(url, source)
+                    result.warnings.extend(warnings)
+                    result.notices.extend(notices)
+                    self.host_successes[host] += 1
+                    if wire is None:
+                        wire = {**browser_wire}
+                        result.layers.update(rendered)
+                        error = None
+                        result.via = "browser"
+                        html_page = looks_html(result.layers["body"], browser_wire["headers"].get("content-type", [""])[0])
+                    else:
+                        result.layers.update({key: value for key, value in rendered.items() if key != "body"})
+                    wire["browser"] = browser_wire
+                except Exception as exc:  # the browser is a best-effort second opinion
+                    browser_error = exc if isinstance(exc, FetchError) else FetchError(classify_exception(exc), short_error(exc))
+                    if browser_error.kind == "blocked":
+                        self.host_blocks[host] += 1
+                    if error is None:
+                        result.warnings.append(f"browser: {browser_error}")
+                    elif error.kind in {"blocked", "rate_limited", "timeout", "server_error", "connection"} or browser_error.kind == "blocked":
+                        error = FetchError(
+                            browser_error.kind if browser_error.kind == "blocked" else error.kind,
+                            f"{error} (browser: {browser_error})", status=error.status,
+                        )
+                    else:
+                        error = FetchError(browser_error.kind, f"browser: {browser_error}", status=browser_error.status)
+        if error is not None:
+            result.wire = wire or {}
+            result.error, result.failure = str(error), error.kind
+            return self.redact(result, api_key)
+        if wire.get("oversized_bytes"):
+            result.notices.append(f"document is {wire['oversized_bytes']} bytes; only its fingerprint is stored")
         if html_page and source.get("discover", True):
-            for content in (capture["body"], capture.get("dom", b"")):
+            for content in (result.layers["body"], result.layers.get("dom", b"")):
                 parser = Links(wire.get("browser", wire)["url"])
                 parser.feed(content.decode("utf-8", errors="replace"))
-                documents.update(parser.documents())
-        if api_key:
-            for secret in {api_key, quote(api_key, safe="")}:
-                if wire:
-                    wire = json.loads(json.dumps(wire).replace(secret, "{{redacted}}"))
-                if error:
-                    error = error.replace(secret, "{{redacted}}")
-                for name, value in capture.items():
-                    capture[name] = value.replace(secret.encode(), b"{{redacted}}")
-        return capture, wire or {}, documents, error, warnings
+                result.documents.update(parser.documents())
+        result.wire = wire
+        return self.redact(result, api_key)
+
+    @staticmethod
+    def redact(result, api_key):
+        if not api_key:
+            return result
+        for secret in {api_key, quote(api_key, safe="")}:
+            if result.wire:
+                result.wire = json.loads(json.dumps(result.wire).replace(secret, "{{redacted}}"))
+            if result.error:
+                result.error = result.error.replace(secret, "{{redacted}}")
+            for name, value in result.layers.items():
+                result.layers[name] = value.replace(secret.encode(), b"{{redacted}}")
+        return result
+
+
+def fail(result, error):
+    result.error, result.failure = str(error), error.kind
+    return result
 
 
 def json_bytes(value):

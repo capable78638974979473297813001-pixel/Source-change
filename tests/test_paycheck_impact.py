@@ -5,8 +5,9 @@ from datetime import date
 from pathlib import Path
 from types import SimpleNamespace
 
+import support  # noqa: F401
 from paycheck_impact import (
-    GARNISHMENT, MINIMUM_WAGE, SOCIAL_SECURITY, classify, federal_comparisons,
+    BACKUP_WITHHOLDING, GARNISHMENT, MINIMUM_WAGE, PAYROLL_TAX_RATES, SOCIAL_SECURITY, classify, federal_comparisons,
     format_report, possible_changes, visible,
 )
 
@@ -71,12 +72,23 @@ class PaycheckImpactTests(unittest.TestCase):
         statements = {
             SOCIAL_SECURITY: "<tr><td>2026</td><td>123,456</td></tr><tr><td>2027</td><td>234,567</td></tr>",
             MINIMUM_WAGE: "The federal minimum wage is $11.00 per hour effective February 1, 2026.",
+            PAYROLL_TAX_RATES: "The current tax rate for Social Security is 6.2% for the employer and 6.2% for the "
+                               "employee, or 12.4% total. The current rate for Medicare is 1.45% for the employer and "
+                               "1.45% for the employee, or 2.9% total. Employers are responsible for withholding the "
+                               "0.9% Additional Medicare tax on an individual's wages paid in excess of $250,000 in a "
+                               "calendar year.",
+            BACKUP_WITHHOLDING: "the payer is required to withhold at the current rate of 28 percent.",
             GARNISHMENT: "For ordinary garnishments, the weekly amount may not exceed the lesser of two figures: "
                          "23% of the employee’s disposable earnings, or the amount by which an employee’s "
                          "disposable earnings are greater than 29 times the federal minimum wage.",
         }
         files = {
-            "data/federal/2026.json": {"socialSecurity": {"wageBase": 200000}},
+            "data/federal/2026.json": {
+                "socialSecurity": {"wageBase": 200000, "employerRate": 0.062, "employeeRate": 0.062},
+                "medicare": {"employerRate": 0.0145, "employeeRate": 0.0145,
+                             "additional": {"rate": 0.009, "threshold": 200000}},
+                "incomeTax": {"backupWithholdingRate": 0.24},
+            },
             "data/federal/2027.json": {"socialSecurity": {"wageBase": 234000}},
             "data/minimum-wage/federal-2026.json": {"standard": {"hourly": 10}},
             "data/garnishment/federal-2026.json": {
@@ -94,7 +106,11 @@ class PaycheckImpactTests(unittest.TestCase):
         for finding in findings:
             finding["reads"] = [{}, {}]
         report = classify(findings, {}, self.today, public=True)
-        self.assertEqual(len(report["current"]), 4)
+        self.assertEqual(len(report["current"]), 6)
+        official = {row["name"]: row["official_value"] for row in report["current"]}
+        self.assertEqual(official["Backup withholding rate"], 0.28)
+        self.assertEqual(official["Additional Medicare withholding threshold"], 250000)
+        self.assertNotIn("Social Security employee rate", official)
         self.assertEqual(len(report["upcoming"]), 1)
         self.assertIn(0.23, {row["official_value"] for row in report["current"]})
         self.assertIn("2026-02-01", {row["effective_from"] for row in report["current"]})
