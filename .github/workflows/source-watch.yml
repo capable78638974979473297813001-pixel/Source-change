@@ -157,6 +157,13 @@ jobs:
           fi
           python scripts/paycheck_impact.py --output watch-output "${args[@]}"
 
+      - name: Write the detailed run report
+        if: always() && steps.scan.outcome == 'success'
+        continue-on-error: true  # a reporting problem must never stop the capture history from being saved
+        run: |
+          python scripts/run_report.py build --output watch-output \
+            --previous .watch-history-repo/latest.json
+
       - name: Verify both checkouts remained unchanged
         id: verify_read_only
         if: always() && steps.source.outcome == 'success'

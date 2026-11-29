@@ -15,7 +15,7 @@ from pathlib import Path
 MAX_FILES = 300
 MAX_BYTES = 24 * 1024 * 1024
 RETRIES = 5
-LAST_FILES = ("snapshots/index.json", "latest.json", "latest.md")
+LAST_FILES = ("snapshots/index.json", "latest.json", "latest.md", "runs/INDEX.md")
 
 
 def git(repo, *args, check=True, capture=True):
