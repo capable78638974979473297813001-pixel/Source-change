@@ -45,6 +45,16 @@ The impact check uses read-only payroll access. Before publishing, the workflow 
 
 The inventory retains original URLs and any alternate source listed in the engine. A page is partial only when its own content could not be captured completely. Failed subresources (trackers, fonts, blocked images) are counted as notices in `report.json` and do not downgrade a check. Linked documents are checked one level deep, with priority given to those least recently checked. The daily report lists any work deferred after the linked-document limit or the 200-minute reading budget. A daily check only sees state available at capture time.
 
+## Detailed report of every run
+
+After each capture, `scripts/run_report.py build` writes `run-report.md` and `run-report.json` into the run's artifact, and a short "What changed this run" block into the job summary. It answers, in plain language:
+
+- **What changed on each source.** Changed sources are split into *content changed* (the page text or file differs), *markup only* (tags or whitespace moved, visible text identical) and *presentation, headers and resources only*. Each shows lines removed and added, the changed text itself, the dollar amounts and percentages that were removed or added, and links to the before/after files and diff. Binary files report their sizes.
+- **How this run differs from the previous one.** Totals and per-area source health with changes, sources that started failing (**new**), kept failing, recovered, or dropped out of the report, the payroll engine commit moving, files changed, and the change in US coverage gaps. The previous report is `latest.json` on the capture history branch; a first run says there is nothing to compare with.
+- **Paycheck impact, failures by cause and watch list changes** (linked documents added or removed, sources removed, deferred work).
+
+Every run is kept. The history branch gets `runs/<year>/<date>-run<id>.md` for each run and `runs/INDEX.md`, a table of all runs (newest first) with changed, failed and partial counts and the one-line summary. `latest.md` and `latest.json` still hold the newest report. The detailed report is built only from `report.json` and the run's evidence, so a public watcher publishes no engine file names. A problem while building it never stops the capture history from being saved. Evidence links in an archived report point to `changes/` in that run's workflow artifact, which is kept for 90 days.
+
 ## How it avoids being blocked
 
 - **Browser-grade HTTP.** Requests go through `curl_cffi`, which reproduces a real Chrome's TLS and HTTP/2 fingerprint (what WAFs such as Cloudflare, Akamai and CloudFront actually check, and why a plain Python client gets a 403 on `ssa.gov`, `dol.gov` or `courts.ca.gov`). When a site refuses one browser build, the next profile is tried (Chrome, Edge, an older Chrome, Firefox, Safari) and the profile that worked is remembered for that host. Plain `httpx` is the last HTTP client tried.

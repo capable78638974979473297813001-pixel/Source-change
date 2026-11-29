@@ -92,6 +92,11 @@ case "$1" in
     fi
     cp watch-output/report.md "$history/latest.md"
     cp watch-output/report.json "$history/latest.json"
+    # Keep every run's detailed report (runs/<year>/<date>-run<id>.md) and the runs/INDEX.md table.
+    if [[ -f watch-output/run-report.json ]]; then
+      "$python_bin" "$script_dir/run_report.py" archive --output watch-output --history "$history" ||
+        echo "::warning::Could not archive this run's detailed report."
+    fi
     git -C "$history" config user.name 'github-actions[bot]'
     git -C "$history" config user.email '41898282+github-actions[bot]@users.noreply.github.com'
     "$python_bin" "$script_dir/state_push.py" "$history" "$branch" --message "Source captures for run ${GITHUB_RUN_ID:-local}"
