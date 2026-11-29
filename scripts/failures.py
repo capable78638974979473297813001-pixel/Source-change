@@ -27,11 +27,12 @@ KINDS = {
 class FetchError(ValueError):
     """A fetch failure with a stable category, optional HTTP status and Retry-After."""
 
-    def __init__(self, kind, message, status=None, retry_after=None):
+    def __init__(self, kind, message, status=None, retry_after=None, challenge=False):
         super().__init__(message)
         self.kind = kind
         self.status = status
         self.retry_after = retry_after
+        self.challenge = challenge
 
     @property
     def retryable(self):

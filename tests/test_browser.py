@@ -38,7 +38,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         path = self.path
         Handler.hits[path] += 1
-        first = Handler.hits[path] == 1
+        first = Handler.hits[path] <= 2  # the plain request and its warmed-up retry
         if path.startswith("/blocked-then-open"):
             if first:
                 return self.respond(403, b"<html><title>Forbidden</title></html>")
@@ -82,7 +82,8 @@ class BrowserTests(unittest.TestCase):
 
     def fetch(self, *paths, workers=1):
         async def scenario():
-            async with Capture(workers, 4, throttle=fast_throttle(), resolver=OpenResolver(), proxy="") as client:
+            async with Capture(workers, 4, throttle=fast_throttle(), resolver=OpenResolver(), proxy="",
+                               impersonate=False) as client:
                 return [await client.fetch({"url": self.base + path}) for path in paths]
 
         return support.run(scenario())
@@ -93,7 +94,7 @@ class BrowserTests(unittest.TestCase):
         self.assertEqual(result.via, "browser")
         self.assertEqual(result.wire["status"], 200)
         self.assertLessEqual({"body", "dom", "styles", "screenshot", "assets"}, set(result.layers))
-        self.assertEqual(Handler.hits["/blocked-then-open"], 2)
+        self.assertEqual(Handler.hits["/blocked-then-open"], 3)
 
     def test_a_blocked_pdf_is_read_as_a_browser_download(self):
         (result,) = self.fetch("/doc.pdf")
@@ -121,7 +122,7 @@ class BrowserTests(unittest.TestCase):
         with mock.patch.object(capture, "CHALLENGE_WAIT_SECONDS", 1):
             results = self.fetch(*[f"/challenge/{number}" for number in range(5)])
         self.assertEqual({result.failure for result in results}, {"blocked"})
-        browser_visits = sum(Handler.hits[f"/challenge/{number}"] == 2 for number in range(5))
+        browser_visits = sum(Handler.hits[f"/challenge/{number}"] == 3 for number in range(5))
         self.assertEqual(browser_visits, capture.HOST_BLOCK_LIMIT)
         self.assertTrue(any("browser skipped" in notice for notice in results[-1].notices))
 

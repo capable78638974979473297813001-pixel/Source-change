@@ -19,6 +19,11 @@ from failures import KINDS
 from throttle import HostThrottle
 
 CHUNK = 150
+RETRY_LATER = {"blocked", "timeout", "server_error", "connection", "rate_limited", "tls"}
+RENDERED = {"dom", "styles", "screenshot", "assets"}
+# No single source may hold the run: browser stalls and slow hosts are cut off here.
+SOURCE_DEADLINE = 420
+MAX_IN_FLIGHT = 120
 EXT = {"dom": ".html", "styles": ".json", "screenshot": ".png", "assets": ".json", "wire": ".json"}
 LABEL = {
     "body": "raw response", "dom": "rendered HTML", "styles": "computed styles and layout",
@@ -52,6 +57,7 @@ class State:
         url = source["url"]
         layers, wire, documents = result.layers, result.wire, result.documents
         error, warnings = result.error, list(result.warnings)
+        notices = list(result.notices)
         previous = self.previous.get("sources", {}).get(url, {})
         before = previous.get("layers", {})
         if wire:
@@ -64,7 +70,11 @@ class State:
         added_layers = sorted(set(after) - set(before))
         missing_layers = sorted(set(before) - set(after))
         if missing_layers and not error:
-            warnings = [*warnings, "capture missing previous layers: " + ", ".join(missing_layers)]
+            lost = [part for part in missing_layers if not (result.rendered_unavailable and part in RENDERED)]
+            if lost:
+                warnings = [*warnings, "capture missing previous layers: " + ", ".join(lost)]
+            else:
+                notices.append("rendered layers not captured this time; the raw document was compared")
         if not error and not warnings:
             status = "changed" if changes else "baseline" if not before or added_layers else "unchanged"
         else:
@@ -82,7 +92,8 @@ class State:
             "documents_removed": sorted(set(previous.get("documents", [])) - documents) if before else [],
             "recovered": previous.get("status") in {"failed", "partial"} and status in {"baseline", "changed", "unchanged"},
             "failure": result.failure if error else None, "via": result.via, "attempts": result.attempts,
-            "notices": result.notices[:20], "notice_count": len(result.notices),
+            "notices": notices[:20], "notice_count": len(notices),
+            "raw_only": bool(result.rendered_unavailable and not error),
         }
 
     def evidence(self, url, part, old, new):
@@ -239,6 +250,15 @@ def schedule_note(now, environ=os.environ):
     }
 
 
+def fallback_rows(results):
+    """Watched sources that stand in for stale engine URLs, with every engine URL they replace."""
+    return [
+        {"url": row["url"], "status": row["status"], "supersedes": row["supersedes"],
+         "files": row.get("files", []), "failure": row["failure"]}
+        for row in results if row.get("supersedes")
+    ]
+
+
 def write_reports(output, results, deferred, removed, engine, now, repository, restricted,
                   coverage=None, schedule=None):
     statuses = Counter(row["status"] for row in results)
@@ -250,12 +270,14 @@ def write_reports(output, results, deferred, removed, engine, now, repository, r
             {"url": url, "status": statuses_by_url.get(url, "not checked")}
             for url in row.get("alternates", [])
         ]
+    fallbacks = fallback_rows(results)
     totals = {
         "attempted": len(results), "changed": len(changed), "failed": statuses["failed"],
         "partial": statuses["partial"], "unchanged": statuses["unchanged"],
         "baseline": statuses["baseline"], "deferred": len(deferred), "removed": len(removed),
         "engine_files_changed": sum(engine["file_counts"].values()), "engine_live": engine["live"],
         "failure_kinds": dict(Counter(row["failure"] for row in issues if row["failure"])),
+        "fallbacks": len(fallbacks), "raw_only": sum(1 for row in results if row.get("raw_only")),
     }
     health = source_health(results)
     report_checks = results
@@ -266,7 +288,7 @@ def write_reports(output, results, deferred, removed, engine, now, repository, r
         )]
     (output / "report.json").write_bytes(json_bytes({
         "time_utc": now, "totals": totals, "engine": engine, "health": health,
-        "coverage": coverage or {}, "schedule": schedule,
+        "coverage": coverage or {}, "schedule": schedule, "fallbacks": fallbacks,
         "checks": report_checks, "deferred": [] if restricted else deferred, "removed": removed,
     }))
     lines = [
@@ -277,6 +299,9 @@ def write_reports(output, results, deferred, removed, engine, now, repository, r
         f"{statuses['unchanged']} | {statuses['baseline']} | {len(deferred)} |",
         "",
     ]
+    if totals["raw_only"]:
+        lines.extend([f"{totals['raw_only']} sources were read as raw HTTP documents only: their rendered browser "
+                      "view was blocked this run (not counted as partial; the document itself was compared).", ""])
     if schedule:
         lines.extend([
             "## Schedule", "",
@@ -299,6 +324,15 @@ def write_reports(output, results, deferred, removed, engine, now, repository, r
                 else [f"{area['files_without_sources']} files"] if area["files_without_sources"] else []
             )
             lines.append(f"| {name} | {area['sources']} | {', '.join(map(str, gaps)) or 'none'} |")
+    if fallbacks:
+        lines.extend(["", "## Official fallbacks for stale engine citations", "",
+                      f"{len(fallbacks)} watched sources replace {sum(len(row['supersedes']) for row in fallbacks)} "
+                      "engine URLs that block automated reads or no longer exist. The engine still cites the "
+                      "old address until its data files are updated.", ""])
+        for row in fallbacks:
+            for old in row["supersedes"]:
+                lines.append(f"- {md(old['kind'].replace('_', ' '))}: engine cites <{old['url']}> "
+                             f"→ watching <{row['url']}> ({row['status']}; verified {old['verified']}). {md(old['reason'])}")
     lines.extend(["", "## Payroll tax engine", ""])
     if engine["commit"]:
         lines.append(f"Commit [{engine['commit']}](https://github.com/{repository}/commit/{engine['commit']}).")
@@ -371,6 +405,46 @@ def write_reports(output, results, deferred, removed, engine, now, repository, r
                 file.write(f"{key}={str(value).lower()}\n")
 
 
+def awaiting(coroutine):
+    """The chain of coroutines a task is suspended in, outermost first."""
+    chain = []
+    while coroutine is not None and len(chain) < 12:
+        frame = getattr(coroutine, "cr_frame", None) or getattr(coroutine, "ag_frame", None)
+        if frame is None:
+            chain.append(type(coroutine).__name__)
+            break
+        chain.append(f"{frame.f_code.co_name}:{frame.f_lineno}")
+        coroutine = getattr(coroutine, "cr_await", None) or getattr(coroutine, "ag_await", None)
+    return " > ".join(chain)
+
+
+def interleave(sources):
+    """Order sources round-robin by host so slow, throttled hosts never fill the work queue."""
+    queues = defaultdict(list)
+    for source in sources:
+        queues[urlsplit(source["url"]).hostname].append(source)
+    ordered = []
+    while queues:
+        for host in list(queues):
+            ordered.append(queues[host].pop(0))
+            if not queues[host]:
+                del queues[host]
+    return ordered
+
+
+async def watch_for_stalls(results, quiet=240):
+    """Print where every pending task is waiting if the run stops making progress."""
+    seen = len(results)
+    while True:
+        await asyncio.sleep(quiet)
+        if len(results) == seen:
+            tasks = [task for task in asyncio.all_tasks() if not task.done()]
+            print(f"::warning::No source finished in {quiet} seconds; {len(tasks)} tasks pending", flush=True)
+            for task in tasks[:12]:
+                print(f"  pending {task.get_name()} {awaiting(task.get_coro())}", flush=True)
+        seen = len(results)
+
+
 async def run(args):
     inventory = json.loads(args.inventory.read_text())
     if not inventory["sources"]:
@@ -385,23 +459,53 @@ async def run(args):
     throttle = HostThrottle(min_delay=args.host_delay, concurrency=args.host_concurrency)
     started = time.monotonic()
     deadline = started + args.max_minutes * 60
+    started_slots = asyncio.Semaphore(MAX_IN_FLIGHT)
     async with Capture(args.browser_workers, args.http_workers, throttle=throttle) as capture:
-        async def batch(batch_sources):
-            async def one(source):
+        async def attempt(source):
+            async with started_slots:  # the deadline counts from when work starts, not from queueing
                 try:
-                    result = await capture.fetch(source)
+                    return await asyncio.wait_for(capture.fetch(source), timeout=SOURCE_DEADLINE)
+                except TimeoutError:
+                    return Result(error=f"no result after {SOURCE_DEADLINE} seconds", failure="timeout")
                 except Exception as exc:  # one source must never abort the whole run
-                    result = Result(error=f"unexpected {type(exc).__name__}: {short_error(exc)}", failure="other")
+                    return Result(error=f"unexpected {type(exc).__name__}: {short_error(exc)}", failure="other")
+
+        async def batch(batch_sources):
+            retry = []
+
+            async def first(source):
+                result = await attempt(source)
+                if result.failure in RETRY_LATER and not args.no_retry:
+                    retry.append(source)
+                    return None
                 return state.compare(source, result, now)
 
             total = len(batch_sources)
-            for done, task in enumerate(asyncio.as_completed([one(source) for source in batch_sources]), 1):
-                results.append(await task)
+            for done, task in enumerate(asyncio.as_completed([first(source) for source in interleave(batch_sources)]), 1):
+                row = await task
+                if row is not None:
+                    results.append(row)
                 if done % 100 == 0 or done == total:
                     outcome = Counter(row["status"] for row in results)
                     print(f"Progress {done}/{total} in {(time.monotonic() - started) / 60:.1f} min: "
                           + ", ".join(f"{count} {status}" for status, count in sorted(outcome.items())), flush=True)
+            if retry:
+                # Blocks and overload are often bursts: try those sources once more after a cool-down.
+                print(f"Retrying {len(retry)} sources that were blocked, overloaded or unreachable, "
+                      f"after {args.retry_pause:.0f} seconds", flush=True)
+                await asyncio.sleep(args.retry_pause)
+                throttle.cool_down()
+                capture.cool_down()
 
+                async def second(source):
+                    return state.compare(source, await attempt(source), now)
+
+                again = await asyncio.gather(*(second(source) for source in interleave(retry)))
+                results.extend(again)
+                recovered = sum(row["status"] != "failed" for row in again)
+                print(f"{recovered} of {len(retry)} recovered on the second try", flush=True)
+
+        monitor = asyncio.create_task(watch_for_stalls(results))
         await batch(sources)
         to_check, deferred = scope_by_parent(state.current, before, sources, args.document_limit)
         scheduled = to_check
@@ -417,6 +521,7 @@ async def run(args):
             if source["url"] in before:
                 state.current[source["url"]] = before[source["url"]]
 
+    monitor.cancel()
     removed = sorted(set(before) - set(state.current))
     result_engine = engine_changes(state, inventory, args.engine, output, bool(args.engine))
     results.sort(key=lambda row: row["url"])
@@ -440,6 +545,8 @@ def main():
     parser.add_argument("--host-delay", type=float, default=1.0, help="minimum seconds between requests to one host")
     parser.add_argument("--host-concurrency", type=int, default=2, help="simultaneous requests per host")
     parser.add_argument("--max-minutes", type=float, default=200, help="stop reading linked documents after this long")
+    parser.add_argument("--retry-pause", type=float, default=60, help="seconds to wait before retrying blocked sources")
+    parser.add_argument("--no-retry", action="store_true", help="report first-try failures without a second pass")
     parser.add_argument("--no-save", action="store_true")
     args = parser.parse_args()
     asyncio.run(run(args))
