@@ -51,11 +51,12 @@ class FakeCurl:
         pass
 
 
-def make(curl, handler=None, **options):
+def make(curl, handler=None, sleeps=None, **options):
     transport = httpx.MockTransport(handler) if handler else None
 
-    async def sleep(_):
-        return None
+    async def sleep(seconds):
+        if sleeps is not None:
+            sleeps.append(seconds)
 
     return Capture(
         0, 4, throttle=fast_throttle(), resolver=OpenResolver(), proxy="", sleep=sleep, curl_session=curl,
@@ -149,6 +150,40 @@ class EngineOrderTests(unittest.TestCase):
         result = support.run(fetch(client))
         self.assertIsNone(result.error, result.error)
         self.assertEqual(result.layers["body"], HTML)
+
+
+class RateBlockTests(unittest.TestCase):
+    def test_a_profile_that_worked_earlier_waits_out_a_block_instead_of_rotating(self):
+        state = {"blocked": 0}
+
+        def handler(url, options):
+            if url.endswith("/second"):
+                state["blocked"] += 1
+                if state["blocked"] <= 2:
+                    return 403, {}, b"Access denied"
+            return 200, PAGE_HEADERS, HTML
+
+        sleeps, curl = [], FakeCurl(handler)
+        client = make(curl, sleeps=sleeps)
+
+        async def scenario():
+            async with client:
+                await client.fetch({"url": "https://agency.gov/first"})
+                return await client.fetch({"url": "https://agency.gov/second"})
+
+        result = support.run(scenario())
+        self.assertIsNone(result.error)
+        profiles = [options["impersonate"] for url, options in curl.calls if url.endswith("/second")]
+        self.assertEqual(profiles, ["chrome", "chrome", "chrome"])
+        self.assertEqual(sleeps[:2], [capture.FAVOURITE_COOLDOWN, capture.FAVOURITE_COOLDOWN * 2])
+
+    def test_a_stubborn_host_stops_rotating_when_the_http_budget_is_spent(self):
+        curl = FakeCurl(lambda url, options: (403, {}, b"Access denied"))
+        client = make(curl)
+        with mock.patch.object(capture, "HTTP_BUDGET", -1):
+            result = support.run(fetch(client))
+        self.assertEqual(result.failure, "blocked")
+        self.assertEqual({options["impersonate"] for _, options in curl.calls}, {"chrome"})
 
 
 class ChallengeTests(unittest.TestCase):

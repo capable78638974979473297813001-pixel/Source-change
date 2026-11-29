@@ -75,8 +75,12 @@ class State:
                 warnings = [*warnings, "capture missing previous layers: " + ", ".join(lost)]
             else:
                 notices.append("rendered layers not captured this time; the raw document was compared")
+        gone = bool(error and result.failure == "not_found" and source.get("discover") is False and not before)
         if not error and not warnings:
             status = "changed" if changes else "baseline" if not before or added_layers else "unchanged"
+        elif gone:
+            # A page linked to a file that was never readable: the link is dead, nothing was lost.
+            status = "gone"
         else:
             status = "failed" if error else "partial"
         if error or warnings:
@@ -90,7 +94,7 @@ class State:
             "warnings": warnings, "captured": sorted(after), "added_layers": added_layers,
             "documents_added": sorted(documents - set(previous.get("documents", []))) if before else [],
             "documents_removed": sorted(set(previous.get("documents", [])) - documents) if before else [],
-            "recovered": previous.get("status") in {"failed", "partial"} and status in {"baseline", "changed", "unchanged"},
+            "recovered": previous.get("status") in {"failed", "partial", "gone"} and status in {"baseline", "changed", "unchanged"},
             "failure": result.failure if error else None, "via": result.via, "attempts": result.attempts,
             "notices": notices[:20], "notice_count": len(notices),
             "raw_only": bool(result.rendered_unavailable and not error),
@@ -226,7 +230,7 @@ def source_health(results):
     """Reachability of the sources behind tax rates, minimum wage and garnishments."""
     health = {}
     for area, categories in PAYCHECK_AREAS.items():
-        rows = [row for row in results if categories.intersection(row.get("categories", []))]
+        rows = [row for row in results if categories.intersection(row.get("categories", [])) and row["status"] != "gone"]
         statuses = Counter(row["status"] for row in rows)
         health[area] = {
             "sources": len(rows),
@@ -263,7 +267,8 @@ def write_reports(output, results, deferred, removed, engine, now, repository, r
                   coverage=None, schedule=None):
     statuses = Counter(row["status"] for row in results)
     changed = [row for row in results if row["changes"]]
-    issues = [row for row in results if row["error"] or row["warnings"]]
+    gone = [row for row in results if row["status"] == "gone"]
+    issues = [row for row in results if (row["error"] or row["warnings"]) and row["status"] != "gone"]
     statuses_by_url = {entry["url"]: entry["status"] for entry in results}
     for row in issues:
         row["alternate_results"] = [
@@ -277,7 +282,7 @@ def write_reports(output, results, deferred, removed, engine, now, repository, r
         "baseline": statuses["baseline"], "deferred": len(deferred), "removed": len(removed),
         "engine_files_changed": sum(engine["file_counts"].values()), "engine_live": engine["live"],
         "failure_kinds": dict(Counter(row["failure"] for row in issues if row["failure"])),
-        "fallbacks": len(fallbacks), "raw_only": sum(1 for row in results if row.get("raw_only")),
+        "dead_document_links": len(gone), "fallbacks": len(fallbacks), "raw_only": sum(1 for row in results if row.get("raw_only")),
     }
     health = source_health(results)
     report_checks = results
@@ -299,6 +304,9 @@ def write_reports(output, results, deferred, removed, engine, now, repository, r
         f"{statuses['unchanged']} | {statuses['baseline']} | {len(deferred)} |",
         "",
     ]
+    if gone:
+        lines.extend([f"{len(gone)} linked documents were dead links on the watched pages (HTTP 404/410, never readable). "
+                      "They are listed under Inventory changes and not counted as failed.", ""])
     if totals["raw_only"]:
         lines.extend([f"{totals['raw_only']} sources were read as raw HTTP documents only: their rendered browser "
                       "view was blocked this run (not counted as partial; the document itself was compared).", ""])
@@ -373,6 +381,9 @@ def write_reports(output, results, deferred, removed, engine, now, repository, r
     if not issues:
         lines.append("No failed or incomplete checks.")
     lines.extend(["", "## Inventory changes", ""])
+    for row in gone:
+        parents = ", ".join(f"<{parent}>" for parent in row.get("parents", [])[:3])
+        lines.append(f"- Dead document link <{row['url']}> (linked from {parents or 'a watched page'})")
     for row in results:
         for url in row["documents_added"]:
             lines.append(f"- Document link added at <{row['url']}>: <{url}>")
@@ -390,7 +401,7 @@ def write_reports(output, results, deferred, removed, engine, now, repository, r
     (output / "report.md").write_text("\n".join(lines), encoding="utf-8")
     summary = (
         f"### Payroll source watch\n\n{len(results)} attempted · **{len(changed)} changed** · "
-        f"**{statuses['failed']} failed** · **{statuses['partial']} partial** · "
+        f"**{statuses['failed']} failed** · **{statuses['partial']} partial** · {len(gone)} dead document links · "
         f"{len(deferred)} deferred · {totals['engine_files_changed']} payroll files changed.\n\n"
         f"Payroll engine checkout: {'live' if engine['live'] else 'standalone public sources only'}. "
         "Download the report artifact for every change, the evidence, and every incomplete check.\n"

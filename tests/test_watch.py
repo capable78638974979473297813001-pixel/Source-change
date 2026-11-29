@@ -56,6 +56,17 @@ class StateTests(unittest.TestCase):
         self.assertEqual(recovered["status"], "unchanged")
         self.assertTrue(recovered["recovered"])
 
+    def test_a_linked_file_that_was_never_readable_is_a_dead_link_not_a_failure(self):
+        document = {"url": "https://agency.gov/old.pdf", "discover": False, "parents": ["https://agency.gov/rates"],
+                    "files": [], "categories": ["state taxes"], "alternates": []}
+        dead = self.run_once(Result(error="HTTP 404", failure="not_found"), source=document)
+        self.assertEqual((dead["status"], dead["failure"]), ("gone", "not_found"))
+        self.run_once(page(b"<p>pdf</p>"), source=document)
+        removed = self.run_once(Result(error="HTTP 404", failure="not_found"), source=document)
+        self.assertEqual(removed["status"], "failed")  # a document that existed and vanished is a real change
+        engine_source = self.run_once(Result(error="HTTP 404", failure="not_found"), source={**SOURCE, "url": "https://agency.gov/x"})
+        self.assertEqual(engine_source["status"], "failed")  # an engine citation that 404s is still a failure
+
     def test_warnings_make_a_check_partial_but_notices_do_not(self):
         self.run_once(page(b"<p>3%</p>"))
         noisy = self.run_once(page(b"<p>3%</p>", notices=["resource HTTP 404: https://cdn/x.png"]))
@@ -277,6 +288,19 @@ class ReportTests(unittest.TestCase):
                       "<https://statutes.capitol.texas.gov/x> (baseline; verified 2026-11-29)", markdown)
         self.assertEqual(report["totals"]["fallbacks"], 1)
         self.assertEqual(report["fallbacks"][0]["supersedes"][0]["url"], old["url"])
+
+    def test_dead_document_links_are_reported_but_not_counted_as_failed(self):
+        results = [row("https://a.gov/doc.pdf", "gone", "not_found", parents=["https://a.gov/page"]),
+                   row("https://a.gov/1", "failed", "blocked")]
+        engine = {"commit": None, "previous_commit": None, "live": True, "files": [], "file_counts": {}, "diff": None, "diff_error": None}
+        with tempfile.TemporaryDirectory() as temp:
+            write_reports(Path(temp), results, [], [], engine, NOW, "o/r", restricted=False)
+            markdown = (Path(temp) / "report.md").read_text()
+            report = json.loads((Path(temp) / "report.json").read_text())
+        self.assertEqual(report["totals"]["failed"], 1)
+        self.assertEqual(report["totals"]["dead_document_links"], 1)
+        self.assertIn("Dead document link <https://a.gov/doc.pdf> (linked from <https://a.gov/page>)", markdown)
+        self.assertNotIn("### Dead or moved link", markdown)
 
     def test_reports_without_fallbacks_have_no_fallback_section(self):
         engine = {"commit": None, "previous_commit": None, "live": True, "files": [], "file_counts": {}, "diff": None, "diff_error": None}

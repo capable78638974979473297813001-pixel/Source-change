@@ -70,6 +70,8 @@ HEAD_TIMEOUT = 30
 RENDER_DEADLINE = 75
 BROWSER_RESTART_AFTER = 3
 UNREACHABLE_AFTER = 3
+HTTP_BUDGET = 150
+FAVOURITE_COOLDOWN = 15
 IDLE_TIMEOUT = 30
 BODY_DEADLINE = 300
 CURL_TIMEOUT = 300
@@ -504,11 +506,15 @@ class Capture:
         error = refusal = None
         host = urlsplit(url).hostname
         engines = self.engines(host)
+        deadline = asyncio.get_running_loop().time() + HTTP_BUDGET
         for position, engine in enumerate(engines):
+            if position and asyncio.get_running_loop().time() > deadline:
+                break  # a stubborn host must not use up the source's whole time allowance
             # The first client retries transient errors; alternatives get a single try.
             warmed = position > 0 and not api_key
             limit = 1 if self.unreachable(host) else self.http_attempts if position == 0 else 1
             engine_attempts = 0
+            cooldowns = 0
             while True:
                 attempts += 1
                 engine_attempts += 1
@@ -523,6 +529,14 @@ class Capture:
                     refusal = refusal or (error if error.kind == "blocked" else None)
                     if error.challenge:
                         raise self.give_up(error, attempts)
+                    favourite = engine.startswith("curl") and self.host_profiles.get(host) == engine.partition(":")[2]
+                    if error.kind == "blocked" and favourite and cooldowns < 2:
+                        # This profile worked for the host earlier, so the block is rate-based: wait it out
+                        # rather than spraying other fingerprints at a WAF that is already suspicious.
+                        cooldowns += 1
+                        self.throttle.penalize(host, FAVOURITE_COOLDOWN * cooldowns)
+                        await self.sleep(FAVOURITE_COOLDOWN * cooldowns)
+                        continue
                     if error.kind == "blocked" and not warmed and not api_key and urlsplit(url).path not in {"", "/"}:
                         warmed = True
                         continue

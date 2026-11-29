@@ -64,6 +64,12 @@ jobs:
           PYTHONDONTWRITEBYTECODE: '1'
         run: |
           python scripts/verify_overrides.py --output overrides-check.json | tee overrides.txt
+      - name: Diagnose what a hosted runner still cannot read (per browser fingerprint)
+        if: always()
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          python scripts/probe.py --from-smoke smoke.json --limit 80 | tee probe.txt || true
       - name: Summarise
         if: always()
         run: |
@@ -89,4 +95,5 @@ jobs:
             smoke.txt
             overrides-check.json
             overrides.txt
+            probe.txt
           retention-days: 14
