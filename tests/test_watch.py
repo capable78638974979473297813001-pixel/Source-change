@@ -1,12 +1,17 @@
+import argparse
+import asyncio
 import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 import support  # noqa: F401
+import watch
 from capture import Result
 from watch import (
-    State, detect_extension, engine_changes, schedule_note, scope_by_parent, source_health, text_diff, write_reports,
+    State, detect_extension, engine_changes, interleave, schedule_note, scope_by_parent, source_health, text_diff,
+    write_reports,
 )
 
 NOW = "2026-11-28T09:05:00+00:00"
@@ -131,6 +136,90 @@ def row(url, status, failure=None, categories=("state taxes",), **extra):
     return base
 
 
+class FakeCapture:
+    """Stands in for the capture stack: scripted outcomes per URL, in order."""
+
+    script = {}
+    calls = []
+    cooled = []
+
+    def __init__(self, *args, **kwargs):
+        pass
+
+    async def __aenter__(self):
+        return self
+
+    async def __aexit__(self, *_):
+        return None
+
+    def cool_down(self):
+        FakeCapture.cooled.append(True)
+
+    async def fetch(self, source):
+        FakeCapture.calls.append(source["url"])
+        outcomes = FakeCapture.script[source["url"]]
+        outcome = outcomes.pop(0) if len(outcomes) > 1 else outcomes[0]
+        if outcome == "ok":
+            return page(b"<p>ok</p>")
+        if outcome == "hang":
+            await asyncio.sleep(60)
+        return Result(error=f"HTTP {outcome}", failure=outcome)
+
+
+class RunTests(unittest.TestCase):
+    def run_watch(self, script, **options):
+        FakeCapture.script, FakeCapture.calls, FakeCapture.cooled = script, [], []
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            inventory = root / "inventory.json"
+            inventory.write_text(json.dumps({
+                "engine_commit": None, "files": {}, "coverage": {"areas": {}, "gaps": 0},
+                "sources": [{"url": url, "files": [], "categories": ["state taxes"], "alternates": []} for url in script],
+            }))
+            args = argparse.Namespace(
+                inventory=inventory, state=root / "state", output=root / "out", engine=None, repository="o/r",
+                http_workers=4, browser_workers=0, document_limit=0, host_delay=0, host_concurrency=2,
+                max_minutes=5, retry_pause=0, no_retry=options.get("no_retry", False), no_save=True,
+            )
+            with mock.patch.object(watch, "Capture", FakeCapture):
+                support.run(watch.run(args))
+            return json.loads((root / "out" / "report.json").read_text())
+
+    def test_blocked_sources_get_a_second_try_after_a_cool_down(self):
+        report = self.run_watch({
+            "https://a.gov/blocked-once": ["blocked", "ok"], "https://a.gov/dead": ["not_found"],
+            "https://a.gov/always-blocked": ["blocked"], "https://a.gov/fine": ["ok"],
+        })
+        status = {row["url"]: row["status"] for row in report["checks"]}
+        self.assertEqual(status["https://a.gov/blocked-once"], "baseline")
+        self.assertEqual(status["https://a.gov/always-blocked"], "failed")
+        self.assertEqual(status["https://a.gov/dead"], "failed")
+        self.assertEqual(report["totals"]["attempted"], 4)
+        self.assertEqual(FakeCapture.calls.count("https://a.gov/dead"), 1)
+        self.assertEqual(FakeCapture.calls.count("https://a.gov/always-blocked"), 2)
+        self.assertEqual(FakeCapture.cooled, [True])
+
+    def test_retry_can_be_disabled(self):
+        self.run_watch({"https://a.gov/b": ["blocked", "ok"]}, no_retry=True)
+        self.assertEqual(FakeCapture.calls, ["https://a.gov/b"])
+
+    def test_a_source_that_never_returns_is_cut_off_without_stalling_the_run(self):
+        with mock.patch.object(watch, "SOURCE_DEADLINE", 0.05):
+            report = self.run_watch({"https://a.gov/hang": ["hang"], "https://a.gov/ok": ["ok"]})
+        status = {row["url"]: (row["status"], row["failure"]) for row in report["checks"]}
+        self.assertEqual(status["https://a.gov/hang"], ("failed", "timeout"))
+        self.assertEqual(status["https://a.gov/ok"][0], "baseline")
+
+
+class SchedulingTests(unittest.TestCase):
+    def test_sources_are_interleaved_by_host_so_one_host_cannot_fill_the_queue(self):
+        urls = [f"https://a.gov/{n}" for n in range(3)] + ["https://b.gov/1", "https://c.gov/1", "https://b.gov/2"]
+        ordered = [source["url"] for source in interleave([{"url": url} for url in urls])]
+        self.assertEqual(ordered, ["https://a.gov/0", "https://b.gov/1", "https://c.gov/1",
+                                   "https://a.gov/1", "https://b.gov/2", "https://a.gov/2"])
+        self.assertEqual(sorted(ordered), sorted(urls))
+
+
 class ReportTests(unittest.TestCase):
     def test_health_groups_sources_by_what_they_feed_and_why_they_failed(self):
         results = [
@@ -172,6 +261,28 @@ class ReportTests(unittest.TestCase):
         self.assertEqual(report["totals"]["failure_kinds"], {"blocked": 1, "not_found": 1})
         self.assertEqual(report["health"]["garnishments"]["readable"], 1)
         self.assertEqual(report["schedule"]["minutes_late"], 5)
+
+    def test_stale_engine_urls_stay_visible_next_to_the_official_page_that_replaces_them(self):
+        old = {"url": "https://law.justia.com/codes/texas/x/", "kind": "official_mirror",
+               "reason": "Cloudflare challenge", "verified": "2026-11-29"}
+        results = [row("https://statutes.capitol.texas.gov/x", "baseline", None, ("garnishments",), supersedes=[old]),
+                   row("https://a.gov/1", "unchanged")]
+        engine = {"commit": None, "previous_commit": None, "live": True, "files": [], "file_counts": {}, "diff": None, "diff_error": None}
+        with tempfile.TemporaryDirectory() as temp:
+            write_reports(Path(temp), results, [], [], engine, NOW, "o/r", restricted=False)
+            markdown = (Path(temp) / "report.md").read_text()
+            report = json.loads((Path(temp) / "report.json").read_text())
+        self.assertIn("## Official fallbacks for stale engine citations", markdown)
+        self.assertIn("engine cites <https://law.justia.com/codes/texas/x/> → watching "
+                      "<https://statutes.capitol.texas.gov/x> (baseline; verified 2026-11-29)", markdown)
+        self.assertEqual(report["totals"]["fallbacks"], 1)
+        self.assertEqual(report["fallbacks"][0]["supersedes"][0]["url"], old["url"])
+
+    def test_reports_without_fallbacks_have_no_fallback_section(self):
+        engine = {"commit": None, "previous_commit": None, "live": True, "files": [], "file_counts": {}, "diff": None, "diff_error": None}
+        with tempfile.TemporaryDirectory() as temp:
+            write_reports(Path(temp), [row("https://a.gov/1", "unchanged")], [], [], engine, NOW, "o/r", restricted=False)
+            self.assertNotIn("Official fallbacks", (Path(temp) / "report.md").read_text())
 
     def test_restricted_reports_omit_unchanged_checks(self):
         results = [row("https://a.gov/1", "unchanged"), row("https://a.gov/2", "failed", "timeout")]

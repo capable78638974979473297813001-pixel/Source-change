@@ -6,6 +6,7 @@ import html
 import json
 import re
 import subprocess
+from collections import defaultdict
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
@@ -73,8 +74,17 @@ def find_urls(text):
     return found
 
 
+ENTITY = re.compile(r"&(?:#\d+|#x[0-9a-f]+|[a-z][a-z0-9]+);", re.I)
+
+
+def unescape(value):
+    """Decode HTML entities written with their `;` (`&amp;`). A bare `&sect` or `&para` in a query
+    string (`?a=1&sectionNum=2`, `&paramList=`) is a parameter, not a section or paragraph sign."""
+    return ENTITY.sub(lambda match: html.unescape(match.group()), value)
+
+
 def clean_url(value):
-    value = html.unescape(value).rstrip(".,;:")
+    value = unescape(value).rstrip(".,;:")
     for left, right in (("(", ")"), ("[", "]"), ("{", "}")):
         while value.endswith(right) and value.count(right) > value.count(left):
             value = value[:-1]
@@ -182,9 +192,69 @@ def merge_host_variants(sources):
             kept["alternates"].discard(keep)
 
 
-def build(sha, rows, supplemental):
+OVERRIDE_KINDS = {
+    "official_mirror": "Official government source replacing a third-party mirror that blocks automated reads",
+    "moved": "Current official address of a document that moved",
+    "replaced": "Current official document that replaced a retired one",
+}
+
+
+def load_overrides(path):
+    """Read and validate scripts/source-overrides.json: {original engine URL: official replacement}."""
+    data = json.loads(Path(path).read_text())
+    overrides = {}
+    for item in data["overrides"]:
+        original, replacement = clean_url(item["original"]), clean_url(item["use"])
+        if not original or not replacement or original == replacement:
+            raise ValueError(f"invalid source override: {item}")
+        if item["kind"] not in OVERRIDE_KINDS:
+            raise ValueError(f"unknown override kind {item['kind']!r} for {original}")
+        if original in overrides:
+            raise ValueError(f"duplicate source override for {original}")
+        if urlsplit(replacement).scheme != "https":
+            raise ValueError(f"override target must be HTTPS: {replacement}")
+        phrases = item.get("expect")
+        if not phrases or not all(isinstance(phrase, str) and phrase.strip() for phrase in phrases):
+            raise ValueError(f"override for {original} needs `expect` phrases the official page must contain")
+        overrides[original] = {
+            "use": replacement, "kind": item["kind"], "reason": item["reason"],
+            "verified": item["verified"], "expect": phrases,
+        }
+    return overrides
+
+
+def apply_overrides(sources, overrides):
+    """Swap stale engine URLs for verified official ones, keeping the engine's URL on record.
+
+    The replacement inherits the engine files and categories that cited the original, and lists
+    the original under `supersedes` so reports keep showing which engine citations are stale.
+    Returns the overrides that matched nothing (the engine no longer cites that URL).
+    """
+    unused = []
+    for original, rule in overrides.items():
+        if original not in sources:
+            unused.append(original)
+            continue
+        gone = sources.pop(original)
+        entry = sources.setdefault(rule["use"], {
+            "url": rule["use"], "files": set(), "categories": set(), "alternates": set(),
+        })
+        for field in ("files", "categories", "alternates"):
+            entry[field] |= gone[field]
+        for field in ("title", "kind", "button", "button_value"):
+            if field in gone:
+                entry.setdefault(field, gone[field])
+        entry.setdefault("supersedes", []).append({
+            "url": original, "kind": rule["kind"], "reason": rule["reason"], "verified": rule["verified"],
+        })
+        entry["alternates"].discard(rule["use"])
+    return unused
+
+
+def build(sha, rows, supplemental, overrides=None, coverage_extra=None):
     sources = {}
     files = {}
+    unused_overrides = []
 
     def add(value, path=None, title=None, kind=None, alternates=(), button=None, button_value=None):
         url = clean_url(value)
@@ -223,19 +293,32 @@ def build(sha, rows, supplemental):
                 add(original, path, alternates=[url])
             if item.get("directory"):
                 add(item["directory"], path, kind="index")
+    extra = defaultdict(lambda: defaultdict(set))
     for item in supplemental:
         entry = add(item["url"], title=item["title"], kind="index")
         entry["categories"].add(item["category"])
+        if item.get("coverage"):
+            extra[item["coverage"]["area"]][item["coverage"]["state"]].add(entry["url"])
 
     merge_host_variants(sources)
+    if overrides:
+        unused_overrides = apply_overrides(sources, overrides)
     listed = [
         {key: sorted(value) if isinstance(value, set) else value for key, value in entry.items()}
         for _, entry in sorted(sources.items())
     ]
     keyed = {row["path"]: row["by_state"] for row in rows if "by_state" in row}
+    if overrides:
+        keyed = {
+            path: {code: sorted({overrides[url]["use"] if url in overrides else url for url in urls})
+                   for code, urls in by_state.items()}
+            for path, by_state in keyed.items()
+        }
     return {
         "engine_commit": sha, "files": files, "sources": listed,
-        "coverage": us_coverage.audit(listed, files, keyed) if files else {"areas": {}, "gaps": 0},
+        "coverage": us_coverage.audit(listed, files, keyed, extra) if files else {"areas": {}, "gaps": 0},
+        "overrides": {"applied": sum(1 for entry in listed if entry.get("supersedes")),
+                      "unused": sorted(unused_overrides)},
     }
 
 
@@ -260,6 +343,7 @@ def main():
     parser.add_argument("--starter", action="store_true")
     parser.add_argument("--commit")
     parser.add_argument("--public", action="store_true")
+    parser.add_argument("--no-overrides", action="store_true", help="watch the engine's URLs exactly as cited")
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     if args.engine:
@@ -272,11 +356,15 @@ def main():
         sha = args.commit
         rows = [json.loads(line) for line in args.seed.read_text().splitlines()]
     supplemental = json.loads(Path(__file__).with_name("supplemental.json").read_text())
-    inventory = build(sha, rows, supplemental)
+    overrides = None if args.no_overrides else load_overrides(Path(__file__).with_name("source-overrides.json"))
+    inventory = build(sha, rows, supplemental, overrides)
     if args.public:
         inventory = public_inventory(inventory)
     args.output.write_text(json.dumps(inventory, ensure_ascii=False, sort_keys=True, indent=2) + "\n")
     print(f"{len(inventory['sources'])} URLs from {len(inventory['files'])} payroll-engine files at {sha}")
+    print(f"{inventory['overrides']['applied']} engine URLs replaced by verified official fallbacks")
+    for url in inventory["overrides"]["unused"]:
+        print(f"::warning::Source override no longer needed, the engine stopped citing {url}")
     for name, area in inventory["coverage"]["areas"].items():
         gaps = area["missing"] or area["files_without_sources"]
         if gaps:

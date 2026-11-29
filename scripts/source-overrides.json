@@ -1,0 +1,1611 @@
+{
+ "overrides": [
+  {
+   "original": "http://adairvilleky.us/wordpress1/city-government/",
+   "use": "https://adairvilleky.org/forms/",
+   "kind": "moved",
+   "reason": "City of Adairville moved its site from adairvilleky.us to adairvilleky.org; the Forms page there carries the Occupational Net Profit License and the monthly/quarterly payroll tax forms.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Occupational Net Profit License",
+    "Payroll Tax"
+   ]
+  },
+  {
+   "original": "http://newhire.dhss.delaware.gov/",
+   "use": "https://newhire-reporting.com/DE-Newhire/Default.aspx",
+   "kind": "moved",
+   "reason": "The retired newhire.dhss.delaware.gov host (DNS gone) was replaced by Delaware DHSS Division of Child Support Services' modernized State Directory of New Hires site (de-newhire.com, announced on news.delaware.gov, 2026-04-14), which now resolves to this page.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Delaware State Directory of New Hires",
+    "New Hire Reporting"
+   ]
+  },
+  {
+   "original": "http://www.newhire.wa.gov/",
+   "use": "https://www.dshs.wa.gov/family-food-and-housing-services/child-support/employer-resources/new-hire-reporting",
+   "kind": "moved",
+   "reason": "newhire.wa.gov 404s; it now redirects to the WA DSHS Division of Child Support 'New Hire Reporting' employer page.",
+   "verified": "2026-11-29",
+   "expect": [
+    "New Hire Reporting",
+    "DSHS"
+   ]
+  },
+  {
+   "original": "https://api.thefinder.tax.ohio.gov/finder/api/v1/tax-rates/downloads/Muni/OHMuniRateTable.csv",
+   "use": "https://thefinder.tax.ohio.gov/api/file-downloads/content?target=Muni%2FOHMuniRateTable.csv",
+   "kind": "moved",
+   "reason": "Ohio Department of Taxation's Finder now serves the same municipal rate table CSV via /api/file-downloads/content?target=Muni/OHMuniRateTable.csv (old api.thefinder path returns 401).",
+   "verified": "2026-11-29",
+   "expect": [
+    "ABERDEEN",
+    "ADA"
+   ]
+  },
+  {
+   "original": "https://auburn.ky.gov/Pages/Forms.aspx",
+   "use": "https://auburn.ky.gov/forms/",
+   "kind": "moved",
+   "reason": "City of Auburn KY moved its site to WordPress; the Forms page (occupational license application, payroll withholding tax form) is now /forms/.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Occupational License Application",
+    "Payroll Withholding Tax Form"
+   ]
+  },
+  {
+   "original": "https://bereaky.gov/government/city-departments/finance-department/occupational-license-fee/",
+   "use": "https://bereaky.gov/departments/finance/occupational_license_fee.php",
+   "kind": "moved",
+   "reason": "Berea's Finance Department Occupational License Fee page now lives under /departments/finance/occupational_license_fee.php.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Occupational License Fee",
+    "2%",
+    "withheld"
+   ]
+  },
+  {
+   "original": "https://birminghamal.hdlgov.com/Home/Home/Taxes",
+   "use": "https://www.birminghamal.gov/government/city-departments/finance/tax-license-division",
+   "kind": "replaced",
+   "reason": "HdL tax portal page is bot-challenged; the City of Birmingham's own Tax and License Division page on birminghamal.gov covers the same occupational tax filing subject.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Occupational Tax",
+    "Tax and License"
+   ]
+  },
+  {
+   "original": "https://birminghamal.hdlgov.com/base64files/TAXES_FORM_4.pdf",
+   "use": "https://www.birminghamal.gov/government/city-departments/finance/tax-license-division",
+   "kind": "replaced",
+   "reason": "HdL-hosted PDF of the Employers Return of Occupational Tax Withheld is bot-challenged; the City's Tax and License Division page on birminghamal.gov (online filing of the Occupational Tax return) is the readable official equivalent. Form itself not retrievable.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Occupational Tax",
+    "Tax and License"
+   ]
+  },
+  {
+   "original": "https://campbellcountyky.gov/egov/documents/1573237357_32461.pdf",
+   "use": "https://www.campbellcountyky.gov/media/eycj0mkb/2026-business-tax-annual-return.pdf",
+   "kind": "replaced",
+   "reason": "Old Campbell County egov PDF was the CC-3 Occupational Tax & Business License Fee Annual Return notice; the county's CMS now publishes it as the current-year (2026) Business Tax Annual Return on the Occupational License page.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Annual Return",
+    "Campbell County"
+   ]
+  },
+  {
+   "original": "https://campbellcountyky.gov/egov/documents/1728667556_59444.pdf",
+   "use": "https://www.campbellcountyky.gov/media/v0xowav5/tax-rates-2025.pdf",
+   "kind": "moved",
+   "reason": "Old egov PDF was 'Campbell County & Cities Occupational License 2025 Tax Rates'; same document is now at /media/v0xowav5/tax-rates-2025.pdf.",
+   "verified": "2026-11-29",
+   "expect": [
+    "2025 TAX RATES",
+    "Campbell County"
+   ]
+  },
+  {
+   "original": "https://campbellcountyky.gov/egov/documents/1761592816_36117.pdf",
+   "use": "https://www.campbellcountyky.gov/media/1vcfw1lo/tax-rates-2026.pdf",
+   "kind": "moved",
+   "reason": "Old egov PDF (Oct 2025 upload) is the Campbell County & Cities Occupational License 2026 Tax Rates sheet, now at /media/1vcfw1lo/tax-rates-2026.pdf (identified by upload date/series; not retrievable from archive).",
+   "verified": "2026-11-29",
+   "expect": [
+    "2026 TAX RATES",
+    "Campbell County"
+   ]
+  },
+  {
+   "original": "https://cheviot.org/wp-content/uploads/2025/01/FORM-W-3-CITY-OF-CHEVIOT-TAX-RECONCILIATION.pdf",
+   "use": "https://cheviot.org/wp-content/uploads/2025/12/FORM-W-3-CITY-OF-CHEVIOT-TAX-RECONCILIATION.pdf",
+   "kind": "moved",
+   "reason": "City of Cheviot re-uploaded its Form W-3 Withholding Tax Reconciliation under /2025/12/; that is the current version listed on cheviot.org/downloadable-forms.",
+   "verified": "2026-11-29",
+   "expect": [
+    "CITY OF CHEVIOT",
+    "WITHHOLDING TAX RECONCILIATION"
+   ]
+  },
+  {
+   "original": "https://cms9files.revize.com/porthuronmi/Finance/Income%20Tax/Employer%20Information%20and%20Tax%20Forms/Withholding%20Guide%20and%20Tables/Withholding%20Guide%202.pdf",
+   "use": "https://cms9files.revize.com/porthuronminw/Documents/Government/Departments/Finance/Income%20Tax/Employer%20Information%20and%20Income%20Tax%20Forms/Withholding%20Guide%202.pdf",
+   "kind": "moved",
+   "reason": "Port Huron's Revize document folder was renamed (porthuronmi -> porthuronminw, Employer Information and Income Tax Forms); same City of Port Huron Income Tax Withholding Guide for Employers.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Port Huron",
+    "Withholding",
+    "Who Must Withhold"
+   ]
+  },
+  {
+   "original": "https://code.wvlegislature.gov/48-14",
+   "use": "https://bcse.wv.gov/bcse-employer-resource-center/wv-codes-for-employers",
+   "kind": "replaced",
+   "reason": "code.wvlegislature.gov and www.wvlegislature.gov both time out from our datacenter egress (geo/IP block); WV Bureau for Child Support Enforcement's 'WV Codes for Employers' page indexes the Article 14 income-withholding sections (48-14-406, 408, 412 ...); index only, not statute text.",
+   "verified": "2026-11-29",
+   "expect": [
+    "48-14-408",
+    "48-14-406"
+   ]
+  },
+  {
+   "original": "https://code.wvlegislature.gov/48-14-408/",
+   "use": "https://bcse.wv.gov/bcse-employer-resource-center/wv-codes-for-employers",
+   "kind": "replaced",
+   "reason": "code.wvlegislature.gov and www.wvlegislature.gov both time out from our datacenter egress (geo/IP block); WV Bureau for Child Support Enforcement's 'WV Codes for Employers' page lists WVCODE 48-14-408 (determination of amounts to be withheld); index only, not statute text.",
+   "verified": "2026-11-29",
+   "expect": [
+    "48-14-408",
+    "Determination of amounts to be withheld"
+   ]
+  },
+  {
+   "original": "https://code.wvlegislature.gov/48-14-801/",
+   "use": "https://bcse.wv.gov/bcse-employer-resource-center/wv-codes-for-employers",
+   "kind": "replaced",
+   "reason": "code.wvlegislature.gov and www.wvlegislature.gov both time out from our datacenter egress (geo/IP block); WV Bureau for Child Support Enforcement's 'WV Codes for Employers' page lists WVCODE 48-14-801 (monthly payments increased to satisfy overdue support); index only, not statute text.",
+   "verified": "2026-11-29",
+   "expect": [
+    "48-14-801",
+    "overdue support"
+   ]
+  },
+  {
+   "original": "https://codelibrary.amlegal.com/codes/augusta/latest/augusta_ky/0-0-0-8998",
+   "use": "https://web.sos.ky.gov/occupationaltax/",
+   "kind": "official_mirror",
+   "reason": "City of Augusta posts no ordinance text (its ordinances page is an empty JS list), so the official Kentucky Secretary of State occupational-tax district page (which lists Augusta as a tax district with the OL-S return) replaces the American Legal Chapter 110 page; index page only.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Augusta",
+    "Occupational License",
+    "Kentucky"
+   ]
+  },
+  {
+   "original": "https://codelibrary.amlegal.com/codes/bowlinggreen/latest/bowlinggreen_ky/0-0-0-58439",
+   "use": "https://www.bgky.org/finance/license",
+   "kind": "official_mirror",
+   "reason": "American Legal mirror of Bowling Green Ch. 18 occupational license fees replaced by the city's official Office of Occupational License page (rate, net profit and withholding rules); page about the ordinance rather than the code text.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Bowling Green",
+    "occupational license"
+   ]
+  },
+  {
+   "original": "https://codelibrary.amlegal.com/codes/covington/latest/covington_ky/0-0-0-22463",
+   "use": "https://www.covingtonky.gov/Portals/covingtonky/Documents/News/CHAPTER_110_(Title_11)_LICENSE_FEES_AND_TAXES.pdf",
+   "kind": "official_mirror",
+   "reason": "American Legal mirror replaced by the City of Covington's own PDF of Code Chapter 110 (License Fees and Taxes) containing 110.03 occupational license tax payment required.",
+   "verified": "2026-11-29",
+   "expect": [
+    "110.03",
+    "occupational license tax",
+    "Covington"
+   ]
+  },
+  {
+   "original": "https://codelibrary.amlegal.com/codes/crestviewhills/latest/crestviewhills_ky/0-0-0-11188",
+   "use": "https://www.crestviewhills.gov/DocumentCenter/View/1556/2019-08-02-Occupational-License-Revisions",
+   "kind": "official_mirror",
+   "reason": "American Legal mirror replaced by the city's official ordinance PDF (Ord. 2019-08-02) amending Chapter 110 occupational license fees (1.15% payroll, 0.75% net profit); later 2026 amendment not codified in this PDF.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Crestview Hills",
+    "occupational license"
+   ]
+  },
+  {
+   "original": "https://codelibrary.amlegal.com/codes/daviesscountyky/latest/daviesscounty_ky/0-0-0-2073",
+   "use": "https://cms2.revize.com/revize/owensboroky/Documents/Departments/Finance/Occupational%20Net%20Profit%20License%20Fee%20Forms/Net-Profit-Instructions-7-1-2024.pdf",
+   "kind": "official_mirror",
+   "reason": "daviessky.org is Cloudflare-blocked, so the American Legal Daviess County Ch. 110 mirror is replaced by the official Owensboro/Daviess County Fiscal Court net profit license fee instructions (county contracts Owensboro to administer); page about the fee, not the ordinance text.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Daviess County Fiscal Court",
+    "Net Profit License Fee"
+   ]
+  },
+  {
+   "original": "https://codelibrary.amlegal.com/codes/earlington/latest/earlington_ky/0-0-0-2711",
+   "use": "https://earlingtongovcity.com/wp-content/uploads/sites/113/2024/12/Minimal-Occupational-License-Fee.pdf",
+   "kind": "official_mirror",
+   "reason": "American Legal mirror replaced by the City of Earlington's official minimum occupational license fee application PDF (city posts no ordinance text); page about the fee.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Earlington",
+    "occupational license"
+   ]
+  },
+  {
+   "original": "https://codelibrary.amlegal.com/codes/elizabethtownky/latest/elizabethtown_ky/0-0-0-3203",
+   "use": "https://www.elizabethtownky.org/government/departments/finance/business_licenses.php",
+   "kind": "official_mirror",
+   "reason": "American Legal mirror of Elizabethtown Ch. 110 replaced by the city Finance Department's official business license page stating the 1.95% occupational tax on wages and net profits under Ord. 13-2023.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Elizabethtown",
+    "occupational",
+    "1.95%"
+   ]
+  },
+  {
+   "original": "https://codelibrary.amlegal.com/codes/hillview/latest/hillview_ky/0-0-0-12896",
+   "use": "https://www.hillviewky.org/specialty/103/employeeemployer-quarterly-return-of-license-fee-withheld",
+   "kind": "official_mirror",
+   "reason": "Hillview's occupational license tax ordinance (American Legal, Cloudflare challenge) is replaced by the city's own employer quarterly return of license fee withheld page, which cites the same ordinance.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Quarterly",
+    "License Fee",
+    "Hillview"
+   ]
+  },
+  {
+   "original": "https://codelibrary.amlegal.com/codes/marionky/latest/marion_ky/0-0-0-22684",
+   "use": "https://marionky.gov/forms/",
+   "kind": "official_mirror",
+   "reason": "American Legal mirror of Marion Sec. 110.22 replaced by the City of Marion's official Forms page for the occupational license tax (quarterly payroll, net profits and annual reconciliation forms); page about the tax, not the ordinance text.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Marion",
+    "Quarterly Payroll Tax",
+    "Net Profits"
+   ]
+  },
+  {
+   "original": "https://codelibrary.amlegal.com/codes/mckeeky/latest/mckee_ky/0-0-0-2883",
+   "use": "https://mckee.ky.gov/forms-and-applications/",
+   "kind": "official_mirror",
+   "reason": "American Legal mirror of McKee Ch. 110 replaced by the City of McKee's official forms page (quarterly occupational tax, net profit and reconciliation forms); page about the tax, not the ordinance text.",
+   "verified": "2026-11-29",
+   "expect": [
+    "McKee",
+    "Occupational Tax"
+   ]
+  },
+  {
+   "original": "https://codelibrary.amlegal.com/codes/middlesboroky/latest/middlesboro_ky/0-0-0-5065",
+   "use": "https://www.cityofmiddlesboro.com/services/doing_business.php",
+   "kind": "official_mirror",
+   "reason": "American Legal mirror of Middlesboro Ch. 110 replaced by the City of Middlesboro's official Doing Business page describing quarterly occupational taxes; page about the tax, not the ordinance text.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Middlesboro",
+    "Occupational Taxes"
+   ]
+  },
+  {
+   "original": "https://codelibrary.amlegal.com/codes/middletownky/latest/middletown_ky/0-0-0-10846",
+   "use": "https://www.middletownky.gov/Blog/9/license-and-occ-tax-forms",
+   "kind": "official_mirror",
+   "reason": "American Legal mirror of Middletown Sec. 114.23 replaced by the City of Middletown's official license and occupational tax page listing Ch. 114 ordinances (07-13-2023-B, 10-12-2023-B) and forms.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Middletown",
+    "Occupational Tax",
+    "114"
+   ]
+  },
+  {
+   "original": "https://codelibrary.amlegal.com/codes/nortonvilleky/latest/nortonville_ky/0-0-0-3279",
+   "use": "https://www.nortonvilleky.us/forms.html",
+   "kind": "official_mirror",
+   "reason": "American Legal mirror of Nortonville Sec. 110.03 replaced by the City of Nortonville's official forms page for occupational license fee/net profit returns; page about the fee, not the ordinance text.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Nortonville",
+    "Net Profit Return"
+   ]
+  },
+  {
+   "original": "https://codelibrary.amlegal.com/codes/owentonky/latest/owenton_ky/0-0-0-3474",
+   "use": "https://web.sos.ky.gov/occupationaltax/",
+   "kind": "official_mirror",
+   "reason": "City of Owenton posts no ordinance text or tax page, so the official Kentucky Secretary of State occupational-tax district page (lists Owenton with the OL-S return) replaces the American Legal Sec. 110.22 page; index page only.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Owenton",
+    "Occupational License",
+    "Kentucky"
+   ]
+  },
+  {
+   "original": "https://codelibrary.amlegal.com/codes/shelbyvilleky/latest/shelbyville_ky/0-0-0-14209",
+   "use": "https://www.shelbyvillekentucky.com/200/Business-Tax-Information-Forms",
+   "kind": "official_mirror",
+   "reason": "American Legal mirror of Shelbyville Ch. 60 replaced by the City of Shelbyville's official business tax information page (1.5% payroll, 1% net profit); page about the tax, not the ordinance text.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Shelbyville",
+    "occupational"
+   ]
+  },
+  {
+   "original": "https://codelibrary.amlegal.com/codes/shively/latest/shively_ky/0-0-0-3712",
+   "use": "https://shivelyky.gov/forms-documents/",
+   "kind": "official_mirror",
+   "reason": "American Legal mirror of Shively Ch. 112 replaced by the City of Shively's official Forms & Documents page (employer quarterly occupational license fee withholding and annual reconciliation forms); page about the tax, not the ordinance text.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Shively",
+    "Occupational License Fees Withheld",
+    "Annual Reconciliation"
+   ]
+  },
+  {
+   "original": "https://codelibrary.amlegal.com/codes/simpsonville/latest/simpsonville_ky/0-0-0-6803",
+   "use": "https://www.cityofsimpsonvilleky.com/171/Administration-Office",
+   "kind": "official_mirror",
+   "reason": "American Legal mirror of Simpsonville Sec. 110.27 replaced by the City of Simpsonville's official Administration Office page, which lists the Occupational License Tax Ordinance (#2016-002) and the quarterly occupational and net profit returns; the linked ordinance PDF is image-only so the page is used.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Simpsonville",
+    "Occupational License Tax Ordinance",
+    "Net Profit Return"
+   ]
+  },
+  {
+   "original": "https://codelibrary.amlegal.com/codes/toledo/latest/toledo_oh/0-0-0-115215",
+   "use": "https://toledo.oh.gov/pay-taxes/faq",
+   "kind": "official_mirror",
+   "reason": "American Legal mirror of Toledo Municipal Code Ch. 1905 replaced by the City of Toledo's official tax FAQ that cites Chapter 1905 and the 2.5% rate; page about the ordinance, not the code text.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Toledo",
+    "1905",
+    "income tax"
+   ]
+  },
+  {
+   "original": "https://codelibrary.amlegal.com/codes/warsaw/latest/warsaw_ky/0-0-0-3808",
+   "use": "https://warsaw.ky.gov/Pages/Forms.aspx",
+   "kind": "official_mirror",
+   "reason": "American Legal mirror of Warsaw Ch. 114 replaced by the City of Warsaw's official forms page for the occupational tax (1.75%); page about the tax, not the ordinance text.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Warsaw",
+    "Occupational"
+   ]
+  },
+  {
+   "original": "https://codes.findlaw.com/de/title-10-courts-and-judicial-procedure/de-code-sect-10-4913.html",
+   "use": "https://delcode.delaware.gov/title10/c049/sc01/index.html",
+   "kind": "official_mirror",
+   "reason": "FindLaw mirror; official Delaware Code Online Title 10 Ch. 49 Subch. I containing Sec. 4913 (Exemption and attachment of wages).",
+   "verified": "2026-11-29",
+   "expect": [
+    "4913",
+    "Exemption and attachment of wages"
+   ]
+  },
+  {
+   "original": "https://codes.findlaw.com/mt/title-25-civil-procedure/mt-st-25-13-614/",
+   "use": "https://mca.legmt.gov/bills/mca/title_0250/chapter_0130/part_0060/section_0140/0250-0130-0060-0140.html",
+   "kind": "official_mirror",
+   "reason": "FindLaw mirror; official Montana Code Annotated 25-13-614 on mca.legmt.gov.",
+   "verified": "2026-11-29",
+   "expect": [
+    "25-13-614"
+   ]
+  },
+  {
+   "original": "https://codes.findlaw.com/ny/labor-law/lab-sect-196-b/",
+   "use": "https://www.nysenate.gov/legislation/laws/LAB/196-B",
+   "kind": "official_mirror",
+   "reason": "FindLaw mirror; official NY Senate Open Legislation text of Labor Law 196-b.",
+   "verified": "2026-11-29",
+   "expect": [
+    "196-b",
+    "sick leave"
+   ]
+  },
+  {
+   "original": "https://detr.nv.gov/ui.nv.gov",
+   "use": "https://detr.nv.gov/Page/Employment_Security_Division",
+   "kind": "replaced",
+   "reason": "The cited address was a malformed relative link (detr.nv.gov/ui.nv.gov); the Nevada UI site ui.nv.gov is now a JavaScript-only portal, so the readable official equivalent is the DETR Employment Security Division page (Unemployment Insurance, Employer Self Service).",
+   "verified": "2026-11-29",
+   "expect": [
+    "Employment Security Division",
+    "Unemployment Insurance",
+    "Employer Self Service"
+   ]
+  },
+  {
+   "original": "https://dew.sc.gov/employers/unemployment-insurance-tax-programs",
+   "use": "https://www.dew.sc.gov/employers/unemployment-tax-information",
+   "kind": "moved",
+   "reason": "SC DEW retired /employers/unemployment-insurance-tax-programs; the employer unemployment tax hub is now /employers/unemployment-tax-information.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Unemployment Tax Information",
+    "SUITS"
+   ]
+  },
+  {
+   "original": "https://does.dc.gov/service/office-wage-hour-compliance-0",
+   "use": "https://does.dc.gov/service/office-wage-hour-compliance",
+   "kind": "moved",
+   "reason": "DOES retired the '-0' duplicate service URL; the Office of Wage-Hour Compliance page now lives at /service/office-wage-hour-compliance (minimum wage $18.40 from 2026-07-01).",
+   "verified": "2026-11-29",
+   "expect": [
+    "Wage-Hour",
+    "minimum wage"
+   ]
+  },
+  {
+   "original": "https://dol.nebraska.gov/unemployment-insurance",
+   "use": "https://dol.nebraska.gov/uitax",
+   "kind": "moved",
+   "reason": "Nebraska DOL's employer unemployment insurance tax pages were reorganized; the Businesses/UI tax home is now dol.nebraska.gov/uitax.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Unemployment Tax Account",
+    "Filing Tax and Wage Reports"
+   ]
+  },
+  {
+   "original": "https://dwd.wisconsin.gov/dwd/forms/ui/pdf/uct-1-e-2026.pdf",
+   "use": "https://www.dwd.wisconsin.gov/dwd/forms/ui/pdf/uct-1-e-2026.pdf",
+   "kind": "moved",
+   "reason": "Wisconsin DWD form UCT-1-E (2026) is served from the www.dwd.wisconsin.gov host; the dwd.wisconsin.gov/dwd/forms path 404s.",
+   "verified": "2026-11-29",
+   "expect": [
+    "UCT-1-E",
+    "2026 INITIAL TAX RATES",
+    "3.05%"
+   ]
+  },
+  {
+   "original": "https://dwd.wisconsin.gov/ui/employers/prior/taxrates-2026.htm",
+   "use": "https://dwd.wisconsin.gov/ui/employer/prior/taxrates-2026",
+   "kind": "moved",
+   "reason": "Wisconsin DWD redesign moved the 2026 UI tax rate schedule from /ui/employers/prior/taxrates-2026.htm to /ui/employer/prior/taxrates-2026.",
+   "verified": "2026-11-29",
+   "expect": [
+    "2026 Tax Rates",
+    "Schedule D",
+    "New Employer Rate"
+   ]
+  },
+  {
+   "original": "https://dwd.wisconsin.gov/ui/employers/taxrates/",
+   "use": "https://dwd.wisconsin.gov/ui/employer/taxrates",
+   "kind": "moved",
+   "reason": "Wisconsin DWD redesign moved the current UI tax rate schedule from /ui/employers/taxrates/ to /ui/employer/taxrates (currently the 2027 schedule).",
+   "verified": "2026-11-29",
+   "expect": [
+    "Tax Rates",
+    "Schedule D",
+    "New Employer Rates"
+   ]
+  },
+  {
+   "original": "https://ecode360.com/47868045",
+   "use": "https://www.glendale.co.us/355/Occupational-Privilege-Tax",
+   "kind": "official_mirror",
+   "reason": "ecode360 mirror of Glendale CO Ch. 3.21 Occupational Privilege Tax; official City of Glendale page describing the tax (full code text only on ecode360).",
+   "verified": "2026-11-29",
+   "expect": [
+    "Occupational Privilege Tax",
+    "$750"
+   ]
+  },
+  {
+   "original": "https://jfs.ohio.gov/unemployment-services/",
+   "use": "https://jfs.ohio.gov/unemployment-services",
+   "kind": "moved",
+   "reason": "ODJFS Unemployment Services page now lives at the same path without the trailing slash (the slash form returns 404).",
+   "verified": "2026-11-29",
+   "expect": [
+    "Unemployment Services",
+    "UI Tax Account"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/alabama/title-45/chapter-44/article-24/part-5/subpart-2/section-45-44-244-31/",
+   "use": "https://alison.legislature.state.al.us/code-of-alabama?section=45-44-244.31",
+   "kind": "official_mirror",
+   "reason": "Justia mirror (Cloudflare-blocked) replaced by the Alabama Legislature's official Code of Alabama page for Section 45-44-244.31 (Macon County occupational tax).",
+   "verified": "2026-11-29",
+   "expect": [
+    "occupational tax",
+    "Macon County"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/alabama/title-6/chapter-10/article-1/division-1/section-6-10-7/",
+   "use": "https://alison.legislature.state.al.us/code-of-alabama?section=6-10-7",
+   "kind": "official_mirror",
+   "reason": "Justia mirror replaced by the Alabama Legislature's official Code of Alabama page for Section 6-10-7 (wage garnishment exemption).",
+   "verified": "2026-11-29",
+   "expect": [
+    "Section 6-10-7",
+    "75 percent"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/colorado/2020/title-13/article-54/section-13-54-104/",
+   "use": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-13.pdf",
+   "kind": "official_mirror",
+   "reason": "Justia mirror (2020 edition) is Cloudflare-blocked; the Colorado Office of Legislative Legal Services publishes Colorado Revised Statutes 2024 Title 13 as a single PDF that contains 13-54-104 (restrictions on garnishment). Whole-title PDF, current edition rather than 2020.",
+   "verified": "2026-11-29",
+   "expect": [
+    "13-54-104",
+    "garnishment"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/connecticut/title-52/chapter-906/section-52-361a/",
+   "use": "https://cga.ct.gov/current/pub/chap_906.htm",
+   "kind": "official_mirror",
+   "reason": "Justia mirror replaced by the Connecticut General Assembly's official Chapter 906 page, which contains Sec. 52-361a (single-section permalink does not exist; chapter page is the official equivalent).",
+   "verified": "2026-11-29",
+   "expect": [
+    "Sec. 52-361a",
+    "wages"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/hawaii/2022/title-14/chapter-235/section-235-2-4/",
+   "use": "https://data.capitol.hawaii.gov/hrscurrent/Vol04_Ch0201-0257/HRS0235/HRS_0235-0002_0004.htm",
+   "kind": "official_mirror",
+   "reason": "Justia mirror replaced by the Hawaii State Legislature's official current HRS section 235-2.4 (same file as capitol.hawaii.gov, served from the legislature's data.capitol.hawaii.gov host because www.capitol.hawaii.gov returns a 403 challenge).",
+   "verified": "2026-11-29",
+   "expect": [
+    "235-2.4",
+    "Internal Revenue Code"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/illinois/chapter-35/act-35-ilcs-5/article-2/",
+   "use": "https://www.ilga.gov/legislation/ilcs/ilcs4.asp?DocName=003500050HArt%2E+2&ActID=577&ChapterID=8",
+   "kind": "official_mirror",
+   "reason": "Justia mirror replaced by the Illinois General Assembly's official ILCS page for 35 ILCS 5 (Illinois Income Tax Act), Article 2 - Tax Imposed.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Illinois Income Tax Act",
+    "Article 2 - Tax Imposed"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/indiana/title-24/article-4-5/chapter-5/section-24-4-5-5-105/",
+   "use": "https://iga.in.gov/ic/2025/Title_24/Article_4.5/Chapter_5.pdf",
+   "kind": "official_mirror",
+   "reason": "Justia mirror replaced by the Indiana General Assembly's official 2025 Indiana Code PDF for IC 24-4.5 Chapter 5, which contains IC 24-4.5-5-105 (garnishment limits).",
+   "verified": "2026-11-29",
+   "expect": [
+    "24-4.5-5-105",
+    "garnishment"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/indiana/title-6/article-3/chapter-1/section-6-3-1-3-5/",
+   "use": "https://iga.in.gov/ic/2025/Title_6/Article_3/Chapter_1.pdf",
+   "kind": "official_mirror",
+   "reason": "Justia mirror replaced by the Indiana General Assembly's official 2025 Indiana Code PDF for IC 6-3 Chapter 1, which contains IC 6-3-1-3.5 (adjusted gross income definition).",
+   "verified": "2026-11-29",
+   "expect": [
+    "6-3-1-3.5",
+    "adjusted gross income"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/indiana/title-6/article-3/chapter-2/section-6-3-2-1",
+   "use": "https://iga.in.gov/ic/2025/Title_6/Article_3/Chapter_2.pdf",
+   "kind": "official_mirror",
+   "reason": "Justia mirror replaced by the Indiana General Assembly's official 2025 Indiana Code PDF for IC 6-3 Chapter 2, which contains IC 6-3-2-1 (adjusted gross income tax rate).",
+   "verified": "2026-11-29",
+   "expect": [
+    "6-3-2-1",
+    "adjusted gross income"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/louisiana/2014/code-revisedstatutes/title-13/rs-13-3881/",
+   "use": "https://legis.la.gov/Legis/Law.aspx?d=77632",
+   "kind": "official_mirror",
+   "reason": "Justia mirror replaced by the Louisiana Legislature's official page for R.S. 13:3881 (general exemptions from seizure).",
+   "verified": "2026-11-29",
+   "expect": [
+    "3881",
+    "exempt from seizure"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/missouri/2022/title-xxxvi/chapter-525/section-525-030/",
+   "use": "https://revisor.mo.gov/main/OneSection.aspx?section=525.030",
+   "kind": "official_mirror",
+   "reason": "Justia mirror replaced by the Missouri Revisor of Statutes' official page for RSMo 525.030 (garnishment).",
+   "verified": "2026-11-29",
+   "expect": [
+    "525.030",
+    "garnish"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/nebraska/2013/chapter-25/statute-25-1558/",
+   "use": "https://nebraskalegislature.gov/laws/statutes.php?statute=25-1558",
+   "kind": "official_mirror",
+   "reason": "Justia mirror replaced by the Nebraska Legislature's official page for Neb. Rev. Stat. 25-1558.",
+   "verified": "2026-11-29",
+   "expect": [
+    "25-1558"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/nevada/2025/chapter-31/statute-31-295/",
+   "use": "https://www.leg.state.nv.us/nrs/nrs-031.html",
+   "kind": "official_mirror",
+   "reason": "Justia mirror replaced by the Nevada Legislature's official NRS Chapter 31 page, which contains NRS 31.295 (chapter page is the official equivalent; anchor #NRS031Sec295).",
+   "verified": "2026-11-29",
+   "expect": [
+    "NRS 31.295",
+    "31.295"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/new-jersey/title-2a/section-2a-17-56/",
+   "use": "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/112/542",
+   "kind": "official_mirror",
+   "reason": "Justia mirror is behind a Cloudflare challenge; official page: N.J.S.A. 2A:17-56 on the NJ Legislature's statutes database.",
+   "verified": "2026-11-29",
+   "expect": [
+    "2A:17-56",
+    "execution"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/new-mexico/chapter-35/article-12/section-35-12-7/",
+   "use": "https://nmonesource.com/nmos/nmsa-unanno/en/18535/1/document.do",
+   "kind": "official_mirror",
+   "reason": "Justia mirror is behind a Cloudflare challenge; official page: NMSA 1978 Chapter 35 (unannotated PDF, includes 35-12-7) on NMOneSource, the official NM Compilation Commission publisher; chapter-level document, not a single-section page.",
+   "verified": "2026-11-29",
+   "expect": [
+    "35-12-7",
+    "Garnishment; exemptions"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/new-mexico/chapter-7/article-2/section-7-2-2",
+   "use": "https://nmonesource.com/nmos/nmsa-unanno/en/18507/1/document.do",
+   "kind": "official_mirror",
+   "reason": "Justia mirror is Cloudflare-blocked; NMOneSource (official NM Compilation Commission publisher) hosts NMSA 1978 Chapter 7 (Taxation, unannotated) which contains 7-2-2 (Income Tax Act definitions). Whole-chapter document (very large).",
+   "verified": "2026-11-29",
+   "expect": [
+    "7-2-2",
+    "Income Tax Act"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/oklahoma/2021/title-68/section-68-2358/",
+   "use": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=92616",
+   "kind": "official_mirror",
+   "reason": "Justia mirror is behind a Cloudflare challenge; official page: 68 O.S. 2358 on OSCN (current version, includes the 2027 amendment; Justia copy was the 2021 edition).",
+   "verified": "2026-11-29",
+   "expect": [
+    "2358",
+    "Oklahoma taxable income"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/oklahoma/title-12/section-12-1171-1/",
+   "use": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=94456",
+   "kind": "official_mirror",
+   "reason": "Justia mirror is behind a Cloudflare challenge; official page: 12 O.S. 1171.1 on OSCN (Oklahoma Supreme Court Network, official Oklahoma Statutes publisher).",
+   "verified": "2026-11-29",
+   "expect": [
+    "1171.1",
+    "Garnishment"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/pennsylvania/title-42/chapter-81/section-8127/",
+   "use": "https://www.palegis.us/statutes/consolidated/view-statute?iFrame=true&txtType=HTM&ttl=42&div=0&chapter=81&sctn=27&subsctn=0",
+   "kind": "official_mirror",
+   "reason": "Justia mirror is behind a Cloudflare challenge; official page: 42 Pa.C.S. 8127 (Wages, salaries and commissions) on the PA General Assembly's palegis.us statute viewer (direct statute-text frame).",
+   "verified": "2026-11-29",
+   "expect": [
+    "8127",
+    "wages"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/rhode-island/title-10/chapter-10-5/section-10-5-8/",
+   "use": "https://webserver.rilegislature.gov/Statutes/TITLE10/10-5/10-5-8.htm",
+   "kind": "official_mirror",
+   "reason": "Justia mirror is behind a Cloudflare challenge; official page: Rhode Island General Laws 10-5-8 on the RI Legislature's official statutes server.",
+   "verified": "2026-11-29",
+   "expect": [
+    "10-5-8",
+    "wages"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/south-carolina/title-12/chapter-6/section-12-6-1120/",
+   "use": "https://www.scstatehouse.gov/code/t12c006.php",
+   "kind": "official_mirror",
+   "reason": "Justia mirror is behind a Cloudflare challenge; official page: SC Code Title 12 Chapter 6 page on scstatehouse.gov, which contains Section 12-6-1120.",
+   "verified": "2026-11-29",
+   "expect": [
+    "12-6-1120",
+    "taxable income"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/south-dakota/title-21/chapter-18/section-21-18-51/",
+   "use": "https://sdlegislature.gov/Statutes/21-18-51",
+   "kind": "official_mirror",
+   "reason": "Justia mirror is behind a Cloudflare challenge; official page: SDCL 21-18-51 on the South Dakota Legislature's statute site.",
+   "verified": "2026-11-29",
+   "expect": [
+    "21-18-51",
+    "garnish"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/vermont/title-32/chapter-151/section-5825/",
+   "use": "https://legislature.vermont.gov/statutes/section/32/151/05825",
+   "kind": "official_mirror",
+   "reason": "Justia mirror is behind a Cloudflare challenge; official page: 32 V.S.A. 5825 on the Vermont Legislature's statute site.",
+   "verified": "2026-11-29",
+   "expect": [
+    "5825",
+    "tax"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/washington/2005/title6/6.27.150.html",
+   "use": "https://app.leg.wa.gov/RCW/default.aspx?cite=6.27.150",
+   "kind": "official_mirror",
+   "reason": "Justia mirror is behind a Cloudflare challenge; official page: RCW 6.27.150 (current text) on the WA Legislature's official RCW site; Justia copy was the 2005 version.",
+   "verified": "2026-11-29",
+   "expect": [
+    "6.27.150",
+    "garnish"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/codes/wyoming/title-1/chapter-15/article-4/section-1-15-408/",
+   "use": "https://statutes.wyoleg.gov/NXT/gateway.dll/2026%20Wyoming%20Statutes/2026%20Titles/1/29/33?f=templates&fn=document-frameset.htm",
+   "kind": "official_mirror",
+   "reason": "Justia mirror is behind a Cloudflare challenge; official page: 2026 Wyoming Statutes Title 1 Chapter 15 Article 4 (Garnishment) on the Wyoming Legislature's statute site, which contains 1-15-408.",
+   "verified": "2026-11-29",
+   "expect": [
+    "1-15-408",
+    "garnish"
+   ]
+  },
+  {
+   "original": "https://law.justia.com/constitution/maine/consar9.html",
+   "use": "https://legislature.maine.gov/ros/LawsOfMaine/App/views/constitution.html",
+   "kind": "official_mirror",
+   "reason": "Justia mirror is behind a Cloudflare challenge; official page: Constitution of the State of Maine (full text, includes Art. IX Sec. 9) on legislature.maine.gov.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Power of taxation",
+    "suspend or surrender"
+   ]
+  },
+  {
+   "original": "https://library.municode.com/al/gadsden/codes/code_of_ordinances",
+   "use": "https://www.cityofgadsden.com/175/Revenue",
+   "kind": "official_mirror",
+   "reason": "Municode mirror of Gadsden AL Code Ch. 74 Art. IV (Sec. 74-112); official City of Gadsden Revenue Department page for occupational license fees (rate itself is only in the Municode code text).",
+   "verified": "2026-11-29",
+   "expect": [
+    "Occupational License Fee",
+    "Revenue"
+   ]
+  },
+  {
+   "original": "https://library.municode.com/co/greenwood_village/codes/municipal_code?nodeId=CH4REFI_ART7EMOCPRTA_S4-7-20DE",
+   "use": "https://www.greenwoodvillage.com/1220/Occupational-Privilege-Tax-OPT",
+   "kind": "official_mirror",
+   "reason": "Municode mirror of Greenwood Village OPT ordinance; official City page describing the Occupational Privilege Tax ($2 employee/$2 employer, $250 threshold).",
+   "verified": "2026-11-29",
+   "expect": [
+    "Occupational Privilege Tax",
+    "$250"
+   ]
+  },
+  {
+   "original": "https://library.municode.com/co/sheridan/codes/code_of_ordinances?nodeId=PTIICOOR_CH62REFI_ARTVIOCPRTA_S62-244EXREDE",
+   "use": "https://ci.sheridan.co.us/288/Occupational-Privilege-Tax",
+   "kind": "official_mirror",
+   "reason": "Municode mirror of Sheridan CO OPT ordinance (Sec. 62-244); official City of Sheridan page stating the $3 employee/$3 employer monthly tax.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Occupational Privilege Tax",
+    "$3"
+   ]
+  },
+  {
+   "original": "https://library.municode.com/ky/hickman/codes/code_of_ordinances?nodeId=COOR_CH14LIBURE_ARTIIOCLITA",
+   "use": "https://cityofhickman.org/wp-content/uploads/sites/130/2025/04/Payroll_Tax_Form.pdf",
+   "kind": "official_mirror",
+   "reason": "Municode mirror of Hickman KY Ch. 14 occupational license tax; official City of Hickman quarterly license-fee-withheld return (1.75% payroll tax). Ordinance text itself only on Municode.",
+   "verified": "2026-11-29",
+   "expect": [
+    "QUARTERLY RETURN",
+    "1.75%"
+   ]
+  },
+  {
+   "original": "https://library.municode.com/ky/mayfield/codes/code_of_ordinances?nodeId=COOR_CH9OCLITARE_ARTIIOCLITA_S9-42EANEPRTAPARE",
+   "use": "https://cms2.revize.com/revize/cityofmayfield/Documents/Departments/City%20Clerk/Occupational%20Tax%20Account2.pdf",
+   "kind": "official_mirror",
+   "reason": "Municode mirror of Mayfield KY Sec. 9-42 earnings tax; official City of Mayfield (city clerk) occupational tax account registration stating the 1.9% withholding rate. Ordinance text itself only on Municode.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Occupational Tax",
+    "1.9%"
+   ]
+  },
+  {
+   "original": "https://maps.ohio.gov/arcgis/rest/services/Tax/JEDDJEDZ",
+   "use": "https://maps.ohio.gov/arcgis/rest/services/Hosted/JEDDJEDZ/FeatureServer",
+   "kind": "moved",
+   "reason": "The Ohio JEDD/JEDZ boundary layer (Dept. of Taxation/OGRIP) moved from the Tax folder to the Hosted/JEDDJEDZ FeatureServer REST service.",
+   "verified": "2026-11-29",
+   "expect": [
+    "JEDDJEDZ",
+    "Joint Economic Development"
+   ]
+  },
+  {
+   "original": "https://michigan.gov/leo/news/2026/11/09",
+   "use": "https://www.michigan.gov/leo/news",
+   "kind": "replaced",
+   "reason": "The dated LEO news URL 404s; the only official equivalent is the LEO 'News from LEO Agencies' index page.",
+   "verified": "2026-11-29",
+   "expect": [
+    "News from LEO Agencies"
+   ]
+  },
+  {
+   "original": "https://morgantownwv.gov/310/Safe-Streets-Safe-Community",
+   "use": "https://www.morgantownwv.gov/DocumentCenter/View/539/Ordinance-745-PDF",
+   "kind": "replaced",
+   "reason": "The City of Morgantown retired the Safe Streets Safe Community page; the official successor is Ordinance 745 (City Code Article 745) establishing the $3/week municipal service fee.",
+   "verified": "2026-11-29",
+   "expect": [
+    "745",
+    "Service Fee"
+   ]
+  },
+  {
+   "original": "https://mtrevenue.gov/publications/",
+   "use": "https://revenue.mt.gov/resources/",
+   "kind": "moved",
+   "reason": "Montana Department of Revenue now publishes at revenue.mt.gov; its Resources page has the Publications section (the mtrevenue.gov/publications/ path is WAF-blocked).",
+   "verified": "2026-11-29",
+   "expect": [
+    "Publications",
+    "Revenue"
+   ]
+  },
+  {
+   "original": "https://mytax.dor.mo.gov/",
+   "use": "https://mytax.mo.gov/rptp/portal/home",
+   "kind": "moved",
+   "reason": "Missouri DOR's MyTax portal moved from mytax.dor.mo.gov (no longer resolves) to mytax.mo.gov.",
+   "verified": "2026-11-29",
+   "expect": [
+    "MyTax"
+   ]
+  },
+  {
+   "original": "https://mytax.illinois.gov/",
+   "use": "https://tax.illinois.gov/",
+   "kind": "replaced",
+   "reason": "mytax.illinois.gov returns HTTP 503 to our capture stack; the Illinois Department of Revenue home page (tax.illinois.gov) describes and links MyTax Illinois, its online account system.",
+   "verified": "2026-11-29",
+   "expect": [
+    "MyTax Illinois"
+   ]
+  },
+  {
+   "original": "https://newyork.public.law/laws/n.y._civil_practice_law_%26_rules_section_5231",
+   "use": "https://www.nysenate.gov/legislation/laws/CVP/5231",
+   "kind": "official_mirror",
+   "reason": "public.law mirror; official NY Senate Open Legislation text of CPLR 5231.",
+   "verified": "2026-11-29",
+   "expect": [
+    "5231",
+    "income execution"
+   ]
+  },
+  {
+   "original": "https://oklahoma.gov/.../511-TX.pdf",
+   "use": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/individuals/current/511-TX.pdf",
+   "kind": "moved",
+   "reason": "Placeholder URL with '...'; the real document is Oklahoma Tax Commission Form 511-TX, Credit for Tax Paid to Another State, at the content/dam forms/individuals/current path.",
+   "verified": "2026-11-29",
+   "expect": [
+    "511-TX",
+    "Credit for Tax Paid to Another State"
+   ]
+  },
+  {
+   "original": "https://oklahoma.gov/tax/businesses/withholding-tax.html",
+   "use": "https://www.oklahoma.gov/content/dam/ok/en/tax/documents/resources/publications/businesses/withholding-tables/WHTables-2026.pdf",
+   "kind": "replaced",
+   "reason": "OTC retired the withholding-tax.html page; the cited OW-2 percentage-method tables are published as the 2026 Packet OW-2 withholding tables PDF.",
+   "verified": "2026-11-29",
+   "expect": [
+    "OW-2",
+    "4.50%"
+   ]
+  },
+  {
+   "original": "https://oregon.public.law/statutes/ors_18.385",
+   "use": "https://www.oregonlegislature.gov/bills_laws/ors/ors018.html",
+   "kind": "official_mirror",
+   "reason": "public.law mirror; official Oregon Legislature ORS chapter 18 page containing ORS 18.385.",
+   "verified": "2026-11-29",
+   "expect": [
+    "18.385",
+    "exempt"
+   ]
+  },
+  {
+   "original": "https://oregon.public.law/statutes/ors_25.414",
+   "use": "https://www.oregonlegislature.gov/bills_laws/ors/ors025.html",
+   "kind": "official_mirror",
+   "reason": "public.law mirror; official Oregon Legislature ORS chapter 25 page containing ORS 25.414.",
+   "verified": "2026-11-29",
+   "expect": [
+    "25.414",
+    "withholding"
+   ]
+  },
+  {
+   "original": "https://otr.cfo.dc.gov/page/income-tax-withholding-instructions-and-tables",
+   "use": "https://otr.cfo.dc.gov/sites/default/files/dc/sites/otr/publication/attachments/2018%20FR-230_12.13.17.pdf",
+   "kind": "replaced",
+   "reason": "The OTR index page is WAF-blocked; OTR has published no withholding tables since 2018, so the FR-230 'Income Tax Withholding Instructions and Tables' PDF (2018) is the readable official document for the same subject.",
+   "verified": "2026-11-29",
+   "expect": [
+    "FR-230",
+    "Withholding"
+   ]
+  },
+  {
+   "original": "https://otr.cfo.dc.gov/page/withholding-tax-forms-and-publications",
+   "use": "https://otr.cfo.dc.gov/page/withholding-tax-forms",
+   "kind": "moved",
+   "reason": "OTR's withholding forms page is now at /page/withholding-tax-forms (old '-and-publications' path is WAF-blocked).",
+   "verified": "2026-11-29",
+   "expect": [
+    "Withholding",
+    "FR-900"
+   ]
+  },
+  {
+   "original": "https://plainstatute.com/wage-garnishment/maryland",
+   "use": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?section=15-601.1&article=gcl",
+   "kind": "official_mirror",
+   "reason": "plainstatute.com (HTTP 402); official Maryland General Assembly text of Commercial Law 15-601.1 (the section is in the Commercial Law article, not Courts & Judicial Proceedings) (wage garnishment exemption).",
+   "verified": "2026-11-29",
+   "expect": [
+    "15",
+    "601.1",
+    "disposable wages"
+   ]
+  },
+  {
+   "original": "https://portal.maine.gov/newhire/",
+   "use": "https://me-newhire.com/",
+   "kind": "moved",
+   "reason": "Maine's New Hire Reporting Center now runs at me-newhire.com (the state's official employer new-hire reporting site); portal.maine.gov/newhire returns 403 to our stack.",
+   "verified": "2026-11-29",
+   "expect": [
+    "New Hire"
+   ]
+  },
+  {
+   "original": "https://revenue.wv.gov/homerule",
+   "use": "https://revenue.wv.gov/west-virginia-municipal-home-rule-program",
+   "kind": "moved",
+   "reason": "WV Department of Revenue Municipal Home Rule page moved to /west-virginia-municipal-home-rule-program.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Home Rule",
+    "8-1-5a"
+   ]
+  },
+  {
+   "original": "https://sos.ms.gov/ACCode/00000158c.pdf",
+   "use": "https://www.sos.ms.gov/adminsearch/ACCode/00000158c.pdf",
+   "kind": "moved",
+   "reason": "Mississippi SOS Administrative Code PDF (Title 35 Part III, incl. Subpart 11 Withholding) moved to www.sos.ms.gov/adminsearch/ACCode/.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Withholding",
+    "35.III.11"
+   ]
+  },
+  {
+   "original": "https://ssa.gov/bso",
+   "use": "https://www.ssa.gov/bso",
+   "kind": "moved",
+   "reason": "The bare ssa.gov host does not answer; the same page is served from www.ssa.gov",
+   "verified": "2026-11-29",
+   "expect": [
+    "Business Services Online"
+   ]
+  },
+  {
+   "original": "https://ssa.gov/employer/EFW2&EFW2C.htm",
+   "use": "https://www.ssa.gov/employer/EFW2&EFW2C.htm",
+   "kind": "moved",
+   "reason": "Same SSA page; the bare ssa.gov host times out, the www.ssa.gov host serves it.",
+   "verified": "2026-11-29",
+   "expect": [
+    "EFW2",
+    "W-2"
+   ]
+  },
+  {
+   "original": "https://statecodesfiles.justia.com/kentucky/2025/chapter-141/section-141-019/section-141-019.pdf",
+   "use": "https://apps.legislature.ky.gov/Law/statutes/statute.aspx?id=57914",
+   "kind": "official_mirror",
+   "reason": "Justia mirror is behind a Cloudflare challenge; official page: KRS 141.019 on the Kentucky Legislative Research Commission's statute site.",
+   "verified": "2026-11-29",
+   "expect": [
+    "141.019",
+    "adjusted gross income"
+   ]
+  },
+  {
+   "original": "https://sycamoretownship.org/township-government/economic-development/jedz/",
+   "use": "https://www.sycamoretownship.org/economic-development",
+   "kind": "moved",
+   "reason": "Sycamore Township redesigned its site; JEDD/JEDZ earnings tax information (administered by Madeira, Deer Park, Amberley) is now on /economic-development.",
+   "verified": "2026-11-29",
+   "expect": [
+    "JEDZ",
+    "Deer Park"
+   ]
+  },
+  {
+   "original": "https://tap.idaho.gov/",
+   "use": "https://tap.tax.idaho.gov/",
+   "kind": "moved",
+   "reason": "Idaho State Tax Commission moved Taxpayer Access Point from tap.idaho.gov (no longer resolves) to tap.tax.idaho.gov.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Idaho TAP"
+   ]
+  },
+  {
+   "original": "https://tax.colorado.gov/news",
+   "use": "https://tax.colorado.gov/newsroom",
+   "kind": "moved",
+   "reason": "Colorado DOR news page moved to the Tax Newsroom at /newsroom.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Newsroom"
+   ]
+  },
+  {
+   "original": "https://tax.colorado.gov/revenue-online",
+   "use": "https://www.colorado.gov/revenueonline/_/",
+   "kind": "moved",
+   "reason": "Colorado DOR retired the tax.colorado.gov/revenue-online page (404); Revenue Online is the DOR's own portal at www.colorado.gov/revenueonline (readable by our stack, unlike the Cloudflare-challenged tax.colorado.gov help pages).",
+   "verified": "2026-11-29",
+   "expect": [
+    "Revenue Online"
+   ]
+  },
+  {
+   "original": "https://tax.utah.gov/forms/pubs/pub-14.pdf",
+   "use": "https://files.tax.utah.gov/tax/forms/pubs/pub-14.pdf",
+   "kind": "moved",
+   "reason": "Utah State Tax Commission publication PDFs moved to files.tax.utah.gov; this is Pub 14 Withholding Tax Guide (Rev. 4/26).",
+   "verified": "2026-11-29",
+   "expect": [
+    "Withholding Tax Guide",
+    "Publication 14"
+   ]
+  },
+  {
+   "original": "https://texas.public.law/statutes/tex._fam._code_section_101.010",
+   "use": "https://statutes.capitol.texas.gov/Docs/FA/htm/FA.101.htm",
+   "kind": "official_mirror",
+   "reason": "public.law mirror; official Texas Statutes (capitol.texas.gov) Family Code Chapter 101 containing Sec. 101.010.",
+   "verified": "2026-11-29",
+   "expect": [
+    "101.010",
+    "Obligee"
+   ]
+  },
+  {
+   "original": "https://texas.public.law/statutes/tex._fam._code_section_158.009",
+   "use": "https://statutes.capitol.texas.gov/Docs/FA/htm/FA.158.htm",
+   "kind": "official_mirror",
+   "reason": "public.law mirror; official Texas Statutes Family Code Chapter 158 containing Sec. 158.009.",
+   "verified": "2026-11-29",
+   "expect": [
+    "158.009",
+    "Withholding"
+   ]
+  },
+  {
+   "original": "https://texas.public.law/statutes/tex._fam._code_section_158.207",
+   "use": "https://statutes.capitol.texas.gov/Docs/FA/htm/FA.158.htm",
+   "kind": "official_mirror",
+   "reason": "public.law mirror; official Texas Statutes Family Code Chapter 158 containing Sec. 158.207.",
+   "verified": "2026-11-29",
+   "expect": [
+    "158.207",
+    "Withholding"
+   ]
+  },
+  {
+   "original": "https://tn.gov/content/dam/",
+   "use": "https://www.tn.gov/content/dam/tn/workforce/documents/employers/Premium_Rate_Chart.pdf",
+   "kind": "moved",
+   "reason": "Truncated placeholder URL; the document cited by the TN notes is the TN Department of Labor's Premium_Rate_Chart.pdf (UI premium rate tables) under tn.gov/content/dam/tn/workforce/documents/employers/.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Premium",
+    "Table"
+   ]
+  },
+  {
+   "original": "https://ustax.tools/oklahoma-tax-brackets-2026/",
+   "use": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/publications/software-developers/2026MeFDeveloperGuide.pdf",
+   "kind": "replaced",
+   "reason": "ustax.tools is a third-party site behind a bot challenge; the Oklahoma Tax Commission's tax-year-2026 MeF guide has Appendix C, Oklahoma Tax Rate Schedules for 2026 (0/2.5/3.5/4.5%).",
+   "verified": "2026-11-29",
+   "expect": [
+    "OKLAHOMA TAX RATE SCHEDULES",
+    "Tax Year 2026"
+   ]
+  },
+  {
+   "original": "https://wcd.oregon.gov/laws/Documents/New_rules/070",
+   "use": "https://wcd.oregon.gov/laws/Documents/New_rules/070%20WBF%20-%20January%201%2c%202026/70-25054-rule-notice-and-rules.pdf",
+   "kind": "moved",
+   "reason": "The truncated Oregon WCD New_rules/070 path is the OAR 436-070 Workers' Benefit Fund assessment rule folder; this is the 2026 (effective Jan 1, 2026) rule document setting the 1.8 cent/hour rate.",
+   "verified": "2026-11-29",
+   "expect": [
+    "436-070-0010",
+    "Workers"
+   ]
+  },
+  {
+   "original": "https://web.sos.ky.gov/occupationaltax",
+   "use": "https://onestop.ky.gov/manage/Pages/taxes.aspx",
+   "kind": "replaced",
+   "reason": "web.sos.ky.gov times out from our egress; the Kentucky Business One Stop (state portal) Local Business Taxes page describes and links the KRS 67.766 occupational license tax forms database.",
+   "verified": "2026-11-29",
+   "expect": [
+    "occupational",
+    "67.766"
+   ]
+  },
+  {
+   "original": "https://www.amberleyvillage.org/sites/g/files/vyhlif8491/f/uploads/jedz-business-letter.pdf",
+   "use": "https://amberleyvillage.org/Documents/Departments/Tax/Joint%20Economic%20Development%20Zone/jedz-business-letter.pdf",
+   "kind": "moved",
+   "reason": "Amberley Village redesigned its site; the Kenwood Southwest JEDZ business letter is now under /Documents/Departments/Tax/Joint Economic Development Zone/.",
+   "verified": "2026-11-29",
+   "expect": [
+    "JEDZ",
+    "Amberley"
+   ]
+  },
+  {
+   "original": "https://www.auroragov.org/business_services/taxes__licensing/occupational_privilege_tax",
+   "use": "https://www.auroragov.org/business_services/taxes/occupational_privilege_tax",
+   "kind": "moved",
+   "reason": "City of Aurora moved its Occupational Privilege Tax page from taxes__licensing to taxes (page covers the repeal effective Jan 1, 2025).",
+   "verified": "2026-11-29",
+   "expect": [
+    "Occupational Privilege Tax",
+    "repeal"
+   ]
+  },
+  {
+   "original": "https://www.capitol.hawaii.gov/hrscurrent/Vol13_Ch0601-0676/HRS0652/HRS_0652-0001.htm",
+   "use": "https://data.capitol.hawaii.gov/hrscurrent/Vol13_Ch0601-0676/HRS0652/HRS_0652-0001.htm",
+   "kind": "moved",
+   "reason": "Same HRS 652-1 page on the Hawaii Legislature's data.capitol.hawaii.gov host (www.capitol.hawaii.gov returns 403).",
+   "verified": "2026-11-29",
+   "expect": [
+    "652-1"
+   ]
+  },
+  {
+   "original": "https://www.cityofgrayling.org/downloads/2024_employer_withholding_booklet_2.pdf",
+   "use": "https://www.cityofgrayling.org/incometax",
+   "kind": "replaced",
+   "reason": "City of Grayling removed the 2024 employer withholding booklet PDF; the official Income Tax Department page now carries the current withholding/filing instructions.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Income Tax",
+    "Grayling"
+   ]
+  },
+  {
+   "original": "https://www.cityofgrayling.org/downloads/grss4_employer_withholding_registration.pdf",
+   "use": "https://www.cityofgrayling.org/incometax",
+   "kind": "replaced",
+   "reason": "Grayling's old G-SS-4 employer withholding registration PDF was removed from its downloads folder; the city's current Income Tax Department page (employer withholding accounts, mailing address, forms contact) is the only readable official page (the Forms & Permits page renders empty), so it is an index-level replacement.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Income Tax",
+    "Withholding"
+   ]
+  },
+  {
+   "original": "https://www.congress.gov/bill/119th-congress/house-bill/1",
+   "use": "https://www.govinfo.gov/content/pkg/BILLS-119hr1enr/html/BILLS-119hr1enr.htm",
+   "kind": "replaced",
+   "reason": "congress.gov bill page is bot-challenged; GovInfo (GPO) publishes the enrolled text of H.R. 1 (119th Congress).",
+   "verified": "2026-11-29",
+   "expect": [
+    "H. R. 1"
+   ]
+  },
+  {
+   "original": "https://www.daviessky.org/departments/finance/occupational-taxbusiness-license/",
+   "use": "https://www.owensboro.org/departments/finance",
+   "kind": "replaced",
+   "reason": "daviessky.org is bot-challenged; Daviess County Fiscal Court contracts the City of Owensboro to administer occupational tax, and the City of Owensboro Finance page (official city site, linked from the county page) is the readable equivalent.",
+   "verified": "2026-11-29",
+   "expect": [
+    "occupational"
+   ]
+  },
+  {
+   "original": "https://www.delawareohio.net/government/departments/income-tax/berkshire-jedd/employers",
+   "use": "https://www.cityofdelawareoh.gov/Government/Departments/Income-Tax/Berkshire-Township-JEDD-Taxes",
+   "kind": "moved",
+   "reason": "delawareohio.net now redirects to cityofdelawareoh.gov; the Berkshire Township JEDD taxes page (with employer section) is the current official page.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Berkshire",
+    "JEDD"
+   ]
+  },
+  {
+   "original": "https://www.dol.gov/agencies/whd/overtime/rulemaking",
+   "use": "https://www.dol.gov/agencies/whd/overtime",
+   "kind": "replaced",
+   "reason": "The WHD overtime rulemaking subpage is WAF-blocked; the parent WHD Overtime page (readable) covers the overtime rule and links to the rulemaking history.",
+   "verified": "2026-11-29",
+   "expect": [
+    "overtime",
+    "rule"
+   ]
+  },
+  {
+   "original": "https://www.dol.ks.gov/KansasEmployer.aspx",
+   "use": "https://www.dol.ks.gov/employers/employer-services/unemployment-tax",
+   "kind": "replaced",
+   "reason": "Kansas DOL retired the .aspx employer page after its site redesign; the Employer Services > Unemployment Tax page is the successor.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Unemployment Tax",
+    "employer"
+   ]
+  },
+  {
+   "original": "https://www.dws.arkansas.gov/employers/",
+   "use": "https://reemployment.arkansas.gov/employer-services/",
+   "kind": "replaced",
+   "reason": "Arkansas DWS moved UI employer services to the Division of Reemployment site (the dws.arkansas.gov employer UI page redirects here).",
+   "verified": "2026-11-29",
+   "expect": [
+    "Unemployment Insurance for Employers",
+    "Employer"
+   ]
+  },
+  {
+   "original": "https://www.fcps.net/community/tax-collection-office",
+   "use": "https://resources.finalsite.net/images/v1686316727/fcpsnet/qxykzbgizost0xsrqfaz/collection_procedures.pdf",
+   "kind": "replaced",
+   "reason": "fcps.net is bot-challenged; FCPS's own document host (resources.finalsite.net/fcpsnet) serves the Tax Collection Procedures and Regulations for the 0.5% Occupational License Tax, the document the Tax Collection Office page is built around.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Fayette County Public Schools",
+    "0.5%"
+   ]
+  },
+  {
+   "original": "https://www.fcps.net/community/tax-collection-office/tax-forms",
+   "use": "https://resources.finalsite.net/images/v1766175508/fcpsnet/zhvuj9odiwv8w4itl0t3/26quarterlies_instructions.pdf",
+   "kind": "replaced",
+   "reason": "fcps.net tax-forms page is bot-challenged; FCPS's own document host serves the 2026 Form 220-221-S (Employer's Return of Occupational License Tax Withheld for Schools) that the page links.",
+   "verified": "2026-11-29",
+   "expect": [
+    "220-221-S",
+    "Occupational License Tax Withheld"
+   ]
+  },
+  {
+   "original": "https://www.grandrapidsmi.gov/files/assets/public/v/1/departments/income-tax/files/withholder/2021-cf-w-3.pdf",
+   "use": "https://www.grandrapidsmi.gov/media/aeynhqst/2021-cf-w-3.pdf",
+   "kind": "moved",
+   "reason": "Grand Rapids site redesign moved the withholder reconciliation form to /media/; this is the same 2021-cf-w-3.pdf linked from the city's Income Tax Guide for Withholders.",
+   "verified": "2026-11-29",
+   "expect": [
+    "GR-W-3",
+    "RECONCILIATION"
+   ]
+  },
+  {
+   "original": "https://www.greenwoodvillage.com/206/Occupational-Privilege-Tax",
+   "use": "https://www.greenwoodvillage.com/1220/Occupational-Privilege-Tax-OPT",
+   "kind": "moved",
+   "reason": "Greenwood Village renumbered its CivicPlus page; the current OPT page is /1220/Occupational-Privilege-Tax-OPT.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Occupational Privilege Tax",
+    "$250"
+   ]
+  },
+  {
+   "original": "https://www.ilga.gov/legislation/ilcs/ilcs4.asp?DocName=073500050K12-803",
+   "use": "https://ilga.gov/Documents/legislation/ilcs/documents/073500050K12-803.htm",
+   "kind": "moved",
+   "reason": "ILGA retired the ilcs4.asp query URL (HTTP 500); the same 735 ILCS 5/12-803 now lives at /Documents/legislation/ilcs/documents/073500050K12-803.htm.",
+   "verified": "2026-11-29",
+   "expect": [
+    "12-803",
+    "wages"
+   ]
+  },
+  {
+   "original": "https://www.irs.gov/pub/irs-prior/p51--2025.pdf",
+   "use": "https://www.irs.gov/pub/irs-prior/p15--2025.pdf",
+   "kind": "replaced",
+   "reason": "IRS discontinued Pub. 51 after 2023 (no 2025 edition); agricultural employer guidance is now in the 2025 Publication 15 (Circular E), including agricultural employers.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Publication 15",
+    "agricultural"
+   ]
+  },
+  {
+   "original": "https://www.jordantax.com/Forms/JTS%20Act%2032%20Presentation.pdf",
+   "use": "https://www.jordantax.com/faqs-employers",
+   "kind": "replaced",
+   "reason": "Jordan Tax Service (the statutory Act 32 Tax Officer for Allegheny Central/Southwest TCDs) retired the old PDF; its current Act 32 Employer FAQs page covers the same Act 32 EIT employer material.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Act 32",
+    "combined"
+   ]
+  },
+  {
+   "original": "https://www.jordantax.com/images/EmployerRequestForPermissionToFileCombinedReturns.pdf",
+   "use": "https://www.jordantax.com/resources/employer-request-for-permission-to-file-combined-returns",
+   "kind": "moved",
+   "reason": "Jordan Tax Service moved the form to its Resources page 'Employer Request for Permission to File Combined Returns'.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Combined Returns"
+   ]
+  },
+  {
+   "original": "https://www.labor.alabama.gov/nh/new-hire.aspx",
+   "use": "https://adol.alabama.gov/employers/alabama-new-hire/",
+   "kind": "moved",
+   "reason": "Alabama Department of Labor moved from labor.alabama.gov to adol.alabama.gov; this is the current Alabama New-Hire page.",
+   "verified": "2026-11-29",
+   "expect": [
+    "New Hire",
+    "New hire reports"
+   ]
+  },
+  {
+   "original": "https://www.labor.ny.gov/home/businesses.php",
+   "use": "https://dol.ny.gov/ui-bus/up-emp",
+   "kind": "replaced",
+   "reason": "NY DOL moved from labor.ny.gov to dol.ny.gov and retired businesses.php; dol.ny.gov/ui-bus/up-emp (reached from dol.ny.gov/employers) is the readable Employer Information page for unemployment insurance.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Employer Information"
+   ]
+  },
+  {
+   "original": "https://www.legalconsumer.com/bankruptcy/bankruptcy-citation.php?CitationID=1078",
+   "use": "https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleIV/Chapter246/Section28",
+   "kind": "official_mirror",
+   "reason": "LegalConsumer mirror of Mass. Gen. Laws ch. 246 sec. 28; official Massachusetts Legislature text.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Section 28",
+    "Wages and pensions"
+   ]
+  },
+  {
+   "original": "https://www.legalconsumer.com/wage-and-hour-law/minimum-wage.php?FIPS=35001",
+   "use": "https://www.bernco.gov/planning/for-business-owners/required-workplace-postings/",
+   "kind": "official_mirror",
+   "reason": "LegalConsumer Bernalillo County NM minimum wage page; official Bernalillo County Planning page stating county and state minimum wage.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Bernalillo County minimum wage",
+    "$12"
+   ]
+  },
+  {
+   "original": "https://www.nhes.nh.gov/services/employers/claimtax.htm",
+   "use": "https://www.nhes.nh.gov/employers/employer-claims-taxes",
+   "kind": "moved",
+   "reason": "NH Employment Security redesigned its site; the old claimtax.htm is now Employer Claims & Taxes.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Employer Claims",
+    "Taxes"
+   ]
+  },
+  {
+   "original": "https://www.nolo.com/legal-encyclopedia/new-jersey-wage-garnishment-laws.html",
+   "use": "https://www.njcourts.gov/sites/default/files/forms/11471_wage_exec_appndx_xi_j.pdf",
+   "kind": "official_mirror",
+   "reason": "Nolo article; official NJ Judiciary Wage Execution order (Appendix XI-J) stating 10%/25%/exemption limits under 15 U.S.C. 1673 and N.J.S.A. 2A:17-56.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Wage Execution",
+    "25% of disposable earnings",
+    "217.50"
+   ]
+  },
+  {
+   "original": "https://www.nolo.com/legal-encyclopedia/utah-wage-garnishment-law.html",
+   "use": "https://le.utah.gov/xcode/Title70C/Chapter7/C70C-7-S103_2014040320140327.html",
+   "kind": "official_mirror",
+   "reason": "Nolo article; official Utah Legislature text of Utah Code 70C-7-103 (limitation on garnishment).",
+   "verified": "2026-11-29",
+   "expect": [
+    "70C-7-103",
+    "Limitation on garnishment"
+   ]
+  },
+  {
+   "original": "https://www.oet.ky.gov/ui/ui.htm",
+   "use": "https://kcc.ky.gov/career/employers/Pages/If-you-are-an-Employer-or-TPA.aspx",
+   "kind": "replaced",
+   "reason": "oet.ky.gov no longer accepts connections; unemployment insurance employer information now lives on the Kentucky Career Center site (kcc.ky.gov) 'If you are an Employer or TPA' page.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Employer"
+   ]
+  },
+  {
+   "original": "https://www.oregon.gov/employ/Businesses/Tax/Pages/default.aspx",
+   "use": "https://www.oregon.gov/employ/Businesses/Pages/Contributions.aspx",
+   "kind": "moved",
+   "reason": "Oregon Employment Department's business tax pages were consolidated into the File/Pay/Amend Payroll Taxes, Contributions page.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Payroll Taxes",
+    "Contributions"
+   ]
+  },
+  {
+   "original": "https://www.oregon.gov/employ/tax",
+   "use": "https://www.oregon.gov/employ/Businesses/Pages/Contributions.aspx",
+   "kind": "moved",
+   "reason": "Oregon Employment Department's /employ/tax shortcut is dead; the File/Pay/Amend Payroll Taxes, Contributions page is the current employer tax page.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Payroll Taxes",
+    "Contributions"
+   ]
+  },
+  {
+   "original": "https://www.pemberville.org/news-and-events/new-income-tax-information",
+   "use": "https://www.pemberville.org/village-services-and-government/tax-info-forms",
+   "kind": "replaced",
+   "reason": "Pemberville retired the news post; its Tax Info & Forms page now carries the income tax information (RITA administration from July 2026, employer withholding forms).",
+   "verified": "2026-11-29",
+   "expect": [
+    "Pemberville",
+    "Tax"
+   ]
+  },
+  {
+   "original": "https://www.tax-rates.org/kentucky/florence-income-tax",
+   "use": "https://florence-ky.gov/businesses/occupational-licenses/",
+   "kind": "replaced",
+   "reason": "tax-rates.org is a third-party site behind a bot challenge; the City of Florence KY's own Occupational Licenses page is the official source for its occupational/payroll license tax.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Occupational License"
+   ]
+  },
+  {
+   "original": "https://www.tax.newmexico.gov/.../FYI-104_2025.pdf",
+   "use": "https://realfile.tax.newmexico.gov/FYI-104.pdf",
+   "kind": "moved",
+   "reason": "Placeholder URL with '...' (and the www.tax.newmexico.gov path 404s); the real document is NM TRD FYI-104 withholding tax tables on the department's realfile host, current-year file.",
+   "verified": "2026-11-29",
+   "expect": [
+    "FYI-104",
+    "withholding"
+   ]
+  },
+  {
+   "original": "https://www.tax.newmexico.gov/governments/wage-withholding-taxes/",
+   "use": "https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/",
+   "kind": "moved",
+   "reason": "New Mexico TRD moved wage withholding information to Businesses > Withholding Tax and Workers Compensation (the replacement for the retired /governments/ path).",
+   "verified": "2026-11-29",
+   "expect": [
+    "Withholding Tax",
+    "Workers Compensation"
+   ]
+  },
+  {
+   "original": "https://www.tuskegeealabama.gov/finance-department/files/occupational-tax-form",
+   "use": "https://www.tuskegeealabama.gov/1325/Forms",
+   "kind": "moved",
+   "reason": "Tuskegee's site now serves the Occupational Tax Form from its CivicPlus Document Center (View/286, a scanned PDF with no text layer the capture stack can verify); the city Forms page that lists it and the occupational tax reconciliation form is an index-level replacement.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Occupational Tax Form",
+    "Reconciliation for Occupational Tax"
+   ]
+  },
+  {
+   "original": "https://www.wilsonvilleoregon.gov/finance/page/transit-payroll-tax-information",
+   "use": "https://wilsonvilleoregon.gov/797/Transit-Payroll-Tax-Information",
+   "kind": "moved",
+   "reason": "Wilsonville's CivicPlus site now serves this page at /797/Transit-Payroll-Tax-Information.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Transit",
+    "Payroll Tax"
+   ]
+  },
+  {
+   "original": "https://www2.labor.idaho.gov/",
+   "use": "https://www.labor.idaho.gov/businesses/unemployment-tax-rates/",
+   "kind": "replaced",
+   "reason": "The www2.labor.idaho.gov portal root returns an empty body; Idaho Department of Labor's Unemployment Tax Rates page (taxable wage base, standard rate, tax arrays through 2026) covers the SUI wage-base/rate subject cited.",
+   "verified": "2026-11-29",
+   "expect": [
+    "Taxable wage base",
+    "Standard rate"
+   ]
+  }
+ ]
+}

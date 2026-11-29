@@ -122,5 +122,15 @@ class HostThrottleTests(unittest.TestCase):
         self.assertGreaterEqual(clock.sleeps[0], 30)
 
 
+class CoolDownTests(unittest.TestCase):
+    def test_cool_down_forgets_slow_downs_and_retry_after_pauses(self):
+        throttle = HostThrottle(min_delay=1.0, jitter=0, host_delays={})
+        throttle.penalize("agency.gov", retry_after=90)
+        self.assertEqual(throttle.current_delay("agency.gov"), 2.0)
+        throttle.cool_down()
+        self.assertEqual(throttle.current_delay("agency.gov"), 1.0)
+        self.assertEqual(throttle.cooldown["agency.gov"], 0)
+
+
 if __name__ == "__main__":
     unittest.main()

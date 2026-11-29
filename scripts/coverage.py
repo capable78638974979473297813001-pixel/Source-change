@@ -36,8 +36,12 @@ KEYED = {
 }
 
 
-def audit(sources, files, keyed=None):
-    """Summarise coverage by area. `keyed` maps a state-keyed file path to {state: [urls]}."""
+def audit(sources, files, keyed=None, extra=None):
+    """Summarise coverage by area. `keyed` maps a state-keyed file path to {state: [urls]}.
+
+    `extra` maps a KEYED area name to {state: urls} verified outside the engine (supplemental
+    official sources), which fill states the engine file lists without any citation.
+    """
     urls_by_file = defaultdict(set)
     for source in sources:
         for path in source.get("files", []):
@@ -75,6 +79,9 @@ def audit(sources, files, keyed=None):
         states = defaultdict(set)
         for path in matching:
             for code, urls in keyed[path].items():
+                states[code].update(urls)
+        for code, urls in (extra or {}).get(name, {}).items():
+            if matching:
                 states[code].update(urls)
         areas[name] = {
             "states": sorted(states),

@@ -223,7 +223,8 @@ class RetryTests(unittest.TestCase):
                 return httpx.Response(status)
 
             result = support.run(fetch(handler))
-            self.assertEqual(len(calls), 1, status)
+            # A refusal is retried once after visiting the site front page; a dead link is not.
+            self.assertEqual(len(calls), 3 if kind == "blocked" else 1, status)
             self.assertEqual((result.failure, result.error), (kind, f"HTTP {status}"))
 
     def test_rate_limiting_slows_the_host_down(self):

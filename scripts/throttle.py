@@ -103,3 +103,9 @@ class HostThrottle:
             self.delay[host] = max(base, self.delay[host] * 0.75)
             if self.delay[host] <= base:
                 del self.delay[host]
+
+    def cool_down(self):
+        """Forget every slow-down and Retry-After pause, e.g. before a second try at failed hosts."""
+        self.delay.clear()
+        self.cooldown.clear()
+        self.next_slot.clear()
