@@ -3,7 +3,6 @@
 import argparse
 import asyncio
 import importlib
-import io
 import json
 import logging
 import os
@@ -12,14 +11,11 @@ import sys
 from collections import Counter
 from datetime import date, datetime
 from decimal import Decimal
-from html.parser import HTMLParser
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from pypdf import PdfReader
-from pypdf.errors import PyPdfError
-
 from capture import Capture
+from documents import read_path, visible
 from inventory import CATEGORIES, clean_url
 
 EASTERN = ZoneInfo("America/New_York")
@@ -38,7 +34,9 @@ CHANGED_VALUES = re.compile(
 SOCIAL_SECURITY = "https://www.ssa.gov/oact/cola/cbb.html"
 MINIMUM_WAGE = "https://www.dol.gov/agencies/whd/minimum-wage"
 GARNISHMENT = "https://www.dol.gov/agencies/whd/fact-sheets/30-cppa"
-FEDERAL_SOURCES = {SOCIAL_SECURITY, MINIMUM_WAGE, GARNISHMENT}
+PAYROLL_TAX_RATES = "https://www.irs.gov/taxtopics/tc751"
+BACKUP_WITHHOLDING = "https://www.irs.gov/businesses/small-businesses-self-employed/backup-withholding"
+FEDERAL_SOURCES = {SOCIAL_SECURITY, MINIMUM_WAGE, GARNISHMENT, PAYROLL_TAX_RATES, BACKUP_WITHHOLDING}
 WAGE_BASE_ROW = re.compile(
     r"<tr\b[^>]*>\s*<td\b[^>]*>\s*(20\d{2})\s*</td>\s*"
     r"<td\b[^>]*>\s*\$?([\d,]+)\s*</td>", re.IGNORECASE,
@@ -54,65 +52,30 @@ GARNISHMENT_STATEMENT = re.compile(
     r".{0,180}?greater than\s+(\d+(?:\.\d+)?)\s+times the federal minimum wage",
     re.IGNORECASE,
 )
-MARKUP = re.compile(r"<(?:!doctype|html|head|body|main|p\b|div\b|table\b|span\b|h[1-6]\b)", re.I)
-MAX_EVIDENCE_BYTES = 8 * 1024 * 1024
-MAX_EVIDENCE_PAGES = 150
+SOCIAL_SECURITY_RATES = re.compile(
+    r"rate for social security is\s*(\d+(?:\.\d+)?)\s*%\s+for the employer and\s*(\d+(?:\.\d+)?)\s*%\s+for the employee",
+    re.IGNORECASE,
+)
+MEDICARE_RATES = re.compile(
+    r"rate for medicare is\s*(\d+(?:\.\d+)?)\s*%\s+for the employer and\s*(\d+(?:\.\d+)?)\s*%\s+for the employee",
+    re.IGNORECASE,
+)
+ADDITIONAL_MEDICARE = re.compile(
+    r"withholding the\s*(\d+(?:\.\d+)?)\s*%\s+additional medicare tax on an individual.s wages paid in excess of"
+    r"\s*\$\s*([\d,]+)", re.IGNORECASE,
+)
+BACKUP_WITHHOLDING_RATE = re.compile(r"withhold at the current rate of\s*(\d+(?:\.\d+)?)\s*percent", re.IGNORECASE)
+NUMBER = re.compile(r"(?<![\w.])-?\d[\d,]*(?:\.\d+)?")
+MAX_LISTED_FIGURES = 25
 
 
-class VisibleText(HTMLParser):
-    HIDDEN = {"script", "style", "template", "svg", "head"}
-    BLOCK = {"br", "p", "div", "section", "li", "tr", "td", "th", "hr", "h1", "h2", "h3", "h4", "h5", "h6"}
-
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.hidden = []
-        self.parts = []
-
-    def handle_starttag(self, tag, attrs):
-        if tag in self.HIDDEN:
-            self.hidden.append(tag)
-        elif not self.hidden and tag in self.BLOCK:
-            self.parts.append(" ")
-
-    def handle_endtag(self, tag):
-        if self.hidden and tag == self.hidden[-1]:
-            self.hidden.pop()
-        elif not self.hidden and tag in self.BLOCK:
-            self.parts.append(" ")
-
-    def handle_data(self, data):
-        if not self.hidden:
-            self.parts.append(data)
-
-
-def visible(text):
-    if MARKUP.search(text[:12000]):
-        parser = VisibleText()
-        parser.feed(text)
-        text = "".join(parser.parts)
-    return " ".join(text.split())
-
-
-def text_of(path):
-    try:
-        if path.stat().st_size > MAX_EVIDENCE_BYTES:
-            return None
-        body = path.read_bytes()
-        if body.startswith(b"%PDF-"):
-            reader = PdfReader(io.BytesIO(body))
-            if len(reader.pages) > MAX_EVIDENCE_PAGES:
-                return None
-            text = " ".join(page.extract_text() or "" for page in reader.pages)
-            return visible(text) if text.strip() else None
-        if b"\0" in body:
-            return None
-        return visible(body.decode("utf-8"))
-    except (OSError, ValueError, KeyError, RuntimeError, PyPdfError):
-        return None
-
-
-def figures(text):
+def figures(text, tabular=False):
     values = set()
+    if tabular:
+        for match in NUMBER.finditer(text):
+            value = Decimal(match.group().replace(",", ""))
+            values.add(format(value.normalize(), "f"))
+        return values
     for match in CHANGED_VALUES.finditer(text):
         value = Decimal(match[match.lastindex].replace(",", ""))
         rendered = format(value.normalize(), "f")
@@ -131,16 +94,19 @@ def possible_changes(report, output):
         if "download" in differences:
             layers.append(differences["download"])
         for layer in layers:
-            before = text_of(output / layer["before"])
-            after = text_of(output / layer["after"])
+            before = read_path(output / layer["before"])
+            after = read_path(output / layer["after"])
             if before is None or after is None:
                 unreadable.append({"url": row["url"], "part": layer["part"]})
                 continue
-            former, current = figures(before), figures(after)
+            tabular = before.tabular or after.tabular
+            former, current = figures(before.text, tabular), figures(after.text, tabular)
             if former != current:
+                removed, added = sorted(former - current), sorted(current - former)
                 possible.append({
-                    "url": row["url"], "part": layer["part"],
-                    "removed": sorted(former - current), "added": sorted(current - former),
+                    "url": row["url"], "part": layer["part"], "tabular": tabular,
+                    "removed": removed[:MAX_LISTED_FIGURES], "added": added[:MAX_LISTED_FIGURES],
+                    "removed_total": len(removed), "added_total": len(added),
                 })
     return possible, unreadable
 
@@ -156,7 +122,7 @@ def federal_comparisons(fetch, today, engine):
 
     def text(url):
         result = fetch(url)
-        return result.body.decode("utf-8", errors="replace") if result.ok else ""
+        return result.body.decode("utf-8", errors="replace") if getattr(result, "ok", False) else ""
 
     def compare(url, name, field, official, effective, current=False, year_of_rule=year, multiplier=1):
         group, *keys = field
@@ -212,6 +178,27 @@ def federal_comparisons(fetch, today, engine):
         ("garnishment", "ordinaryGarnishment", "minimumWageWeeklyMultiplier"),
         cap[1] if cap else None, None, current=True,
     )
+    payroll_rates = visible(text(PAYROLL_TAX_RATES))
+    social_security = unique_matches(SOCIAL_SECURITY_RATES, payroll_rates)
+    medicare = unique_matches(MEDICARE_RATES, payroll_rates)
+    additional = unique_matches(ADDITIONAL_MEDICARE, payroll_rates)
+    for name, key, official in (
+        ("Social Security employer rate", ("federal", "socialSecurity", "employerRate"), social_security and social_security[0]),
+        ("Social Security employee rate", ("federal", "socialSecurity", "employeeRate"), social_security and social_security[1]),
+        ("Medicare employer rate", ("federal", "medicare", "employerRate"), medicare and medicare[0]),
+        ("Medicare employee rate", ("federal", "medicare", "employeeRate"), medicare and medicare[1]),
+        ("Additional Medicare withholding rate", ("federal", "medicare", "additional", "rate"), additional and additional[0]),
+    ):
+        compare(PAYROLL_TAX_RATES, name, key, official or None, None, current=True, multiplier=100)
+    compare(
+        PAYROLL_TAX_RATES, "Additional Medicare withholding threshold",
+        ("federal", "medicare", "additional", "threshold"), additional[1] if additional else None, None, current=True,
+    )
+    backup = unique_matches(BACKUP_WITHHOLDING_RATE, visible(text(BACKUP_WITHHOLDING)))
+    compare(
+        BACKUP_WITHHOLDING, "Backup withholding rate", ("federal", "incomeTax", "backupWithholdingRate"),
+        backup or None, None, current=True, multiplier=100,
+    )
     if minimum is not None:
         compare(
             MINIMUM_WAGE, "Federal hourly minimum used in garnishment calculations",
@@ -221,16 +208,20 @@ def federal_comparisons(fetch, today, engine):
 
 
 async def read_official(urls, fetched_type):
-    async with Capture(browser_workers=0, http_workers=16) as capture:
+    async with Capture(browser_workers=4, http_workers=16) as capture:
         async def read(url):
             if not url.startswith("https://") or not clean_url(url):
                 return url, fetched_type(ok=False, error="official HTTPS source required")
-            layers, wire, _, error, _ = await capture.fetch({"url": url, "discover": False})
-            if error or not wire.get("url", "").startswith("https://"):
-                return url, fetched_type(ok=False, error=error or "source redirected away from HTTPS")
+            try:
+                result = await capture.fetch({"url": url, "discover": False})
+            except Exception as exc:  # one unreadable source must not stop the verification
+                return url, fetched_type(ok=False, error=f"{type(exc).__name__}: {exc}")
+            final = result.wire.get("browser", result.wire).get("url", "") if result.wire else ""
+            if result.error or not final.startswith("https://"):
+                return url, fetched_type(ok=False, error=result.error or "source redirected away from HTTPS")
             return url, fetched_type(
-                ok=True, body=layers["body"], status=wire["status"], final_url=wire["url"],
-                content_type=wire["headers"].get("content-type", [""])[0],
+                ok=True, body=result.layers["body"], status=result.wire["status"], final_url=final,
+                content_type=result.wire.get("headers", {}).get("content-type", [""])[0],
             )
 
         return dict(await asyncio.gather(*(read(url) for url in sorted(urls))))
@@ -380,7 +371,10 @@ def format_report(result):
     for row in result["possible"]:
         removed = ", ".join(row["removed"]) or "none"
         added = ", ".join(row["added"]) or "none"
-        lines.append(f"- Removed {removed} · added {added} · <{row['url']}>")
+        more = max(row.get("removed_total", 0) - len(row["removed"]), 0) + max(row.get("added_total", 0) - len(row["added"]), 0)
+        extra = f" (and {more} more)" if more else ""
+        kind = "spreadsheet values" if row.get("tabular") else "figures"
+        lines.append(f"- Removed {kind} {removed} · added {added}{extra} · <{row['url']}>")
     if result["unreadable_changes"]:
         lines.extend(["", "### Changed documents whose figures could not be read", ""])
         for row in result["unreadable_changes"]:

@@ -8,13 +8,17 @@ import json
 import os
 import re
 import subprocess
+import time
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from capture import Capture, json_bytes, sha
+from capture import Capture, Result, json_bytes, sha, short_error
+from failures import KINDS
+from throttle import HostThrottle
 
+CHUNK = 150
 EXT = {"dom": ".html", "styles": ".json", "screenshot": ".png", "assets": ".json", "wire": ".json"}
 LABEL = {
     "body": "raw response", "dom": "rendered HTML", "styles": "computed styles and layout",
@@ -46,7 +50,8 @@ class State:
 
     def compare(self, source, result, now):
         url = source["url"]
-        layers, wire, documents, error, warnings = result
+        layers, wire, documents = result.layers, result.wire, result.documents
+        error, warnings = result.error, list(result.warnings)
         previous = self.previous.get("sources", {}).get(url, {})
         before = previous.get("layers", {})
         if wire:
@@ -76,6 +81,8 @@ class State:
             "documents_added": sorted(documents - set(previous.get("documents", []))) if before else [],
             "documents_removed": sorted(set(previous.get("documents", [])) - documents) if before else [],
             "recovered": previous.get("status") in {"failed", "partial"} and status in {"baseline", "changed", "unchanged"},
+            "failure": result.failure if error else None, "via": result.via, "attempts": result.attempts,
+            "notices": result.notices[:20], "notice_count": len(result.notices),
         }
 
     def evidence(self, url, part, old, new):
@@ -197,7 +204,43 @@ def engine_changes(state, inventory, engine, output, compare_enabled):
     }
 
 
-def write_reports(output, results, deferred, removed, engine, now, repository, restricted):
+PAYCHECK_AREAS = {
+    "tax rates": {"federal taxes", "state taxes", "local taxes", "territory taxes", "pension withholding", "employer thresholds"},
+    "minimum wage": {"minimum wage"},
+    "garnishments": {"garnishments"},
+}
+
+
+def source_health(results):
+    """Reachability of the sources behind tax rates, minimum wage and garnishments."""
+    health = {}
+    for area, categories in PAYCHECK_AREAS.items():
+        rows = [row for row in results if categories.intersection(row.get("categories", []))]
+        statuses = Counter(row["status"] for row in rows)
+        health[area] = {
+            "sources": len(rows),
+            "readable": statuses["changed"] + statuses["unchanged"] + statuses["baseline"],
+            "partial": statuses["partial"], "failed": statuses["failed"],
+            "failures": dict(Counter(row["failure"] for row in rows if row["failure"])),
+        }
+    return health
+
+
+def schedule_note(now, environ=os.environ):
+    """When the run was due and how late it started (GitHub can queue scheduled runs for hours)."""
+    due = environ.get("WATCH_SCHEDULED_FOR")
+    if not due:
+        return None
+    started = datetime.fromisoformat(now)
+    late = round((started - datetime.fromisoformat(due)).total_seconds() / 60)
+    return {
+        "event": environ.get("WATCH_EVENT", ""), "scheduled_for_utc": due,
+        "started_utc": now, "minutes_late": late,
+    }
+
+
+def write_reports(output, results, deferred, removed, engine, now, repository, restricted,
+                  coverage=None, schedule=None):
     statuses = Counter(row["status"] for row in results)
     changed = [row for row in results if row["changes"]]
     issues = [row for row in results if row["error"] or row["warnings"]]
@@ -212,7 +255,9 @@ def write_reports(output, results, deferred, removed, engine, now, repository, r
         "partial": statuses["partial"], "unchanged": statuses["unchanged"],
         "baseline": statuses["baseline"], "deferred": len(deferred), "removed": len(removed),
         "engine_files_changed": sum(engine["file_counts"].values()), "engine_live": engine["live"],
+        "failure_kinds": dict(Counter(row["failure"] for row in issues if row["failure"])),
     }
+    health = source_health(results)
     report_checks = results
     if restricted:
         report_checks = [row for row in results if (
@@ -220,7 +265,8 @@ def write_reports(output, results, deferred, removed, engine, now, repository, r
             or row["documents_removed"] or row["recovered"]
         )]
     (output / "report.json").write_bytes(json_bytes({
-        "time_utc": now, "totals": totals, "engine": engine,
+        "time_utc": now, "totals": totals, "engine": engine, "health": health,
+        "coverage": coverage or {}, "schedule": schedule,
         "checks": report_checks, "deferred": [] if restricted else deferred, "removed": removed,
     }))
     lines = [
@@ -229,8 +275,31 @@ def write_reports(output, results, deferred, removed, engine, now, repository, r
         "| ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
         f"| {len(results)} | {len(changed)} | {statuses['failed']} | {statuses['partial']} | "
         f"{statuses['unchanged']} | {statuses['baseline']} | {len(deferred)} |",
-        "", "## Payroll tax engine", "",
+        "",
     ]
+    if schedule:
+        lines.extend([
+            "## Schedule", "",
+            f"Due 4:00 a.m. Eastern ({schedule['scheduled_for_utc']}). Started {schedule['started_utc']}, "
+            f"{schedule['minutes_late']} minutes after the due time. Trigger: {schedule['event'] or 'unknown'}.", "",
+        ])
+    lines.extend(["## Official source health", "", "| Area | Sources | Readable | Partial | Failed | Why sources failed |",
+                  "| --- | ---: | ---: | ---: | ---: | --- |"])
+    for area, row in health.items():
+        reasons = ", ".join(f"{KINDS[kind].split(' (')[0].lower()} {count}" for kind, count in sorted(
+            row["failures"].items(), key=lambda item: -item[1])) or "none"
+        lines.append(f"| {area} | {row['sources']} | {row['readable']} | {row['partial']} | {row['failed']} | {reasons} |")
+    if coverage and coverage.get("areas"):
+        lines.extend(["", "## US source coverage", "",
+                      f"{coverage['gaps']} engine data areas have no official source in the watch list.", "",
+                      "| Area | Official sources | Jurisdictions or files lacking a source |", "| --- | ---: | --- |"])
+        for name, area in coverage["areas"].items():
+            gaps = list(area["missing"]) + (
+                area["files_without_sources"] if isinstance(area["files_without_sources"], list)
+                else [f"{area['files_without_sources']} files"] if area["files_without_sources"] else []
+            )
+            lines.append(f"| {name} | {area['sources']} | {', '.join(map(str, gaps)) or 'none'} |")
+    lines.extend(["", "## Payroll tax engine", ""])
     if engine["commit"]:
         lines.append(f"Commit [{engine['commit']}](https://github.com/{repository}/commit/{engine['commit']}).")
     if not engine["live"]:
@@ -254,12 +323,19 @@ def write_reports(output, results, deferred, removed, engine, now, repository, r
     if not changed:
         lines.append("No differences from previously successful captures.")
     lines.extend(["", "## Failed and incomplete checks", ""])
+    groups = defaultdict(list)
     for row in issues:
-        lines.append(f"- <{row['url']}> — {row['status']}")
-        for note in ([row["error"]] if row["error"] else []) + row["warnings"]:
-            lines.append(f"  - {md(note)}")
-        for alternate in row["alternate_results"]:
-            lines.append(f"  - Alternate <{alternate['url']}> — {alternate['status']}")
+        groups[row["failure"] or "partial"].append(row)
+    for kind in sorted(groups, key=lambda key: (-len(groups[key]), key)):
+        label = KINDS[kind].split(" (")[0] if kind in KINDS else "Captured with warnings"
+        lines.extend([f"### {label} ({len(groups[kind])})", ""])
+        for row in groups[kind]:
+            lines.append(f"- <{row['url']}> — {row['status']}")
+            for note in ([row["error"]] if row["error"] else []) + row["warnings"]:
+                lines.append(f"  - {md(note)}")
+            for alternate in row["alternate_results"]:
+                lines.append(f"  - Alternate <{alternate['url']}> — {alternate['status']}")
+        lines.append("")
     if not issues:
         lines.append("No failed or incomplete checks.")
     lines.extend(["", "## Inventory changes", ""])
@@ -306,27 +382,47 @@ async def run(args):
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     sources = inventory["sources"]
     results = []
-    async with Capture(args.browser_workers, args.http_workers) as capture:
+    throttle = HostThrottle(min_delay=args.host_delay, concurrency=args.host_concurrency)
+    started = time.monotonic()
+    deadline = started + args.max_minutes * 60
+    async with Capture(args.browser_workers, args.http_workers, throttle=throttle) as capture:
         async def batch(batch_sources):
             async def one(source):
-                result = await capture.fetch(source)
+                try:
+                    result = await capture.fetch(source)
+                except Exception as exc:  # one source must never abort the whole run
+                    result = Result(error=f"unexpected {type(exc).__name__}: {short_error(exc)}", failure="other")
                 return state.compare(source, result, now)
 
-            for task in asyncio.as_completed([one(source) for source in batch_sources]):
+            total = len(batch_sources)
+            for done, task in enumerate(asyncio.as_completed([one(source) for source in batch_sources]), 1):
                 results.append(await task)
+                if done % 100 == 0 or done == total:
+                    outcome = Counter(row["status"] for row in results)
+                    print(f"Progress {done}/{total} in {(time.monotonic() - started) / 60:.1f} min: "
+                          + ", ".join(f"{count} {status}" for status, count in sorted(outcome.items())), flush=True)
 
         await batch(sources)
         to_check, deferred = scope_by_parent(state.current, before, sources, args.document_limit)
+        scheduled = to_check
+        to_check = []
+        for start in range(0, len(scheduled), CHUNK):
+            if time.monotonic() > deadline:
+                deferred = [*scheduled[start:], *deferred]
+                break
+            chunk = scheduled[start:start + CHUNK]
+            to_check.extend(chunk)
+            await batch(chunk)
         for source in deferred:
             if source["url"] in before:
                 state.current[source["url"]] = before[source["url"]]
-        await batch(to_check)
 
     removed = sorted(set(before) - set(state.current))
     result_engine = engine_changes(state, inventory, args.engine, output, bool(args.engine))
     results.sort(key=lambda row: row["url"])
     write_reports(output, results, deferred, removed, result_engine, now, args.repository,
-                  restricted=bool(args.engine and inventory.get("public")))
+                  restricted=bool(args.engine and inventory.get("public")),
+                  coverage=inventory.get("coverage"), schedule=schedule_note(now))
     if not args.no_save:
         state.persist(inventory)
 
@@ -339,8 +435,11 @@ def main():
     parser.add_argument("--engine", type=Path)
     parser.add_argument("--repository", required=True)
     parser.add_argument("--http-workers", type=int, default=30)
-    parser.add_argument("--browser-workers", type=int, default=8)
+    parser.add_argument("--browser-workers", type=int, default=10)
     parser.add_argument("--document-limit", type=int, default=2000)
+    parser.add_argument("--host-delay", type=float, default=1.0, help="minimum seconds between requests to one host")
+    parser.add_argument("--host-concurrency", type=int, default=2, help="simultaneous requests per host")
+    parser.add_argument("--max-minutes", type=float, default=200, help="stop reading linked documents after this long")
     parser.add_argument("--no-save", action="store_true")
     args = parser.parse_args()
     asyncio.run(run(args))

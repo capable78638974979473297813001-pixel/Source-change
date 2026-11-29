@@ -4,6 +4,7 @@ import argparse
 import os
 from pathlib import Path
 
+from cryptography.exceptions import InvalidTag
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
 NONCE_BYTES = 12
@@ -53,7 +54,11 @@ def main():
             raise ValueError
     except (KeyError, ValueError):
         parser.error("WATCH_STATE_KEY must be a 64-character hexadecimal secret")
-    sync(args.plaintext, args.encrypted, args.operation, key)
+    try:
+        sync(args.plaintext, args.encrypted, args.operation, key)
+    except InvalidTag:
+        parser.exit(3, "error: the capture history could not be decrypted. WATCH_STATE_KEY differs from the key "
+                       "that sealed it, or a snapshot file was altered.\n")
 
 
 if __name__ == "__main__":

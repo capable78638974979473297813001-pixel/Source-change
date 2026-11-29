@@ -1,10 +1,22 @@
 name: Payroll source watch
 
+# Due every day at 4:00 a.m. America/New_York. Cron here is UTC and has no daylight saving time, so
+# 08:00 UTC is 4 a.m. in EDT and 09:00 UTC is 4 a.m. in EST. The gate job lets exactly one trigger
+# per day do the work: a trigger before 4 a.m. Eastern, or after today's capture, is skipped. The
+# later triggers catch up when GitHub delivers the 4 a.m. ones hours late or drops them.
+# An external scheduler can also POST a repository_dispatch event of type source-watch at 4 a.m.
 on:
   schedule:
-    - cron: '0 4 * * *'
-      timezone: America/New_York
+    - cron: '0 8 * * *'
+    - cron: '0 9 * * *'
+    - cron: '30 10 * * *'
+    - cron: '30 12 * * *'
+    - cron: '30 14 * * *'
+    - cron: '30 16 * * *'
+    - cron: '30 19 * * *'
   workflow_dispatch:
+  repository_dispatch:
+    types: [source-watch]
 
 permissions:
   contents: write
@@ -18,7 +30,29 @@ env:
   WATCH_PRIVATE: ${{ github.event.repository.private }}
 
 jobs:
+  gate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      run: ${{ steps.gate.outputs.run }}
+      scheduled_for: ${{ steps.gate.outputs.scheduled_for }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+          sparse-checkout: scripts
+      - name: Decide whether today's capture is due
+        id: gate
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          FORCE: ${{ github.event.client_payload.force }}
+        run: python3 scripts/schedule_gate.py ${FORCE:+--force}
+
   watch:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 350
     steps:
@@ -95,6 +129,9 @@ jobs:
         env:
           ENGINE_CHECKOUT: ${{ steps.engine.outcome }}
           NYSENATE_API_KEY: ${{ secrets.NYSENATE_API_KEY }}
+          WATCH_PROXY_URL: ${{ secrets.WATCH_PROXY_URL }}
+          WATCH_SCHEDULED_FOR: ${{ needs.gate.outputs.scheduled_for }}
+          WATCH_EVENT: ${{ github.event_name }}
         run: |
           engine_args=()
           if [[ "$ENGINE_CHECKOUT" == success ]]; then
@@ -108,6 +145,7 @@ jobs:
         timeout-minutes: 35
         env:
           ENGINE_CHECKOUT: ${{ steps.engine.outcome }}
+          WATCH_PROXY_URL: ${{ secrets.WATCH_PROXY_URL }}
           PYTHONDONTWRITEBYTECODE: '1'
         run: |
           args=()
