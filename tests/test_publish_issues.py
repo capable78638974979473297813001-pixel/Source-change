@@ -31,6 +31,8 @@ class FakeGitHub:
         self.comments = {}
         self.labels = set()
         self.next_number = 1
+        self.next_comment_id = 1
+        self.fail_after_comments = None
 
     def request(self, method, path, body=None):
         self.calls.append((method, path, body))
@@ -53,6 +55,14 @@ class FakeGitHub:
             self.next_number += 1
             self.issues.append(issue)
             return dict(issue)
+        if method == "PATCH" and "/issues/comments/" in path:
+            comment_id = int(path.rsplit("/", 1)[-1])
+            for items in self.comments.values():
+                for item in items:
+                    if item["id"] == comment_id:
+                        item["body"] = body["body"]
+                        return dict(item)
+            raise RuntimeError(f"GitHub PATCH {path} -> HTTP 404")
         if method == "PATCH" and "/issues/" in path:
             number = int(path.rsplit("/", 1)[-1])
             for issue in self.issues:
@@ -65,7 +75,11 @@ class FakeGitHub:
             return list(self.comments.get(number, []))
         if method == "POST" and "/comments" in path:
             number = int(path.split("/issues/")[1].split("/")[0])
-            item = {"id": len(self.comments.get(number, [])) + 1, "body": body["body"]}
+            already = len(self.comments.get(number, []))
+            if self.fail_after_comments is not None and already >= self.fail_after_comments:
+                raise RuntimeError("GitHub POST comments -> HTTP 502")
+            item = {"id": self.next_comment_id, "body": body["body"]}
+            self.next_comment_id += 1
             self.comments.setdefault(number, []).append(item)
             return item
         raise AssertionError(f"unexpected {method} {path}")
@@ -146,17 +160,38 @@ class PublishIssuesTests(unittest.TestCase):
         self.assertIn("updated", fake.issues[0]["body"])
         self.assertEqual(sum(1 for method, path, _ in fake.calls if method == "POST" and path.endswith("/issues")), 1)
 
-    def test_retry_does_not_duplicate_continuation_comments(self):
+    def _long_report(self, sections=3):
         original = publish_issues.BODY_LIMIT
         self.addCleanup(lambda: setattr(publish_issues, "BODY_LIMIT", original))
         publish_issues.BODY_LIMIT = 800
-        self.write("## One\n\n" + ("alpha " * 80) + "\n## Two\n\n" + ("beta " * 80) + "\n")
+        parts = [f"## {name}\n\n" + (word + " ") * 80 for name, word in
+                 list(zip(["One", "Two", "Three", "Four"], ["alpha", "beta", "gamma", "delta"]))[:sections]]
+        self.write("".join(parts))
+
+    def test_retry_does_not_duplicate_continuation_comments(self):
+        self._long_report(2)
         fake = FakeGitHub()
         client = publish_issues.GitHub("secret", "o/r", request=fake.request)
         publish_issues.publish(self.output, "secret", "o/r", "8", github=client)
         publish_issues.publish(self.output, "secret", "o/r", "8", github=client)
         self.assertEqual(len(fake.issues), 1)
         self.assertEqual(len(fake.comments.get(1, [])), 1)
+
+    def test_retry_posts_each_missing_continuation_comment(self):
+        self._long_report(3)
+        fake = FakeGitHub()
+        fake.fail_after_comments = 1
+        client = publish_issues.GitHub("secret", "o/r", request=fake.request)
+        with self.assertRaises(RuntimeError):
+            publish_issues.publish(self.output, "secret", "o/r", "8", github=client)
+        self.assertEqual(len(fake.comments.get(1, [])), 1)
+        fake.fail_after_comments = None
+        publish_issues.publish(self.output, "secret", "o/r", "8", github=client)
+        bodies = [item["body"] for item in fake.comments[1]]
+        self.assertGreaterEqual(len(bodies), 2)
+        indexes = [publish_issues.continuation_index(body) for body in bodies]
+        self.assertEqual(indexes, sorted(indexes))
+        self.assertEqual(len(indexes), len(set(indexes)))
 
     def test_ensure_labels_ignores_already_exists(self):
         fake = FakeGitHub()

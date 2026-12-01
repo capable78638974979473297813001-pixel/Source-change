@@ -35,6 +35,7 @@ LABELS = {
     "source-watch-failed": ("D73A4A", "At least one official source could not be read"),
 }
 MARKER = "<!-- source-watch-run:{run_id} -->"
+CONTINUED = re.compile(r"Continued \((\d+)/(\d+)\):")
 
 
 def eastern_date(time_utc):
@@ -46,6 +47,11 @@ def eastern_date(time_utc):
 
 def marker(run_id):
     return MARKER.format(run_id=re.sub(r"[^A-Za-z0-9_.-]", "", str(run_id)) or "local")
+
+
+def continuation_index(text):
+    match = CONTINUED.search(text or "")
+    return int(match.group(1)) if match else None
 
 
 def title_for(data, report):
@@ -183,11 +189,22 @@ class GitHub:
         posted = []
         number = issue["number"]
         existing = []
-        if not created:
+        if comments and not created:
             existing = self.request("GET", f"/repos/{self.repository}/issues/{number}/comments?per_page=100") or []
-        if created or not any(needle in (item.get("body") or "") for item in existing):
-            for comment in comments:
+        have = {}
+        for item in existing:
+            text = item.get("body") or ""
+            idx = continuation_index(text)
+            if idx is not None and needle in text:
+                have[idx] = item
+        for comment in comments:
+            idx = continuation_index(comment)
+            current = have.get(idx)
+            if current is None:
                 posted.append(self.request("POST", f"/repos/{self.repository}/issues/{number}/comments",
+                                           {"body": comment}))
+            elif current.get("body") != comment:
+                posted.append(self.request("PATCH", f"/repos/{self.repository}/issues/comments/{current['id']}",
                                            {"body": comment}))
         return issue, created, posted
 
