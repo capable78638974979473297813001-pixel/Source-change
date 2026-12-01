@@ -2,7 +2,7 @@
 
 Checks the official sources behind every US payroll tax rate, minimum wage and garnishment limit that the payroll tax engine uses, once a day, and reports what changed and what could not be read.
 
-GitHub Actions runs the watch every day at **4:00 a.m. America/New_York**. Open **Actions → Payroll source watch** for the run summary and downloadable report. A manual run is available from the same page.
+GitHub Actions runs the watch every day at **4:00 a.m. America/New_York**. Open **Issues** (label `source-watch`) for that day's report as a GitHub issue, or **Actions → Payroll source watch** for the run summary and downloadable artifact. A manual run is available from the Actions page.
 
 ## When it runs
 
@@ -53,7 +53,7 @@ After each capture, `scripts/run_report.py build` writes `run-report.md` and `ru
 - **How this run differs from the previous one.** Totals and per-area source health with changes, sources that started failing (**new**), kept failing, recovered, or dropped out of the report, the payroll engine commit moving, files changed, and the change in US coverage gaps. The previous report is `latest.json` on the capture history branch; a first run says there is nothing to compare with.
 - **Paycheck impact, failures by cause and watch list changes** (linked documents added or removed, sources removed, deferred work).
 
-Every run is kept. The history branch gets `runs/<year>/<date>-run<id>.md` for each run and `runs/INDEX.md`, a table of all runs (newest first) with changed, failed and partial counts and the one-line summary. `latest.md` and `latest.json` still hold the newest report. The detailed report is built only from `report.json` and the run's evidence, so a public watcher publishes no engine file names. A problem while building it never stops the capture history from being saved. Evidence links in an archived report point to `changes/` in that run's workflow artifact, which is kept for 90 days.
+Every run is kept. The history branch gets `runs/<year>/<date>-run<id>.md` for each run and `runs/INDEX.md`, a table of all runs (newest first) with changed, failed and partial counts and the one-line summary. `latest.md` and `latest.json` still hold the newest report. The same report is also posted as a GitHub issue labelled `source-watch`, titled with the America/New_York date and the headline (how many sources changed, failed or were partial), with a link to the Actions run. A report that does not fit in one issue body continues in comments. A retried job with the same run id updates that issue instead of opening another. The detailed report is built only from `report.json` and the run's evidence, so a public watcher publishes no engine file names. A problem while building the report or opening the issue never stops the capture history from being saved. Evidence links in an archived report point to `changes/` in that run's workflow artifact, which is kept for 90 days.
 
 ## How it avoids being blocked
 

@@ -20,6 +20,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: payroll-source-watch
@@ -163,6 +164,13 @@ jobs:
         run: |
           python scripts/run_report.py build --output watch-output \
             --previous .watch-history-repo/latest.json
+
+      - name: Post this run to the Issues tab
+        if: always() && steps.scan.outcome == 'success'
+        continue-on-error: true  # a missing issue must never stop the capture history from being saved
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/publish_issues.py --output watch-output
 
       - name: Verify both checkouts remained unchanged
         id: verify_read_only
