@@ -4,6 +4,7 @@ One row per run, newest first. Each report is in `runs/<year>/`.
 
 | Captured (UTC) | Run | Changed | Failed | Partial | Summary |
 | --- | --- | ---: | ---: | ---: | --- |
+| [2026-12-03T09:47:23+00:00](2026/2026-12-03-run47079021381.md) | 47079021381 | 3804 | 53 | 40 | 3804 of 3877 sources changed (1028 content, 57 markup only, 2719 presentation or headers only); 53 failed and 40 partial (46 new, 47 still failing); 35 recovered; 4 payroll engine files changed. |
 | [2026-12-02T11:10:17+00:00](2026/2026-12-02-run46867413135.md) | 46867413135 | 3751 | 63 | 67 | 3751 of 3877 sources changed (1040 content, 49 markup only, 2662 presentation or headers only); 63 failed and 67 partial (68 new, 62 still failing); 12 recovered; 13 payroll engine files changed. |
 | [2026-12-01T09:04:39+00:00](2026/2026-12-01-run46612248837.md) | 46612248837 | 3782 | 76 | 48 | 3782 of 3878 sources changed (939 content, 71 markup only, 2772 presentation or headers only); 76 failed and 48 partial (73 new, 51 still failing); 22 recovered. |
 | [2026-12-01T02:42:30+00:00](2026/2026-12-01-run46562442897.md) | 46562442897 | 3788 | 61 | 60 | 3788 of 3878 sources changed (943 content, 64 markup only, 2781 presentation or headers only); 61 failed and 60 partial (70 new, 51 still failing); 25 recovered. |
