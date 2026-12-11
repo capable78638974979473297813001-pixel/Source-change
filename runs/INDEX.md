@@ -4,6 +4,7 @@ One row per run, newest first. Each report is in `runs/<year>/`.
 
 | Captured (UTC) | Run | Changed | Failed | Partial | Summary |
 | --- | --- | ---: | ---: | ---: | --- |
+| [2026-12-11T01:02:30+00:00](2026/2026-12-11-run48686387360.md) | 48686387360 | 3803 | 95 | 81 | 3803 of 3991 sources changed (1165 content, 49 markup only, 2589 presentation or headers only); 95 failed and 81 partial (85 new, 91 still failing); 37 recovered; 4 payroll engine files changed; 1 verified discrepancies affecting paychecks today. |
 | [2026-12-09T23:03:14+00:00](2026/2026-12-09-run48426001829.md) | 48426001829 | 3801 | 130 | 50 | 3801 of 3991 sources changed (1057 content, 45 markup only, 2699 presentation or headers only); 130 failed and 50 partial (94 new, 86 still failing); 32 recovered; 10 payroll engine files changed. |
 | [2026-12-08T20:01:00+00:00](2026/2026-12-08-run48148236079.md) | 48148236079 | 3860 | 94 | 72 | 3860 of 3991 sources changed (1118 content, 58 markup only, 2684 presentation or headers only); 94 failed and 72 partial (101 new, 65 still failing); 29 recovered; 20 payroll engine files changed; 1 verified discrepancies affecting paychecks today. |
 | [2026-12-07T21:21:34+00:00](2026/2026-12-07-run47921321631.md) | 47921321631 | 3819 | 94 | 47 | 3819 of 3982 sources changed (1065 content, 65 markup only, 2689 presentation or headers only); 94 failed and 47 partial (72 new, 69 still failing); 20 recovered; 34 payroll engine files changed; 1 verified discrepancies affecting paychecks today. |
