@@ -3,7 +3,7 @@
   "engine_files": {},
   "sources": {
     "https://apps.dced.pa.gov/Munstats-public/FindLocalTax.aspx": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "assets": "2b3b29b51f0e626910dae2f90f4794c69e0a99a7955b60ea78d1339d00325745",
@@ -23,14 +23,98 @@
         "title": "Pennsylvania DCED local withholding and PSD lookup",
         "url": "https://apps.dced.pa.gov/Munstats-public/FindLocalTax.aspx"
       },
-      "status": "partial"
+      "status": "failed"
     },
-    "https://ocsp.acf.hhs.gov/irg/irgpdf.pdf?addrClassType=EMP&addrType=EIW&geoType=OGP&groupCode=EMP": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+    "https://ksrevenue.gov/pdf/audit.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
-        "body": "532dcc0a16a0d7ba9f69a0180628eba28359852b8e8f7c9b4fd246f765bde1ba",
-        "wire": "50d4b3cba927e9c076de4004b158ac80f27b0dca33a78913992baacd5a5e07e9"
+        "body": "dbad835735c123b930d46e83d00d64c8e6b01277ac98d716c63d7903c1e3afd7",
+        "wire": "3497ebff571fec410be73fb0f0e272aefbd370f4aed83a2799b2dbf4aca91ee7"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.ksrevenue.gov/kw100.html"
+        ],
+        "url": "https://ksrevenue.gov/pdf/audit.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://ksrevenue.gov/pdf/do41.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "601e59208016c24d672abe8b861c474da61e2cdbd77e5be6638d3b1066af62e8",
+        "wire": "674183fdda4a1efffe7f3e9d8febbaf0f6e80ffa99c373337a3d96db2c5b49aa"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.ksrevenue.gov/kw100.html"
+        ],
+        "url": "https://ksrevenue.gov/pdf/do41.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://ksrevenue.gov/pdf/do5.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "8bbafeb2dadd127970b27c7d9591255a436373312e0d647c1ec93dad71f0e01e",
+        "wire": "1c9d765369efb347103600b0ea61eea124ff6bcd0aeef22e2c77a40d8745f234"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.ksrevenue.gov/kw100.html"
+        ],
+        "url": "https://ksrevenue.gov/pdf/do5.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://ksrevenue.gov/pdf/k-4.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "69080e2e625b5fa03f065e63a469eb60c521491edcf9c400ef9a00d9e1434443",
+        "wire": "fbe0ed2494b9fd235b567e807a0cc73b8e75e8f5193de367c749ba75c0f07784"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.ksrevenue.gov/kw100.html"
+        ],
+        "url": "https://ksrevenue.gov/pdf/k-4.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://ocsp.acf.hhs.gov/irg/irgpdf.pdf?addrClassType=EMP&addrType=EIW&geoType=OGP&groupCode=EMP": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "58b33dd6bc49b86bb00deb5ba981aa8c5103a7bb27733c8ec2f6e8ebab247083",
+        "wire": "43cdd8f57add308c4d08f00c775fd2e2aa42b65721b81925c37a3ba9dd242379"
       },
       "source": {
         "alternates": [],
@@ -44,12 +128,31 @@
       },
       "status": "changed"
     },
+    "https://open.omb.delaware.gov/forms/TaxWithholdingElection.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "c000ed4979d373e3e4635fb8dd22a8a89a1d45d2f167bbdcbf81e26b5278ec2b",
+        "wire": "a468abc7426317934d6762aceefe42abf972f70c595e6da3a5715dfce3910ab5"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "files": [],
+        "kind": "index",
+        "title": "Delaware pension and retirement distribution withholding: Delaware Office of Pensions Pension Plan Income Tax Withholding Election Form in lieu of W-4P (federal and state elections on monthly pension)",
+        "url": "https://open.omb.delaware.gov/forms/TaxWithholdingElection.pdf"
+      },
+      "status": "baseline"
+    },
     "https://oui.doleta.gov/dmstree/pl/blue_book.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "967faca8cfcb38969caf6e60bfaf6e7aedd35d088c81971aa764a8eb97120a6f",
-        "wire": "b03a309bc83fbae5ca4229d68c1f2bc7ab5e4b3daa6ff335a7e4bba4d9500e9a"
+        "wire": "f9c66f67bb3925e2c05482e59d83268f02449ac920bc6b802fae33af10695500"
       },
       "source": {
         "alternates": [],
@@ -66,11 +169,11 @@
       "status": "changed"
     },
     "https://oui.doleta.gov/dmstree/pl/brown_book.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "14d6828787eef5d1250b37b8e78edbc9e8d1e6fd071021301d4e70f9013c06d4",
-        "wire": "4ab55633ef3338d62116d4eff2f537497c172746f944e0e085cfcfd7c9084c24"
+        "wire": "d739f51db02c64140490600e53583beb7ba4e8012b7f9fad69f642d65dc9dec7"
       },
       "source": {
         "alternates": [],
@@ -87,11 +190,11 @@
       "status": "changed"
     },
     "https://oui.doleta.gov/dmstree/pl/orangebookhr14705.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "69c0b9c39c7ffe9302c8fff3609ad9a8a7e4e926e85add8a6c8b56dd5fcbeebf",
-        "wire": "387deea822d5e6733965168f73e51a4da53a7b48292eacab3ea5bb85f5721474"
+        "wire": "f351d3c387fe16bd47ede406b4e8623ac5fdf2cde6f24e2fb34062b59f1fe778"
       },
       "source": {
         "alternates": [],
@@ -108,11 +211,11 @@
       "status": "changed"
     },
     "https://oui.doleta.gov/dmstree/pl/pl_94-566.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "f098173ff0bb7c5c5c5fcf691b2f9e08bce71d68014936dcee489e52d880431c",
-        "wire": "87e2435dfa96637160768181bdc2d0c44be1358c817e52a9b5c49181a5a54377"
+        "wire": "f7d74988e2baa3a465dd8435c204ed06c9f1237e5ec4440811e5e7b886367d1d"
       },
       "source": {
         "alternates": [],
@@ -129,11 +232,11 @@
       "status": "changed"
     },
     "https://oui.doleta.gov/unemploy/EB_law_for_web.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "db10906492ea6254f92ac1eb1f636f45e9a166e8bf29afcbb500727b785e340d",
-        "wire": "b26f52f29e1491e3d1be6023bbf0f3bcac1e43fda2fd7ce78473342be2d1b1aa"
+        "wire": "0277af313a312f5982523a08fab073a5fa2079631aeb6c75f9d7cb2e0314ad18"
       },
       "source": {
         "alternates": [],
@@ -150,11 +253,11 @@
       "status": "changed"
     },
     "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "35f0b7356037fa24f6d9d73989ebb55fdfde84047a3d2eb8117d57f8e002b7f3",
-        "wire": "6a6a3bbaaa8af0aa83e66de8a4525d6eecd54aad42225d1af2f489c7d88f767a"
+        "wire": "c2abc33ac600ee8be8d3cd362630030d06ec65e5d9105a2c25002f8f376c3984"
       },
       "source": {
         "alternates": [],
@@ -170,12 +273,12 @@
       },
       "status": "changed"
     },
-    "https://oui.doleta.gov/unemploy/content/strpt/2019/strpt19-Cumulative.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+    "https://oui.doleta.gov/unemploy/content/strpt/2022/strpt22-Cumulative.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
-        "body": "0b7a9548fff41c16245e3dca49851d4532f1032039635630e802d53e420565b7",
-        "wire": "85ec1716f7511e3e241ffc1e5c80df746c49ab530271d4d726a56d4a7859aaab"
+        "body": "e33a37cfef829b8ba1ec07207cf89d6edff93c760a4da7dbc6825d5fb846cc09",
+        "wire": "2cac5fb8ed12227325ee53c645d88aef6875affec7d97c260dd4d522fc4c6e16"
       },
       "source": {
         "alternates": [],
@@ -187,16 +290,16 @@
         "parents": [
           "https://oui.doleta.gov/unemploy/statelaws.asp"
         ],
-        "url": "https://oui.doleta.gov/unemploy/content/strpt/2019/strpt19-Cumulative.pdf"
+        "url": "https://oui.doleta.gov/unemploy/content/strpt/2022/strpt22-Cumulative.pdf"
       },
-      "status": "changed"
+      "status": "baseline"
     },
     "https://oui.doleta.gov/unemploy/docs/app_form.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "8bc2b6d3f1a17765f90ade4fb830c63e0db353d4f1d7466249cefaa5bd58bf25",
-        "wire": "e4d039592fa166056207f2657574705cd75dfb69f2452a48718a53c149d9636b"
+        "wire": "ddf1959ead0b4e0c71e34212785093caa84dba66ab4eacd4b79be468a7e0a250"
       },
       "source": {
         "alternates": [],
@@ -212,8 +315,76 @@
       },
       "status": "changed"
     },
+    "https://oui.doleta.gov/unemploy/docs/final_credit_states_2026.xlsx": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "bd861249685536783ee3750542a0b49b904c3d7549ea86a08e2a42e26a8f1399",
+        "wire": "7534314e8c57f3425a4b1b3f065bce00c689e254ad31ca18ed74e59b03361349"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "federal taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://oui.doleta.gov/unemploy/futa_credit.asp"
+        ],
+        "url": "https://oui.doleta.gov/unemploy/docs/final_credit_states_2026.xlsx"
+      },
+      "status": "baseline"
+    },
+    "https://oui.doleta.gov/unemploy/docs/reduced_credit_states_2010-2025.xlsx": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "0b53cd00644a65cce98852b24f0113afcf7a8d1d65ebbb7778a201bb78be7f6c",
+        "wire": "1266978b8f2646c58698914f83c3cf6df50f7bcce8110c7665fc5d72597662f2"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "federal taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://oui.doleta.gov/unemploy/futa_credit.asp"
+        ],
+        "url": "https://oui.doleta.gov/unemploy/docs/reduced_credit_states_2010-2025.xlsx"
+      },
+      "status": "baseline"
+    },
+    "https://oui.doleta.gov/unemploy/futa_credit.asp": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [
+        "https://oui.doleta.gov/unemploy/docs/final_credit_states_2026.xlsx",
+        "https://oui.doleta.gov/unemploy/docs/reduced_credit_states_2010-2025.xlsx"
+      ],
+      "layers": {
+        "assets": "9ed2121894bd553724a69bbf3dc2cb6326017d59b57ef4d0ffb18420c7476698",
+        "body": "9884437b6a662cc9ad475a6f4b298cf9160f83f7e6288aecb7bf330df4280405",
+        "dom": "4ee53536bf5c05423f500c9b992733e8393242fb3721c5a14be1adc20074d978",
+        "screenshot": "6d9a198d24bf43850caead06c12c4893099e79d2802398b5eee8825be4878509",
+        "styles": "e2615c22c3cfcad354eb71b045559bf09f6f7641db0bd0698a57779c8325c3dd",
+        "wire": "174369575a19e181cd65c7dccc0e8f24555465fc6a5eb6f8a51c87286e34f5be"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "federal taxes"
+        ],
+        "files": [],
+        "kind": "index",
+        "title": "U.S. Department of Labor FUTA credit reductions",
+        "url": "https://oui.doleta.gov/unemploy/futa_credit.asp"
+      },
+      "status": "baseline"
+    },
     "https://oui.doleta.gov/unemploy/laws.asp": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [
         "https://oui.doleta.gov/dmstree/pl/blue_book.pdf",
         "https://oui.doleta.gov/dmstree/pl/brown_book.pdf",
@@ -232,12 +403,12 @@
         "https://www.gpo.gov/fdsys/pkg/USCODE-2011-title2/pdf/USCODE-2011-title2-chap20-subchapI-sec906.pdf"
       ],
       "layers": {
-        "assets": "b7e67b472aa30a119d166894632fc26b5434eacab6a3a2c2fe582f033038923f",
-        "body": "2f7839d44c5da8a01940afec025a3ae9da35364e2168fd87d9bf36103ea8a656",
-        "dom": "90e185ddabd4b43dd8d754cf722c2ea7efb66083478a5d93fef34274cd541c33",
+        "assets": "328f9106ba9709653ea9b625c271c87ed4657810e0d5111210b2ff16d1457951",
+        "body": "13e4061f1bf741b54c9e29c778eb167b1279964235f162a3ea9871f38deb22ae",
+        "dom": "4bb96770f35a4913a288230dc4981dd282aca6c88a7ba9f1eb7d058532955985",
         "screenshot": "acf8e01454c391cc032edaa2f493900fffe84f9151969fd7cc8a302dd5709bfd",
-        "styles": "1daa7c4c0d77929c500998fc5987c09a3313249bb438754c08f8e298b9496e34",
-        "wire": "aad4755cfabbf49dc8dcca368930ca00b9c7fcf6927f7e16f1da7eaea23b30d7"
+        "styles": "005ea38332d6ad6f6a8b3c6e34d8c2929d9b637cea9b135289c4bcc782465102",
+        "wire": "21c9814bad7ad59ed38ac2df5877f64a68e18f810abb027609296e33784bfc0b"
       },
       "source": {
         "alternates": [],
@@ -252,11 +423,11 @@
       "status": "changed"
     },
     "https://oui.doleta.gov/unemploy/pdf/agree_us_and_canada.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "2468e1cf6831811e0825381586915b01f282beda663bc2ef732e9debdf73e42b",
-        "wire": "cd7b0592e975c3005ab02ad213b421ed14bfc954aecd595088fa26244546685a"
+        "wire": "e498fac15a9db1adda15cef9ca7777724d6bcc67a82f1e4dd41eb71b6b06f178"
       },
       "source": {
         "alternates": [],
@@ -273,11 +444,11 @@
       "status": "changed"
     },
     "https://oui.doleta.gov/unemploy/pdf/chronfedlaws.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "a77b18acc04b17488d1dc98354ea37d458f1cb8bbcb842ff17729725de0995ff",
-        "wire": "466773c5bba91e92b555d071f401168e0fda73d858a7747d51285d613c044d01"
+        "wire": "b18c692e5851f047c9a5c5f8ae2fde842fd7f5d91fd8db0de1d7ce7b3657bdbd"
       },
       "source": {
         "alternates": [],
@@ -294,11 +465,11 @@
       "status": "changed"
     },
     "https://oui.doleta.gov/unemploy/pdf/istate_agree_bene_payment.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "f73aacf3d30eecf3a263464d378653f4b86373a703f8c4eb504caab0dc3ddd27",
-        "wire": "c1faa36f78522a5c66248544c5875d95a499ce7fb39e88893b7219fd096e7702"
+        "wire": "4ed0d3940845a48dc39566ccc911c8c51bf5f22765f9e618ea3dd3777aae8c1f"
       },
       "source": {
         "alternates": [],
@@ -315,11 +486,11 @@
       "status": "changed"
     },
     "https://oui.doleta.gov/unemploy/pdf/istate_agree_greatlakes.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "4ac23101b20a997731da2077ff9f70ae1ff35b93aeb232de8abdffb4a29c2a44",
-        "wire": "a56d09c1d25742f271de65c8e2c7ffaf5ffc100df2e00e5c6df058a71e995821"
+        "wire": "ae093b8673edfd7f4332ab5436ec0c5a13e0bfabd928dfc16673e4f887a849a5"
       },
       "source": {
         "alternates": [],
@@ -336,11 +507,11 @@
       "status": "changed"
     },
     "https://oui.doleta.gov/unemploy/pdf/istate_agree_maritime.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "cfd5f78682927012b8e4c8af447bd01dd2be77b67e91a948a9270020307a0884",
-        "wire": "aa4c898f58ac9580ce3d84051e8a789dcf0ed1061ff7a5af3897786722750663"
+        "wire": "a28b2ce91697618ce5159a6bf19086fa294b9e28bacc1982f469abc5417c66ea"
       },
       "source": {
         "alternates": [],
@@ -357,11 +528,11 @@
       "status": "changed"
     },
     "https://oui.doleta.gov/unemploy/pdf/istate_agree_recip_cov.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "f37bf376d023505a248883cd6b48e73950fd26e0356962be360dc85a54b81978",
-        "wire": "59181b2ee886644fc316202fc453c96b6cf116738efbde79f22bb89a0c8f278b"
+        "wire": "2a8b308157394e7940c003afef855d3842bc164581ceb27a59974c6f3b9637d3"
       },
       "source": {
         "alternates": [],
@@ -378,11 +549,11 @@
       "status": "changed"
     },
     "https://oui.doleta.gov/unemploy/pdf/partnership.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "e7657e95f56ce6b02c9dad927b5fc5ec8f48a6bddb2ec951a18f5f6654e22ebf",
-        "wire": "81b33d6ab429110db199af250e9bee6dad1f62e7b468ce182ff9717bc6985c11"
+        "wire": "238dd974a823f80c106b4ac4d83826fd80979432f57a69c1407066a34188c4bf"
       },
       "source": {
         "alternates": [],
@@ -400,11 +571,11 @@
       "status": "changed"
     },
     "https://oui.doleta.gov/unemploy/pdf/section301info.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "185f479f759fa306ec670e204fffe0fa68d86e3b8867e5e47f0dd2538bcad9ce",
-        "wire": "824b3bcd2d1bdcb557925047b75f3d01a3e60da4728dc4bf0794db379f1e4163"
+        "wire": "45010398024d03c0912e43f50ac00c3b18a69566b49a68d855ee45cf5f5aa306"
       },
       "source": {
         "alternates": [],
@@ -421,19 +592,19 @@
       "status": "changed"
     },
     "https://oui.doleta.gov/unemploy/statelaws.asp": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [
         "https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf",
-        "https://oui.doleta.gov/unemploy/content/strpt/2019/strpt19-Cumulative.pdf",
+        "https://oui.doleta.gov/unemploy/content/strpt/2022/strpt22-Cumulative.pdf",
         "https://oui.doleta.gov/unemploy/pdf/partnership.pdf"
       ],
       "layers": {
-        "assets": "76cd2c08f42ad33ac7841a55ca54393c3437cbb2c29d1cb96fe3ed89b59bcfd7",
-        "body": "4cb1c0e8072e67b74bd16ed8e8df327f03bd69c36e61b288e778b3bccec48572",
-        "dom": "7614646739db907b6b3ac276ae99e23c6aeab9a391fd880bdbe1ecfdf53c08a8",
-        "screenshot": "ebca7167448f1b6a22ef2faf47523ba7a82e4df81fb461b882ca27f1fa4e6b3e",
-        "styles": "6d423aff3a378a54d713fb28d0b22889b85996343996ab27bcfcbde29c3318ca",
-        "wire": "7d56d840ae387328e69e861e2c9dff961d8bde33d0d47c832cb0ed7261a557e9"
+        "assets": "a6e73a16b1f5b4ce1def06a7e7cbd1c69fdec5149a549085c94d49422ececa36",
+        "body": "f41ad93b837c8faee84e7f99f0fa00c5e564857c894fefa2c062987ccd06fef8",
+        "dom": "88f1ee39418bc1bc11cfb2464e88f55aca40fb0477b9cb79dd07817650895707",
+        "screenshot": "0ef5987512adb28055459afc165c6cd86a9af5af198b09964a449d7595da2a15",
+        "styles": "fabe3bde7f91241f36f522768127e5210ced00e5ed4c6ef8839122cc5f6ff037",
+        "wire": "3912ff3586e419c13e44619c7cf8eb6e429d6ff933e83e38f33654ca8e5e3aa4"
       },
       "source": {
         "alternates": [],
@@ -447,10 +618,613 @@
       },
       "status": "changed"
     },
-    "https://tax.ohio.gov/business/ohio-business-taxes/online-services/thefinderschooldistrict": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+    "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [
+        "https://revenuefiles.delaware.gov/docs/bi-wk.pdf",
+        "https://revenuefiles.delaware.gov/docs/bi-wk10.pdf",
+        "https://revenuefiles.delaware.gov/docs/bi-wk12.pdf",
+        "https://revenuefiles.delaware.gov/docs/bi-wk14.pdf",
+        "https://revenuefiles.delaware.gov/docs/bi-wk16.pdf",
+        "https://revenuefiles.delaware.gov/docs/daily.pdf",
+        "https://revenuefiles.delaware.gov/docs/daily10.pdf",
+        "https://revenuefiles.delaware.gov/docs/daily12.pdf",
+        "https://revenuefiles.delaware.gov/docs/daily14.pdf",
+        "https://revenuefiles.delaware.gov/docs/daily16.pdf",
+        "https://revenuefiles.delaware.gov/docs/edt_applic.pdf",
+        "https://revenuefiles.delaware.gov/docs/month.pdf",
+        "https://revenuefiles.delaware.gov/docs/month10.pdf",
+        "https://revenuefiles.delaware.gov/docs/month12.pdf",
+        "https://revenuefiles.delaware.gov/docs/month14.pdf",
+        "https://revenuefiles.delaware.gov/docs/month16.pdf",
+        "https://revenuefiles.delaware.gov/docs/semi-mth.pdf",
+        "https://revenuefiles.delaware.gov/docs/semi-mth10.pdf",
+        "https://revenuefiles.delaware.gov/docs/semi-mth12.pdf",
+        "https://revenuefiles.delaware.gov/docs/semi-mth14.pdf",
+        "https://revenuefiles.delaware.gov/docs/semi-mth16.pdf",
+        "https://revenuefiles.delaware.gov/docs/weekly.pdf",
+        "https://revenuefiles.delaware.gov/docs/weekly10.pdf",
+        "https://revenuefiles.delaware.gov/docs/weekly12.pdf",
+        "https://revenuefiles.delaware.gov/docs/weekly14.pdf",
+        "https://revenuefiles.delaware.gov/docs/weekly16.pdf"
+      ],
+      "layers": {
+        "assets": "10e833868b6f898bb0f22abee778fd351a52db02003861e6a1a3b625cee274ea",
+        "body": "a4bf94386d6605a2c23c011f449f474e46ee4b2fcf1ccf53212c165619c5f2fa",
+        "dom": "2cb76a4a7f488f7a712bb7fb45fa2b7b25cec137187d90c3101a1ee2ba0d3058",
+        "screenshot": "b6334e96ba98cbe10788d387c11afdbf71b24b7881219d229fded5ba9da5d261",
+        "styles": "f6e856cb747a4f09d229d5c0d15d3cdca15af9b85692d1cbd2e8fceb24db8084",
+        "wire": "689d5c3d583eee5c2ef8aa69187e3ae020985e9ad5ac3e3380bda9f699f4c82a"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "files": [],
+        "kind": "index",
+        "title": "Delaware pension and retirement distribution withholding: Division of Revenue Employer's Guide, Section 12 Deferred Compensation - state withholding on retirement plan/annuity distributions follows federal requirement, voluntary election, W-4P handling",
+        "url": "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/bi-wk.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
-      "layers": {},
+      "layers": {
+        "body": "f1e229e214c6e09ae216f3be5fea78f1dc894bc4f7cad923cde4b22165bcfcbd",
+        "wire": "c873b4fee42efe5707357609575d9723c63edf3a6c3b0ce8af4f05f266f3e62b"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/bi-wk.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/bi-wk10.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "318cdc808bf5c644f2196f9e11079d541da475c3e1ca172cda115028d4d5f31f",
+        "wire": "ab7fb2e61ee462da41febf77b993adcbb5f922da69393ef4243f0d52137554b5"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/bi-wk10.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/bi-wk12.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "593df592c42a31bf71fe0a841cbbcae9e1d15fb82f2c677c915edd338d8556c4",
+        "wire": "80dca011a007051e5a96b090f63302aac9ddd77046e02f48e0cde4b9a583b958"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/bi-wk12.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/bi-wk14.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "d1b5f19b182baef525d7e6b8840fa15f64758ea6b8a27bdb9d64cb62f02217f6",
+        "wire": "459500599206833c605f1a31f73535a976c2b56d6756f310c8b1d78c8761d4b4"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/bi-wk14.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/bi-wk16.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "d1b5f19b182baef525d7e6b8840fa15f64758ea6b8a27bdb9d64cb62f02217f6",
+        "wire": "301ab1ec69b074416f75b33f29cc1e715d32080706dbe668bca6babe929f5a40"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/bi-wk16.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/daily.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "21be2e4ef0734ee657b062505230ed8a5782843239bf24d5561cef759f7a030d",
+        "wire": "9ee4e7dd9f701ac67278715528e0185d4efe0ab49c5856f92dacc74bf4c76903"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/daily.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/daily10.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "40bd022b17a3464f3fe8a37d90204c8d9ca47e02b71e9ee67db5fb2412f47f0f",
+        "wire": "5e185f838b92840fd41a18f8b330c687b3047216467b86408b4f89e5b4898a76"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/daily10.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/daily12.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "edd0cd5b36c01da1956cc24c19b3e2cb5512fc9bd1bae5b18b03a661041a6f24",
+        "wire": "2ba4efccade0225bf0349702fa9876011f6e22e56c6e7335370a929304c78202"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/daily12.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/daily14.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "7240230009fe1b67b0f4638921e22aae091f8dca88ff9fc095f5b3fd0591c8ea",
+        "wire": "dffdb8aaa7a432f67b9e95cd30539897eb0b2a7d11e5bdb88d2272245fd32987"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/daily14.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/daily16.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "7240230009fe1b67b0f4638921e22aae091f8dca88ff9fc095f5b3fd0591c8ea",
+        "wire": "07bb14a0e5b1a7617e222e910e767d2adbf97b00084e2365645c99a302d69bbf"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/daily16.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/edt_applic.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "e799d7cd8f1acf41c451d70ae3c0ef1a3da9d6531b7dcd014e525417b1e1d2bf",
+        "wire": "97b6fc51c4f87f256eb9859a5c4e5b8b3e5704751c7da69254d6a7e1839b5da5"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/edt_applic.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/month.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "6e6980359a8d2cd9299b32de4d96dcf374b80e8a8c303c4c276f0bf98b14577e",
+        "wire": "e0226b48f1e2b7946dd7eb3b6f43e599e0cce3db961d2f0de362397bf8b8bab3"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/month.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/month10.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "b1706d345fdb43a04472dde498b625949405ecdeed20875fb406e2b2be6a93a0",
+        "wire": "ca2017e4c54e9c43d13411e287e9a524e964c2ee680a3e766d631c0e108375a5"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/month10.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/month12.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "ce99bcef98d247388818659fcea9f6a9b12a7241a66f79005b5b8e3cf68f2f84",
+        "wire": "b13eb4cfbf13411539a2f7d5cb3c93f9ed99e0c9745d091707063bf88d7c3629"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/month12.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/month14.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "58ec73c078797f2403f0ec8a028efc37c343e2dd63ab420c1d6cd36489f13fad",
+        "wire": "9823253fd339f9f65e7f9be1c75966c9929e8d5b4b8164a54f7d9afd6ef085bb"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/month14.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/month16.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "58ec73c078797f2403f0ec8a028efc37c343e2dd63ab420c1d6cd36489f13fad",
+        "wire": "749a3a94402c8ca78f0c756aac910ef0a2d52caf8885aa1a1d43f572bcba665f"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/month16.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/semi-mth.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "41366eafb8d9581f54e9d504b0f62854fb4d406774625ada4878119313fe05c4",
+        "wire": "4d02b5522a2b5bb2da2c38bd64d8e9d1f51b5366aefba1554c6844789924eca3"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/semi-mth.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/semi-mth10.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "85d6d45a682c9e04fb84857d413b51c392bac1ea774cf50918e0a389d9b23592",
+        "wire": "ad06b2fbeed0edcbc14b228e32fa00db1cfa27d275e9d7035682439a1bf8efc1"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/semi-mth10.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/semi-mth12.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "c5aa2d83f6c570be741999589b16663763fce2e90e65ff2e1c3b43c00fb7d45e",
+        "wire": "8b27fd121648f3025fdd548bd62612304d7ddad0eccf468d9e84c9fd51d6d90c"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/semi-mth12.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/semi-mth14.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "afb62c391c1e2a08fbde8e8d4c19ce5aa04e6faf88202921560206bf0748d957",
+        "wire": "f4dde40d96fb32c3e53b0020547f2ed67d873278e5bd4e97b332cc7974876051"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/semi-mth14.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/semi-mth16.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "afb62c391c1e2a08fbde8e8d4c19ce5aa04e6faf88202921560206bf0748d957",
+        "wire": "300333f2e5d73b3985544ff2d74c76aa86a9ea35e3e4f17f04f7df68ef5da957"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/semi-mth16.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/weekly.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "30f8c95da1b88cc6013bd588e7741c564df61991c2c7e4cc6c7f875191419cab",
+        "wire": "c944b0c027c8641135e97d97487bece5414c11f57b1178a7b1091d4326f35c21"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/weekly.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/weekly10.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "38ad860b4bd154e7010ff5bb9a67c6a0cbcbd46dbb18494f1af8af65af2faee8",
+        "wire": "8f3cd735bb6d9e7cac2e7bc034ae220eb978b9c779a4775dadebcc383725cd64"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/weekly10.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/weekly12.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "6da346321aea57490545d7ca29c32c6ace34956f4f61dc98564a3a7f89190bb6",
+        "wire": "13f8515e6442d1dd65a5099bd55febd4d0e72953b0a8c98b3ee00a53f5bf0aed"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/weekly12.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/weekly14.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "8b19fd5bb9e81a681c40a9fb4b62629692c22395483d3f234e72fbd718066a75",
+        "wire": "d33061acdbf7718dbe3994b22dbaccd8c72c7be72546fada951d2873088bb38a"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/weekly14.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://revenuefiles.delaware.gov/docs/weekly16.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "8b19fd5bb9e81a681c40a9fb4b62629692c22395483d3f234e72fbd718066a75",
+        "wire": "0d0a88bf0fb0c915ea5c1e465e0a9595855ddd43550b433388fbb46b44c695a7"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+        ],
+        "url": "https://revenuefiles.delaware.gov/docs/weekly16.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://tax.ohio.gov/business/ohio-business-taxes/online-services/thefinderschooldistrict": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "assets": "097ddea9b40412f3043b95f805cfd4976ef1f53723caa8c250d6cc172f5e49ad",
+        "body": "7921c4fe81fe1f2ff31d277bde708be3948d6d4d41726e368e726311f7000092",
+        "dom": "969b618ba39093dfd732b7522897608e4ba131ec3398a29714e741f9b36595ba",
+        "screenshot": "ae9b2017f1401c2430c723fe6061982330324e85a59407dc7c926cfc09a2ed40",
+        "styles": "556fa7dbecf345bfe3e3908564c09272bb69568a75cf3ec6399d2b34e658ad86",
+        "wire": "b579df52306a9263dbc8cf8a03cfe2f684713fef78d72ca1523972e6ef393f72"
+      },
       "source": {
         "alternates": [],
         "categories": [
@@ -461,14 +1235,14 @@
         "title": "Ohio Department of Taxation school district Finder",
         "url": "https://tax.ohio.gov/business/ohio-business-taxes/online-services/thefinderschooldistrict"
       },
-      "status": "failed"
+      "status": "baseline"
     },
     "https://web.sos.ky.gov/Forms/OccupationalTax/Form OL-S Single District.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "38201f24e8d7963613606bc37fa663e5df938fedce1123b456272194186216cd",
-        "wire": "a9e590c447bb3b88a560ca12962328b7e1fbf00f052dcb8c9525432318896e83"
+        "wire": "373c3862c2890355f5346d74b76a3d91a621f6f6fba1d3047a7dea3dd2ce42a8"
       },
       "source": {
         "alternates": [],
@@ -485,11 +1259,11 @@
       "status": "changed"
     },
     "https://web.sos.ky.gov/Forms/OccupationalTax/OL-D Dual District.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "f37de5aa0558ca34d236af4dd41167234ddd5be2603b69bc72181ae8cf7fbca6",
-        "wire": "bc1e43d3dd67b69c194060014d44f0912776b863782c8415d70aa89e431d1195"
+        "wire": "43f7bcab2f4e8a3a7aa2e3f3a5cd0bf8de0667a87bf79e33a2d15a9125a9eac3"
       },
       "source": {
         "alternates": [],
@@ -506,11 +1280,11 @@
       "status": "changed"
     },
     "https://web.sos.ky.gov/Forms/OccupationalTax/OL-D Instructions.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "ec582eb461335a2b4e90665810cceea74b8c5d3e2f27259a69fb9603dce4284e",
-        "wire": "1ee80ba5fc1113a18599f2c0fb79ea098697deddbe8f73813b7ecd5ed56d9871"
+        "wire": "abd1f5b90f6abeed3933842fbc745ed11cd7dbcbdd3b0a51d9958a0e954a2e8f"
       },
       "source": {
         "alternates": [],
@@ -527,11 +1301,11 @@
       "status": "changed"
     },
     "https://web.sos.ky.gov/Forms/OccupationalTax/OL-S Single Tax District Instructions.docx": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "d4db28289975d826311f7b6b1761f28761a00d0d71f53003c4fef3c0792eb141",
-        "wire": "166bf2bfc170da6b5e2d48b186a6f84af5ce71c1da546c606476a4e945612b27"
+        "wire": "677fc8ebd393c1cae034c9b29ee90255eda6f439f4ec805ad1d1348286a03335"
       },
       "source": {
         "alternates": [],
@@ -548,7 +1322,7 @@
       "status": "changed"
     },
     "https://web.sos.ky.gov/occupationaltax/": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [
         "https://web.sos.ky.gov/Forms/OccupationalTax/Form OL-S Single District.pdf",
         "https://web.sos.ky.gov/Forms/OccupationalTax/OL-D Dual District.pdf",
@@ -556,12 +1330,12 @@
         "https://web.sos.ky.gov/Forms/OccupationalTax/OL-S Single Tax District Instructions.docx"
       ],
       "layers": {
-        "assets": "e49595a8aab8e5b2ab2cd47e520422236846830de1f3a8b62ac49251eef61d72",
-        "body": "82e3bb369f8ab8ad5eb61f9b2fdae6f0ec681fc1cf12db12744902a7e3eec95b",
-        "dom": "1f02059a157204d5e7321aaf46dbb4dbca54e96eb3e22b379e5542e77d5de8a6",
+        "assets": "f3492ddef0c30697ffede8086a2ceb4aebc9527130484de632c2941576af4deb",
+        "body": "bef654018fb8b3fff20cb0a96da163ea7399ee7b708e7dc7dd2cc7cae096e3d5",
+        "dom": "011f44e59a8b0da41521d3becd0540b249956ae954bb096f3c334fda53d22b6b",
         "screenshot": "d1ddebf9633301e0b6fc0c60f88b7bb1d65991bf03c9d6fd6d83a0bc12599ce7",
-        "styles": "7bdc1316bd07d060a166b557a94a0edd835ce6890867444dfa1f7aae8c04ee96",
-        "wire": "bbea16e124cc3e10c9b4b80394f7653cedaba5593d4aa536f0bd32483933a9ef"
+        "styles": "3323dff0219430d406f7fb67057e8dccfd0d463b39fd038c7592fcdbc01a98cb",
+        "wire": "2c1a3a1c1bc53b823598aed50d2a4d2e6b3f2e0c65e0d811750366d724c1b2d0"
       },
       "source": {
         "alternates": [],
@@ -573,18 +1347,18 @@
         "title": "Kentucky Secretary of State occupational tax district forms",
         "url": "https://web.sos.ky.gov/occupationaltax/"
       },
-      "status": "partial"
+      "status": "changed"
     },
     "https://www.dol.gov/agencies/whd/fact-sheets/30-cppa": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
-        "assets": "87b9a1ab0911484857f0fd4687c4011bbe7d470e6e7536130c3343b1bbc4d51d",
-        "body": "9301bf31a41ab5ca601862fc309f7d0ceeac283015ed02180bd758994d99706f",
-        "dom": "0eb51955595d272b68cea1c28dd0d3e89d5a33fbdc6aad6000ef3999c130ad15",
-        "screenshot": "cec46c7c1923159086f56f78b108914165367dffd81b2041f8d96dd58ee9a775",
-        "styles": "f207a61b335f758dc84055cb444f03ef8ead0a0ddd0199e3774410f703b5fc9e",
-        "wire": "b18d19027de843815dad36ef5197ff161c6823fe54cd7767c8f02d391d964e68"
+        "assets": "5087819a525abe9c270fec3c8a5faab6bf51b2b24cd8c308926a6d69446626f4",
+        "body": "4eef1df63020b5bc0000bbba614a5254b4b4718815bea4344ac125e1d42ccbdc",
+        "dom": "e45b86eae83f4d3cae0deeccc73c284e749ea9f9b1a8ee2d23ee363b2123d363",
+        "screenshot": "c3c56b648970e0aee3f5d452cf11c5b2150abc0b20447cc369a76255bd08fdab",
+        "styles": "dd4ea496ec4ea538034a58a345874af14b4fa17e78d8d26b00539298da8bec23",
+        "wire": "d2981d00a7d29ad5badbd3bfe3a142bdd0746b6cb5feedbaf77b4e8b0c7a5fe1"
       },
       "source": {
         "alternates": [],
@@ -596,10 +1370,10 @@
         "title": "U.S. Department of Labor CCPA wage garnishment limits",
         "url": "https://www.dol.gov/agencies/whd/fact-sheets/30-cppa"
       },
-      "status": "partial"
+      "status": "changed"
     },
     "https://www.dol.gov/agencies/whd/minimum-wage": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [
         "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FLSAPosterPolish.pdf",
         "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FLSAPosterRuss.pdf",
@@ -619,12 +1393,12 @@
         "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/minwagecn.pdf"
       ],
       "layers": {
-        "assets": "4868454ef9ddfec76001136830b22fd3fa261958e27ef96f660513c5fb1dd586",
-        "body": "0326ce5306ed0b9874a975bebbf7e8e17450959fbbfdca1edda91ce4dfd19576",
-        "dom": "b81b1e05cd6cc0d8c0dca0f151cce0a2c1f4d849430e6bf85008fc2916444816",
-        "screenshot": "cd671eed73c5ed090d87164c9a4246327e531131b12588f3ce96fcd34c1fa6fc",
-        "styles": "9dab9c48327f936a68e061429891afb6cd4254f693e7ccbca65895883975b8fa",
-        "wire": "c17106b18ed8f7f2834e768d84f3286e6885a6df4fff1cbe891fc710d0d36a23"
+        "assets": "0e75fcbfc08145a797602f5182ba72f7732eac763ded76995b3728eedba82e2d",
+        "body": "c1a128b77729ff32191155375f03de549d72928966791d118a7942f216067efb",
+        "dom": "9052f55e5c156782a05777c0e3e83f0c07468751960f32703d92d633042e1db8",
+        "screenshot": "0844b276d48feec1fb4c77bc8200ce3748799d940e9a5e0d636a20b4584caeb5",
+        "styles": "55cdb8cb73e7a6a1b58f9de9b3ec19a9c0a406ed1464f1960f774e45909226f3",
+        "wire": "b2ca24cdab46a41d3a8a16fbc0f519172d5c4f21660df3d2236fcd78a6228cd4"
       },
       "source": {
         "alternates": [],
@@ -636,18 +1410,18 @@
         "title": "U.S. Department of Labor federal minimum wage",
         "url": "https://www.dol.gov/agencies/whd/minimum-wage"
       },
-      "status": "partial"
+      "status": "changed"
     },
     "https://www.dol.gov/agencies/whd/minimum-wage/state": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
-        "assets": "21995733191dae6b96ea619bccf9885cb7245b973fb050030064a688d5e3ade3",
-        "body": "ede1c15a76db95565ff67bc877d3ee7781e01d474976329c5cbc99501cb5e35d",
-        "dom": "165346b387fceb89f4db367470e03bf0263656c11f308e8270fc7cc736066a4d",
-        "screenshot": "4cb54b016714b6f4b35644cab9d5d9a79be399b3eef277384010c8dd50bc35f9",
-        "styles": "87bcd4d0b04f1b346f941ace61c56511e6cd8818f5d3b6eb721add114ebfaa1c",
-        "wire": "0e94b41c2724b1242a51bea93e1dfbde928e8ca03bb4a7948e698447be394d6f"
+        "assets": "7d0bfa759e719ae47a31791fee4d56b33d74fec1ba5441209874987e8a12d8a7",
+        "body": "a29709597669d257c18b83a6242784d4819874c797cb3f9a4b558c078c9bce14",
+        "dom": "32f236619e002e836b7ae38a6125b4c6c77e2755843b817d33fb0130f6ac5f87",
+        "screenshot": "881969b8dfece787e10ba96b06863d55d0a91cd42befd72f587752cb1e96e0a4",
+        "styles": "6e6ba64e57604d2eb277544031f25992bf338b3da9f481d0dd7dd32a0861de84",
+        "wire": "879f2c8d09aca9e9e65e3d5f4642ccf0f5ed35ecc1901bc38a1bbe6d551ccfd0"
       },
       "source": {
         "alternates": [],
@@ -659,12 +1433,38 @@
         "title": "U.S. Department of Labor minimum wage by state",
         "url": "https://www.dol.gov/agencies/whd/minimum-wage/state"
       },
-      "status": "partial"
+      "status": "changed"
+    },
+    "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "assets": "ae8a66d41df13a5e4f1d983da4ecbcaf91809b31a9f48ee03a780c8cef9b7f60",
+        "body": "2c34d38661308afb8b068246cde300c9437357442df54baf4ab8371783fdb899",
+        "dom": "40f660b0e494f9a8c9a526bc342d74b888bd7689f8b0f9153b69327d79979861",
+        "screenshot": "f0b31e0cd0a5dbfe17c2f9051c14ad4d4714c55268eea8cf6cf2e9723a1233b7",
+        "styles": "706417f200581c3105fa72d7809e8ad5bd28e7cb057a5c22e728d424e79326ec",
+        "wire": "435d0b85387c74306dd6cbac2ff34a01b8334ecf1b07af19259733d278614d64"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "minimum wage"
+        ],
+        "files": [],
+        "kind": "index",
+        "title": "U.S. Department of Labor tipped minimum wages by state",
+        "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped"
+      },
+      "status": "baseline"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FLSAPosterPolish.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
-      "layers": {},
+      "layers": {
+        "body": "7b688b932ac5776d65234162fdfbaac299654c3f93176ad902895c2c2c255354",
+        "wire": "16d5ce413a263556e71bc3afbb95b48d42a393f3f744ebcf0b307d332fbadf81"
+      },
       "source": {
         "alternates": [],
         "categories": [
@@ -677,12 +1477,15 @@
         ],
         "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FLSAPosterPolish.pdf"
       },
-      "status": "failed"
+      "status": "baseline"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FLSAPosterRuss.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
-      "layers": {},
+      "layers": {
+        "body": "f5f7580965ea9a3a52fe14724a7d16761cfc63ea37f75cd82e35e5fc99729c7a",
+        "wire": "219c608e4ab8006bde413f93314624d17c8b763c1158b6bb99fbec93d64a121a"
+      },
       "source": {
         "alternates": [],
         "categories": [
@@ -695,12 +1498,15 @@
         ],
         "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FLSAPosterRuss.pdf"
       },
-      "status": "failed"
+      "status": "baseline"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch10.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
-      "layers": {},
+      "layers": {
+        "body": "611808b00108032709f9af3854693f878bcb33b039b7a2b0688e22ff7f7c9737",
+        "wire": "4706b03a39b231b6c699414ac481f3dc22b5055e9d36216fd9ed5a44d1404d3a"
+      },
       "source": {
         "alternates": [],
         "categories": [
@@ -713,12 +1519,15 @@
         ],
         "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch10.pdf"
       },
-      "status": "failed"
+      "status": "baseline"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch11.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
-      "layers": {},
+      "layers": {
+        "body": "a317a3bb2f80be7ef68d4ee09a3a49da09523cd53af5d63d55923ca36a5a1913",
+        "wire": "50aaa736642bc34bd08a0683b01135166dc8fd1f6706af3a6a57bf62e4b9610f"
+      },
       "source": {
         "alternates": [],
         "categories": [
@@ -731,12 +1540,15 @@
         ],
         "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch11.pdf"
       },
-      "status": "failed"
+      "status": "baseline"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch12.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
-      "layers": {},
+      "layers": {
+        "body": "6520b07435a107b90ad07a783a1f04af8b206a2cf47f28311a09db8a6c705153",
+        "wire": "a2bd30dd49ebe6189a31dff4d6e1b6f2dcb0c0b85c371248640aa93a40a2e7e0"
+      },
       "source": {
         "alternates": [],
         "categories": [
@@ -749,12 +1561,15 @@
         ],
         "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch12.pdf"
       },
-      "status": "failed"
+      "status": "baseline"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch21.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
-      "layers": {},
+      "layers": {
+        "body": "bd1540e1650aa85c5ba52fb28452a2a4d01581f728972cdc05a3877d2611a176",
+        "wire": "eeade0ac1ad73ee935dddd285ac2d30f0d3acde44b5245dd70bfbb0744fce6aa"
+      },
       "source": {
         "alternates": [],
         "categories": [
@@ -767,12 +1582,15 @@
         ],
         "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch21.pdf"
       },
-      "status": "failed"
+      "status": "baseline"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch23.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
-      "layers": {},
+      "layers": {
+        "body": "8d9f4d0ba62fd091597e9352e545520708267e75a5dd2066eadf584b04cfb40b",
+        "wire": "85c181629f35c6e4b8e8d6439bc11faa6f73dbaf7d2c993553a8120253ec3494"
+      },
       "source": {
         "alternates": [],
         "categories": [
@@ -785,12 +1603,15 @@
         ],
         "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch23.pdf"
       },
-      "status": "failed"
+      "status": "baseline"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch25.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
-      "layers": {},
+      "layers": {
+        "body": "d8e6bc939946e9e847c0f5ff6e9ff844040b8fb58c0c949d7a5cbcafec0f8b47",
+        "wire": "4c15b7f0f4c56ae935f0448aa345f10246d8d030ba1fdbe2ccd12238c4e76180"
+      },
       "source": {
         "alternates": [],
         "categories": [
@@ -803,12 +1624,15 @@
         ],
         "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch25.pdf"
       },
-      "status": "failed"
+      "status": "baseline"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch30.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
-      "layers": {},
+      "layers": {
+        "body": "30e5aa230d28faf05ec2f28a41687232de1b8881a247b612046b5846340187c3",
+        "wire": "c65187c31e57ac1e9bf4949206718fa64c7917bbe0deb35e3e2051afc0100468"
+      },
       "source": {
         "alternates": [],
         "categories": [
@@ -821,12 +1645,15 @@
         ],
         "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch30.pdf"
       },
-      "status": "failed"
+      "status": "baseline"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch31.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
-      "layers": {},
+      "layers": {
+        "body": "2193a046263883cb93885fb6e8305a8a4e51acdac46767c7fce152b8fc28c91f",
+        "wire": "dea30ec5bf365ebb66f290b88c4433c106b7b020bb28def30389baf28b9c7f01"
+      },
       "source": {
         "alternates": [],
         "categories": [
@@ -839,12 +1666,15 @@
         ],
         "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FOH_Ch31.pdf"
       },
-      "status": "failed"
+      "status": "baseline"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/MinWageHmong.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
-      "layers": {},
+      "layers": {
+        "body": "a492a408b3b99fe2ee5d8451d0a06e3132557d4afeb38ae24037299ba1e27d22",
+        "wire": "8a217c45ef12bd616dedb4a964617abe91c7420db8724e54318fd84292d2fac5"
+      },
       "source": {
         "alternates": [],
         "categories": [
@@ -857,12 +1687,15 @@
         ],
         "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/MinWageHmong.pdf"
       },
-      "status": "failed"
+      "status": "baseline"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/minwageHait.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
-      "layers": {},
+      "layers": {
+        "body": "1e59df1aaadb4b4b2f59eb36df218d682375640e75c193ff2a1348797210ac5f",
+        "wire": "0dc7ce8bd5c587c71ddaaeee0def8064cab9adb098d7612376a797040cb80a65"
+      },
       "source": {
         "alternates": [],
         "categories": [
@@ -875,12 +1708,15 @@
         ],
         "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/minwageHait.pdf"
       },
-      "status": "failed"
+      "status": "baseline"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/minwageKorean.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
-      "layers": {},
+      "layers": {
+        "body": "3db653119872bf61b607d9c98ae11c921335c9209df600b2c2114398e41a96d8",
+        "wire": "a8cb056c85e9086f6e97c294112e11089663b57e5010e6683ecf6cab3e2925d1"
+      },
       "source": {
         "alternates": [],
         "categories": [
@@ -893,12 +1729,15 @@
         ],
         "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/minwageKorean.pdf"
       },
-      "status": "failed"
+      "status": "baseline"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/minwageThai.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
-      "layers": {},
+      "layers": {
+        "body": "8ddb33899f2731f8e3a7d7ea319cd6b148d2f25b0eba7cb2713f516545f93a17",
+        "wire": "5ad3ae4c7c094c13c3afac406c1dcb7af1c3c49e106d127c5246a07a1f4397bc"
+      },
       "source": {
         "alternates": [],
         "categories": [
@@ -911,12 +1750,15 @@
         ],
         "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/minwageThai.pdf"
       },
-      "status": "failed"
+      "status": "baseline"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/minwageViet.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
-      "layers": {},
+      "layers": {
+        "body": "23ee13def67e4f9582aee40d628f3d031dacc9390c7cc81ee327c4d458473503",
+        "wire": "bae41a8453a871aacf3f402d58c78a29cafe36133b66b950713ca6627776d781"
+      },
       "source": {
         "alternates": [],
         "categories": [
@@ -929,12 +1771,15 @@
         ],
         "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/minwageViet.pdf"
       },
-      "status": "failed"
+      "status": "baseline"
     },
     "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/minwagecn.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
-      "layers": {},
+      "layers": {
+        "body": "8dfa563489ad8db617af9137c80a25275dfb27670066e34d5fa32d2fafc634c4",
+        "wire": "8df048269078839fd20cb114c6ce563128b13784c6f86c152fffd5664c92bd0a"
+      },
       "source": {
         "alternates": [],
         "categories": [
@@ -947,14 +1792,14 @@
         ],
         "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/minwagecn.pdf"
       },
-      "status": "failed"
+      "status": "baseline"
     },
     "https://www.gpo.gov/fdsys/pkg/USCODE-2011-title2/pdf/USCODE-2011-title2-chap20-subchapI-sec906.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "b19a4f7d50497b563f5ce6ed9c43740daddc63eb96616f891d9e4eeff3082df8",
-        "wire": "af558aa3a84b6b2a035c1fc957d169472e7abd458fd97562aefa1fd20266e01e"
+        "wire": "b00193645534df4f3a7f9bcfb375b4ccbb9fdd7e154aa74d8d216031259861b2"
       },
       "source": {
         "alternates": [],
@@ -971,11 +1816,11 @@
       "status": "changed"
     },
     "https://www.in.gov/dor/files/dn01.pdf?lv=true": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "5eb64923aaa1b0f21c105dd64ab318fef290b232864109cd571d7bb9375b5315",
-        "wire": "6b2dc6b719c49a5360f6fa4e062cd808eb278d434bec67520cc063c4c6f0bc0b"
+        "wire": "07c589d90cd01d863affcac348d6f5f705ec461b4009d11ad3306098c32ce9d5"
       },
       "source": {
         "alternates": [],
@@ -989,16 +1834,42 @@
       },
       "status": "changed"
     },
+    "https://www.irs.gov/businesses/small-businesses-self-employed/backup-withholding": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [
+        "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+        "https://www.irs.gov/pub/irs-pdf/p1335.pdf"
+      ],
+      "layers": {
+        "assets": "f3d6d152189f8ed6ea00b6aed5fb6071dea1e856adc6c0d41b42792b5e7ab7f8",
+        "body": "418aeb8000f464250dd31137a93a33533429f62903ebb09f753f59ec03c6d711",
+        "dom": "7f6e0e863f081c7a285810f370af8ad31b4a93d0f87589db0b93c185d00a0bd0",
+        "screenshot": "c2d43c301498aea002880baf6c7be6170ea73496104ef34169ebe14ae6a73fe5",
+        "styles": "b53000961c818fe5e12fb91ad9426df6d8400571c7b7eed5416a01b5e1c2e88d",
+        "wire": "384b89d1c539fd2208d2769f2a25e21777d55f234e163b464c53e0399b764a7d"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "federal taxes"
+        ],
+        "files": [],
+        "kind": "index",
+        "title": "IRS backup withholding",
+        "url": "https://www.irs.gov/businesses/small-businesses-self-employed/backup-withholding"
+      },
+      "status": "baseline"
+    },
     "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
-        "assets": "218831a7432c278f7df0223c86fa3efce3aa0ac1b5935fcab34954c6d963ccb6",
-        "body": "b34b5632dfe6f1ac2c0f7180d445cf8dc0326d88f46b930e9634438ebdd9c935",
-        "dom": "ba72a290defe76e0081808f72e00369392c8a2b260c5668dfffa913cc40a59ee",
-        "screenshot": "361c738ca8df0ca0993da9ccba4550f44aebe3921bed203f671a307e0176ec75",
-        "styles": "240e50f563785c401c06ff632f1eecea89d7adb3f1f7eb969d1cea289ad049d8",
-        "wire": "f8afc51ab2e692c1a0202279dc586bde922395d0570b38db494e73b2459912ae"
+        "assets": "9126cb840218f338c5724cdefce7b3c9dbc1d934781c9ae278d79a671b8160d1",
+        "body": "23092aeb770fc6d2ca654a1154d9691d5c3ba43e6bf3edfe8c1d218093200b00",
+        "dom": "76d7738a62e8327464c1b1450528555fe0457860c9e3ceb24868c168428e1a85",
+        "screenshot": "33fd333871efde22b37658287aeed773c42ae57cb49e066e82fde36c577539f4",
+        "styles": "2f0e21ea31c5cfd7771056784cd7d016266ba3bee0aa4df5deab848f768f3cdb",
+        "wire": "e8137c03c40db1add0696fe45461669e610bb1d25aa005d0cb862c3cfd7c392c"
       },
       "source": {
         "alternates": [],
@@ -1010,14 +1881,11 @@
         "title": "IRS employment taxes",
         "url": "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes"
       },
-      "status": "partial"
+      "status": "changed"
     },
     "https://www.irs.gov/irb": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [
-        "https://www.irs.gov/pub/irs-irbs/irb25-52.pdf",
-        "https://www.irs.gov/pub/irs-irbs/irb26-01.pdf",
-        "https://www.irs.gov/pub/irs-irbs/irb26-02.pdf",
         "https://www.irs.gov/pub/irs-irbs/irb26-03.pdf",
         "https://www.irs.gov/pub/irs-irbs/irb26-04.pdf",
         "https://www.irs.gov/pub/irs-irbs/irb26-05.pdf",
@@ -1064,15 +1932,18 @@
         "https://www.irs.gov/pub/irs-irbs/irb26-46.pdf",
         "https://www.irs.gov/pub/irs-irbs/irb26-47.pdf",
         "https://www.irs.gov/pub/irs-irbs/irb26-48.pdf",
-        "https://www.irs.gov/pub/irs-irbs/irb26-49.pdf"
+        "https://www.irs.gov/pub/irs-irbs/irb26-49.pdf",
+        "https://www.irs.gov/pub/irs-irbs/irb26-50.pdf",
+        "https://www.irs.gov/pub/irs-irbs/irb26-51.pdf",
+        "https://www.irs.gov/pub/irs-irbs/irb26-52.pdf"
       ],
       "layers": {
-        "assets": "36f2fa242e765f87d09c349ff2e0decf5942e3c7e0bb36f8c860d8876952f2a2",
-        "body": "e8dbf8cd7c8bf1dc3dcf4f4cde604d381bc47bc6415bc885f17dae27953e045a",
-        "dom": "3e493f45909bd4a7b1c1951eb4036e6654e9389976db219562ca88845a1ea02e",
-        "screenshot": "f82190f764e9717dd7f292e3e7931b752cf86518ce3a732796f645d9283ebeaf",
-        "styles": "5ce9d696e16cfca2d1c9513f7f02d670a003b1149323454198ceb3249e33f33e",
-        "wire": "be8caeccee2d731ffc18dde06ec861a1127e8b75769cdd74d128361a9ec8ab0f"
+        "assets": "42021c91464d257d5799b42f171dd1ddb33cd6ab9af889d90fcc7d920057035a",
+        "body": "0b02b56647655e9e373221806493b382119854fc78dc53a7d1cb3f660e4a19d0",
+        "dom": "e31953109618b9d1d116a1a42e7a8746e0ea881fc81d9ae4d8f5a853c764e71d",
+        "screenshot": "9c0ea24a944a35bb7125edd725183146e379e096206fc47e7966fa56ed995173",
+        "styles": "6a804f0a34c396031f8e28053755c94b9ca3fd58bdb844a8905af583aab18967",
+        "wire": "895cd44e3adce83d054d63e9b04cef621031f5ff473b2a6b0cb520fc1f93febf"
       },
       "source": {
         "alternates": [],
@@ -1084,77 +1955,14 @@
         "title": "IRS Internal Revenue Bulletin",
         "url": "https://www.irs.gov/irb"
       },
-      "status": "partial"
-    },
-    "https://www.irs.gov/pub/irs-irbs/irb25-52.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
-      "documents": [],
-      "layers": {
-        "body": "d49ba1fb4b4e696568d391180a85da1da413b52b770f54974b9b7f42669b1588",
-        "wire": "f81734ecaa90d1f438d0a8b4e08516575580067ba016e765b2b01b16a812e7f0"
-      },
-      "source": {
-        "alternates": [],
-        "categories": [
-          "federal taxes"
-        ],
-        "discover": false,
-        "files": [],
-        "parents": [
-          "https://www.irs.gov/irb"
-        ],
-        "url": "https://www.irs.gov/pub/irs-irbs/irb25-52.pdf"
-      },
-      "status": "changed"
-    },
-    "https://www.irs.gov/pub/irs-irbs/irb26-01.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
-      "documents": [],
-      "layers": {
-        "body": "96433b7038faca2706633cd59f7a6d8a6c784408710e069830868e348237f044",
-        "wire": "1adcc598e73451b53a3a776e821adc4ee982e24d9cf6adaf3c3e6e0014058414"
-      },
-      "source": {
-        "alternates": [],
-        "categories": [
-          "federal taxes"
-        ],
-        "discover": false,
-        "files": [],
-        "parents": [
-          "https://www.irs.gov/irb"
-        ],
-        "url": "https://www.irs.gov/pub/irs-irbs/irb26-01.pdf"
-      },
-      "status": "changed"
-    },
-    "https://www.irs.gov/pub/irs-irbs/irb26-02.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
-      "documents": [],
-      "layers": {
-        "body": "6a9f27be10120ff2de34f1e9748119a871a57b546d31fe3264edcfe54d445443",
-        "wire": "ed0ad8ddce8b4b341a838febcf94f1977b6ede1df0f697d9e23dce9ccfa5e723"
-      },
-      "source": {
-        "alternates": [],
-        "categories": [
-          "federal taxes"
-        ],
-        "discover": false,
-        "files": [],
-        "parents": [
-          "https://www.irs.gov/irb"
-        ],
-        "url": "https://www.irs.gov/pub/irs-irbs/irb26-02.pdf"
-      },
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-03.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "19e070df0e4565afea64d09fd72d9194b8a62f96bd04943bb0406a4c77ce0f0c",
-        "wire": "cd432c33963e63fbc95d9ead372702ffe6e6cbf27720b62b8656f4fd657f5911"
+        "wire": "6b24e6d9e7e493cb7a32a39c97d7f27236465e964ded03388f43133fc6a62171"
       },
       "source": {
         "alternates": [],
@@ -1171,11 +1979,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-04.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "8144aab7a17f535ade69238bc670caa7336d4e8e6cfee494a02f4bb8b691d199",
-        "wire": "4b2eae6dd8b559acb8a35d659d3ec724d97cc79fc82d41e86a702713b38fa4b9"
+        "wire": "12d3cba03c88806c6147ec6a3f6be522b4044f53848edd64113ffa0b938b1ce7"
       },
       "source": {
         "alternates": [],
@@ -1192,11 +2000,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-05.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "cc6bb495e9502b5e6d79ca592f686f9a44a1f9996b27a4bad1a4f82c5ca0a54c",
-        "wire": "df7f9eafb33ba589d152db6f2348dc61a015c7278627a8eaaa2921d46e076718"
+        "wire": "6bc806730033fa71f52bc82a116d8650ab6d7e2ef79942cddcfe58f0832a376f"
       },
       "source": {
         "alternates": [],
@@ -1213,11 +2021,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-06.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "de89e2ed782de1212fb60c811eb6ba043072ccdf06b4c8587c07e769106c0a5f",
-        "wire": "c5131bc8fd1ba01f32c3b0cea8b1f1318dec210aa02538f04d02e33033ba4766"
+        "wire": "798658c757d19790da9bd55b0805f0ecd41975872dc26a6faf8cdc7606ba4a1f"
       },
       "source": {
         "alternates": [],
@@ -1234,11 +2042,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-07.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "1e00f2644ebbe1979607ab82c5849c2bad3450be53195c623891daf813e37853",
-        "wire": "8e71ea9d81b6514ab53c5e7b253a0501a9eff775caf2914186c513aa540a4cfc"
+        "wire": "9d592241fa7b0d18259bf3c58f88c0780361598e414a93f5ca21d4f05ca16f0e"
       },
       "source": {
         "alternates": [],
@@ -1255,11 +2063,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-08.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "ac3604bf1e9fdc5714a6201e6afa287a5b83b7b0553902033f7a163d73cfc0bc",
-        "wire": "325191636275264a146601bbfd5dad671b09e4409bcc5dbde6ba64afc686f81e"
+        "wire": "1598bb4ba17dbc612f8a44c42d9feb7426b1989867a5e58764eedab248fc9c04"
       },
       "source": {
         "alternates": [],
@@ -1276,11 +2084,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-09.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "3e045fd585fc3cf3044d613b2274acfab3ef80361c952e75a0560cccc1067be3",
-        "wire": "17a772a2e2acd92fcd1f011b489f5c55f9a046e4782402e296177cb8fb18560f"
+        "wire": "5ab77899cee546f90606bd433a664b11705da53e961632ff20ad68310007547b"
       },
       "source": {
         "alternates": [],
@@ -1297,11 +2105,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-10.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "1daac44649ff595e456677a585170b537c204274a9b8c53745db56f2c4d17d9d",
-        "wire": "da45d2cc5357076f8b5add3044534e8974ba6e5c30829b5baad4a13a597e6701"
+        "wire": "bdfc3b9076c7d60851786a65bb04e14f86f64c201faf37767427190b9523775e"
       },
       "source": {
         "alternates": [],
@@ -1318,11 +2126,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-11.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "28826a3a92c47ce31d3842828095bc008a8eee35b1bc2557948c7a4602689f3b",
-        "wire": "c59ed1efa29927cf6f69a6929783465176309344e22677acecc954fcdae2634a"
+        "wire": "02e9144839b32beccc7cfedb14e158f693aba37743d666913bbc1cfd81eba119"
       },
       "source": {
         "alternates": [],
@@ -1339,11 +2147,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-12.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "e535047ad71a5236d8d9e93d6b1999e117892c9db974f15d800d46b11bef99ea",
-        "wire": "848262801e3b51b395887b718700729bb687f7f4cf6ccad58846020c48099497"
+        "wire": "d5ddcf2654cacccc0f11f965ee2f328fc2ef4b51736b2c478dba54bd0e8417e0"
       },
       "source": {
         "alternates": [],
@@ -1360,11 +2168,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-13.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "6908fb940a309dc47af1a2cf2ec046da1b8df4ea5319fa1b90afa91a9baaf8f8",
-        "wire": "348cde40782029cef56ad94b32ca5b83976f13b3d5c14f78fc234302aa350dc0"
+        "wire": "519e13f34ba2e8c693efe96a85dd787be86567a23b0b62c9b14ce143d7642c0a"
       },
       "source": {
         "alternates": [],
@@ -1381,11 +2189,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-14.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "ab8c89fbfc7016720b58b6bcf15beff813954e33b7c6151241800ec1cc4a9e52",
-        "wire": "36ab00ec5a59dc019e4141a1c4ade017deb86c29fcc923b5012f5e22fcdf4bd2"
+        "wire": "cdde6077b628fea3c8ba49e512f0ba8f08c4206dd64c3ff45e180e39d52d7098"
       },
       "source": {
         "alternates": [],
@@ -1402,11 +2210,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-15.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "0fa3faef0f046b83488156ce905e9023b4a09491aa69a62f0a35a82b3856cb68",
-        "wire": "ba0add3f9a61452741d6f6d323d685a88a26fc081b2fed0b56107fa96cf380e1"
+        "wire": "865c33d76173b595fb065fc93757f54e07ad613916c6349528b27cef1f2d8459"
       },
       "source": {
         "alternates": [],
@@ -1423,11 +2231,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-16.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "702aa8c7f76a7b6af66ae450ebd46ed3b901c723e4fdd94a660c28359d18121d",
-        "wire": "54d2e61b8a7740c63d780f4b8d9e321c1cba01598798dd4938af5b159a2b6f0b"
+        "wire": "94d803c1791cdfd1d4c715b77bd06c947c8c1d23f6c798c7ec75e818944e5192"
       },
       "source": {
         "alternates": [],
@@ -1444,11 +2252,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-17.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "6538b0a59688afdfcd4c496fdbdd9821ccc108432d1ab9c92be6ee5c489ecda2",
-        "wire": "4fb79de582735f925d9366cf7d5004a396c4fe2ff29a3a2fc52cdcf5546666db"
+        "wire": "cfdc92f3c876d8fb89c2d11247854751c5850d7adc36f3600441a013a17a107c"
       },
       "source": {
         "alternates": [],
@@ -1465,11 +2273,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-18.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "7a424e393915da2218968067bcd0a1c1ab758e13102c07796e2ca37a4b1f6cb0",
-        "wire": "db77aa44daad10be15e4f6baaab8e5d47cb5afbd2fa792cd773acf366111330e"
+        "wire": "9a60f30205005695dbb7d39fa1b5983f3c313f55e10d2903bd6e1963b4383e35"
       },
       "source": {
         "alternates": [],
@@ -1486,11 +2294,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-19.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "9eedef15a7fef7ad7320e2918921378bba7df4adf049c41619fc73292887434a",
-        "wire": "0bfa9a107ccdd7bd02b118daa194e198fa53cb20394468e5bf6d5045ad131ae3"
+        "wire": "6cf53ac6d5f5a1bafc797ee39f70321ffaf632193d18ec3681b90cd6d91be258"
       },
       "source": {
         "alternates": [],
@@ -1507,11 +2315,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-20.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "51c4b1cb642c4d9703b9b6ff077f9bae5066fce53b6941e473acfd373532d766",
-        "wire": "f9a7212b267167072074dca02f96430c19507812df364258d6b4601d7b73b2cc"
+        "wire": "72e73ef5c31364edf0c43d0c5d31cbd9c4f132dce5b963bcb55a83410ec7a58b"
       },
       "source": {
         "alternates": [],
@@ -1528,11 +2336,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-21.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "4b94a846f9fe115141d78eaec7eb98991c35954c9d1d3b0c131e1788afa807b2",
-        "wire": "2db9f70d728395d858cd8d49a0d553c75d31fea91f7ced9121e3568e939a10ee"
+        "wire": "0a313b9a52a261ffa248f9e4aba7acc9165e0c016aa302859f6b6b5981f6ffdf"
       },
       "source": {
         "alternates": [],
@@ -1549,11 +2357,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-22.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "ee364d94f3b589274e36cdc7ce6bd9cb3c7a6c3d13599ccce297e2aef62c55ae",
-        "wire": "c39e17330ff52cda8e80b7b66679d22155390d6d882fcb81ff959d8baebc987f"
+        "wire": "80ad8f27ac0c2ddc8f0d61a7240bd840f19180392ab0ac6b1b2fdf4b5f5892f4"
       },
       "source": {
         "alternates": [],
@@ -1570,11 +2378,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-23.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "44191d4a0fed41e7ed0568d8b8492639d1ee995b966bf6d8f516fb43060975f3",
-        "wire": "bec82f18a0731bb4d1e04986d8e80208f70e8677c49e2d39e6d8dd701f6708d7"
+        "wire": "c73ccf764b213bbacef33c121a863d869859496a8d5234cb440b725e33755c87"
       },
       "source": {
         "alternates": [],
@@ -1591,11 +2399,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-24.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "28dbffafdb20722d27c7a5c5ee161296d7002be65dd3e540d3ac065e0f1d3aa9",
-        "wire": "ae7a690886569b9fc4270465cfc9b6f524614d3271bf036789f125f40adbce96"
+        "wire": "6da751f998ca12f9f0c539398e1521ac455e73f1596e6da6fb10157e5a0e1340"
       },
       "source": {
         "alternates": [],
@@ -1612,11 +2420,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-25.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "ac44adfae41aa4190e0d5dac2e9dd9490180592023fe94c7f35237b1129aceed",
-        "wire": "6fd38393a6548deeab29b7d5013b4b34ac7adf51683b81bbf0e634a0712607e9"
+        "wire": "7e97ef9e56074043da02c48460917b8e865dffe48be1a705ea766f05a9226b76"
       },
       "source": {
         "alternates": [],
@@ -1633,11 +2441,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-26.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "9c7d7728a75e4cbbb52eca6e0f26ef846d37d0fd801a1ca056573c49721391ae",
-        "wire": "8b6252a1edbce49208aafbbb3a8787530f9f3385a8c5668faba4c6527e5870fc"
+        "wire": "8c4f52c77872c11f5ace9d49cfd27e2d590ee52d2ca098260e275912ca046e95"
       },
       "source": {
         "alternates": [],
@@ -1654,11 +2462,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-27.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "4ceb96a78a360e1e28987a3d2c305abaa6292c87f910064b5d3918f0af121246",
-        "wire": "7421742858e3f912d56381fdd9ed8beff2563390ff107fa0afa892ead8ad10cb"
+        "wire": "66c7e1d68c52df44c4ba0b9f177dbf14cc417016d377db1b762d176a58943830"
       },
       "source": {
         "alternates": [],
@@ -1675,11 +2483,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-28.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "728e8928229341ae4fa4d157874bfb14591e2eca03a347b2de7facfd5a1fb12a",
-        "wire": "d80e4eab84c6060da5702734015dd8d9aa81b8cbf6a21f3f795572536f3970a4"
+        "wire": "2fe02cad294ae61fce78a7cbff4403fef4207115a238a0d726468c7485aec395"
       },
       "source": {
         "alternates": [],
@@ -1696,11 +2504,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-29.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "ba14ab76bf382cad90b7feb20fc443c4bda5e3743878fb4f6b2d79b8c8ef18cd",
-        "wire": "6524db26806a3cc30d76d224f33e7922b4b33a9184362e06e5c8eadc4c685873"
+        "wire": "c3c6b105a24fc9ff7909ce4d5b389989047a8a095cfa92d70262199df43cb86c"
       },
       "source": {
         "alternates": [],
@@ -1717,11 +2525,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-30.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "1ff685c5665f7374d2b5c53f9d2f06c44432cc6c7baff7f12171a807319bb2d6",
-        "wire": "ffd30904562df35f1058b5fc42cba158f2d330699d6c1c3e404939e8ec5ca3c9"
+        "wire": "87b034265f09757fb3e31d95ff9ae3ad315943e7532332500bd05284544e61ce"
       },
       "source": {
         "alternates": [],
@@ -1738,11 +2546,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-31.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "d1c8054229ad1430346847f8dac38d46fcde3bf3842aa58a9ca435531c12c3a0",
-        "wire": "0d90fa416d787a290b903ccbdcc7a7d26f9d37383caf93af829265a26bcc6f74"
+        "wire": "e8f28cd0a6168861d8a9702d202e7dfcbeca820d500d8b6fe79f9f9608fc6f49"
       },
       "source": {
         "alternates": [],
@@ -1759,11 +2567,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-32.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "47a3fc48ef26db7319281dd1bac32e50286bbf3723acd9ff0640a38e1e68e76f",
-        "wire": "94a25684b0252b2f77a0a151b8fc35d389f8059584e8c25962b3b284ec9b7324"
+        "wire": "2a44d4e2b188d54e72f03ab21a6c50e784eced777f1c4fddb380eb2fd22c1f96"
       },
       "source": {
         "alternates": [],
@@ -1780,11 +2588,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-33.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "7ac7e959560b9b891eef6933c5ffb56407e162662535d89c6cab180406a7f671",
-        "wire": "edac61d67bdbcf801f42d929c12f50f72b965b0d1ff2937f4cf292c1d016c286"
+        "wire": "b63039dcfed902bf647a5b747d6fa54ccc1a338f276c9501aef1b4527c0a7b6b"
       },
       "source": {
         "alternates": [],
@@ -1801,11 +2609,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-34.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "8750b9a0d69d9b28f31d3a5dc8c1fe180dd3e27a9f93eb186667221e6bfe10a3",
-        "wire": "7a76ed72255193de0051c4690f4040c71acc147f6a07f72d10658327b5e0fd4c"
+        "wire": "dc810495381ca6d08b6e0f47e87d0835faee676e11cdd25c61b04d9eb1e0d97f"
       },
       "source": {
         "alternates": [],
@@ -1822,11 +2630,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-35.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "57481dd67f7209f2fd3bfedde3459375f36dae3c9236f1d3bfa2c69183f915db",
-        "wire": "7e6e791a4309595b82befb5a686512c76091dcc710a534d0deeaa509c58de942"
+        "wire": "c171f190af1cc57d19f81f35dee59373e65a7d887066e2b643b473e3e6a0f629"
       },
       "source": {
         "alternates": [],
@@ -1843,11 +2651,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-36.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "cf281b729b65f45607f06d89a3056e21187193f82879c9e0fc3143c401a502e3",
-        "wire": "1c457b1ad63d4397738b29578f7838d78ae853797c80038456ffab4ce23d79ff"
+        "wire": "fc1ecc2f1395d8ed9ef3cd826b5508da6f6f5b7b4946f0cdd940ff92200e5e9d"
       },
       "source": {
         "alternates": [],
@@ -1864,11 +2672,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-37.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "2692c05ac49fb8889256275dd98843501c1d67a1d56b8cb86a0d4a856d0d8654",
-        "wire": "414b3efc01438ffd4dd3b7bb9e9f577158f813e88c36bd610f78ed3a2b324c86"
+        "wire": "14fef0147c2b4b0008d517545c196429042b14e8654c6b5514eb99620c4e587f"
       },
       "source": {
         "alternates": [],
@@ -1885,11 +2693,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-38.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "cbdb71565f7d672977a5f8823e854745c3b241c8862f76d35b24fa394c3e3a01",
-        "wire": "c399bd0aaa40e0a827e6f2cd96093bbafb59803a395dbb0d928772d77b39fc5c"
+        "wire": "ff1db844cde35dcaecf5ec091f22e63054df27e0dd38043fbce36eb690a60438"
       },
       "source": {
         "alternates": [],
@@ -1906,11 +2714,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-39.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "d7771a6ba17cb11242ac1dfeb23c71b5ac042b6d58666f16181b66b859a530a1",
-        "wire": "2bd986434eae5372172acd93031d75769d407ee8620bff6d64a8da8f9b846ec7"
+        "wire": "ed397f57afe0eacea9875fc79cc092655cee2de95f9b7753b0369b8c26228615"
       },
       "source": {
         "alternates": [],
@@ -1927,11 +2735,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-40.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "f254bb8d45a803e16295a1079ee8da90b19b9d22f2de84d19caeb16c47bc5125",
-        "wire": "ec611199e39053910ededa380431828994248237b1f699480f81efe94d2eb2e3"
+        "wire": "83dc3761ec6f4658c667b8d11eae276343a82ce7bf202f47cec8e55310423752"
       },
       "source": {
         "alternates": [],
@@ -1948,11 +2756,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-41.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "51f7a6c18f2867834001dc5469d4bc89909926dab883ae6459f51ee970e4c329",
-        "wire": "f363df78d52067b555be8731fa654cff8ec04570a664cf744b1fa65db9ec7fee"
+        "wire": "7b4f6c2d3e25f6086844ccaebfe3df54a1b9bf5761812742c2ab4db5fd196bc1"
       },
       "source": {
         "alternates": [],
@@ -1969,11 +2777,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-42.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "2c465606b0237fc58d86a9895e2223dd7ecc3646c8745353e3be655a90da694e",
-        "wire": "cf764ef07b6b544dd75ff4caba8378f464de7994632c550cca6f22bc2684af7d"
+        "wire": "e99cb34bb883c7ca49fd1d1393e6dc36f39fc0526fb40be440a915529f24f7e4"
       },
       "source": {
         "alternates": [],
@@ -1990,11 +2798,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-43.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "eb43afb12d6a7f0ee348f56dc366b5f096eb167003175016b6b36d1e4affd68d",
-        "wire": "81a1d2ded099c41593d9a55a24b592753d251f46c6a4a743efdfb92fc9aeac1b"
+        "wire": "c71bf616d1508de39b6ec7b83b3ce7eab62b92bfe9a44d95c24dffc27eabf275"
       },
       "source": {
         "alternates": [],
@@ -2011,11 +2819,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-44.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "05a5389671bfe4922a18d76a284cd5f7310b10c893804cf31741509379e2cdab",
-        "wire": "05a88b1f3e314947dd0d7aaa1e592abe759788bbf18edf76236df73baa1e40a3"
+        "wire": "c7bed253d2dc3d08c6085562912b2a951422e976df020d4fe02aeb25e42b2e19"
       },
       "source": {
         "alternates": [],
@@ -2032,11 +2840,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-45.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "e0bc575d6ba9866f64b82a20ee99c40af7a48f8fbcf7e68736de802cc636d275",
-        "wire": "d172cb4989058bb4bd29ff0e161489edef6d72c1459b6af0588db3c11fb39098"
+        "wire": "c9e7fa63e9ecda98319abe5a9400a86763081124542118085a4017346d3a8920"
       },
       "source": {
         "alternates": [],
@@ -2053,11 +2861,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-46.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "579afc8283d48ab4482fb7836a5c9e388d771d3d28300428d2d40845e36f8394",
-        "wire": "97061028574774de66b4699e6bf24f938b9abf4bfb4ec5da13d376da9f53523a"
+        "wire": "8d814708d9f342e597d5a99b2c7b3bdb9f60111c42f8c136e4da8bc21ac0c5e9"
       },
       "source": {
         "alternates": [],
@@ -2074,11 +2882,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-47.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "47a4ad7a9867973b644f06886aa2cf5d153e5d4b6d506e9d82be392dd750e971",
-        "wire": "8b35d4d2f9b370a446b6c7d9b2a698ee49d4d3454d6eb2d4f58b0975612f9bb3"
+        "wire": "3b730649de4cecf8142f17491db9ee4b26da7d6c13df64ec7e0168161085510f"
       },
       "source": {
         "alternates": [],
@@ -2095,11 +2903,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-48.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "83d433950576ca5a70bdab530ac52a2e439ee7bcc2d900cb418c97f1888d973e",
-        "wire": "1ad14259d3ba8ee1d7adba8b4b80db6e69e2af1bb396dc163f861e39461ada73"
+        "wire": "ad6a336c25fb9beae0ee7360dae7333cefe715c513e4183e32bf84d32e4a73e9"
       },
       "source": {
         "alternates": [],
@@ -2116,11 +2924,11 @@
       "status": "changed"
     },
     "https://www.irs.gov/pub/irs-irbs/irb26-49.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
         "body": "9aa7095e623789425a1ca9e03dd1eec0bb04393d20ebfe857e85d13b3818fe3d",
-        "wire": "94f24b674cbced5cd93f76365f981b72194ce8f56f741fa79ccd630fbf1f47bc"
+        "wire": "855505a9397cac43bd68962dadd72aed520c3a1d0ec6ffab1237b0171328e3e0"
       },
       "source": {
         "alternates": [],
@@ -2136,12 +2944,159 @@
       },
       "status": "changed"
     },
-    "https://www.irs.gov/pub/irs-pdf/p1494.pdf": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+    "https://www.irs.gov/pub/irs-irbs/irb26-50.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
-        "body": "32037d77704eca9e49c283e293a38f4456e717745c039e5f04e00c36905ab956",
-        "wire": "ecc98dd0d554bbef0cb7c06b7ea912569147e25b89f50a4ed37006e437c6c579"
+        "body": "754291401548c08416559bcd4c58c547ccbb120e2badd0837345848b74d5ff6e",
+        "wire": "dae6dda48c88ae2229394124f68e863e6684a78414a0c831765fdaac8d5ceb74"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "federal taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.irs.gov/irb"
+        ],
+        "url": "https://www.irs.gov/pub/irs-irbs/irb26-50.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.irs.gov/pub/irs-irbs/irb26-51.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "3550505fc736ff9af152f29b4659f67a2c1549025368d351daa2cb3b6b9077d1",
+        "wire": "395d931c58d4dab0869c17b7453d3a997405bf419b37009f244448ae4215cd93"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "federal taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.irs.gov/irb"
+        ],
+        "url": "https://www.irs.gov/pub/irs-irbs/irb26-51.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.irs.gov/pub/irs-irbs/irb26-52.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "1335047fd3e1feef8cd2e2d9a6dd07c49d0dfa117a6ae46ad8f08e0f20aaf783",
+        "wire": "9eb52dcfeefc6e19a9c0aab66cdf1ade6655f05bf753c691bfebb4f88d3b1517"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "federal taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.irs.gov/irb"
+        ],
+        "url": "https://www.irs.gov/pub/irs-irbs/irb26-52.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.irs.gov/pub/irs-pdf/f940sa.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "0aa690d3d5f71fa17f7847f15a4d1b328d8c284dcde9438080e515dc19504fd5",
+        "wire": "b53c2ecbc331f807e4bf76b9c2a79d2494bc3089da6845528ec9c43499fb8923"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "federal taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.irs.gov/taxtopics/tc759"
+        ],
+        "url": "https://www.irs.gov/pub/irs-pdf/f940sa.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.irs.gov/pub/irs-pdf/fw9.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "2d420cbb4123dcf1fb82595b2359cfbb5d81f00b9df9d359fcc7af361d093f53",
+        "wire": "5fb3838272f75a62094f00ee1fccd9fa2b954f8b417edd2fe3a540213da24c29"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "federal taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.irs.gov/businesses/small-businesses-self-employed/backup-withholding"
+        ],
+        "url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.irs.gov/pub/irs-pdf/i940.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "d95b177c39b98075de9e2814ebf44a1958140f31ff8a5a1961a266848cdddd49",
+        "wire": "a060aa70bb49929871fb53d4e77bcae280873014572675ea154f3a375d3553c4"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "federal taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.irs.gov/taxtopics/tc759"
+        ],
+        "url": "https://www.irs.gov/pub/irs-pdf/i940.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.irs.gov/pub/irs-pdf/p1335.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "d1d03a510316a95e6ec96f6201cef6a7f7a170d46be2cd5907bb72ca505cf52c",
+        "wire": "c48a7628bdc352e8bef37de8dd772688c3dc3598827b5f1a5955a1102f07c3ea"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "federal taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.irs.gov/businesses/small-businesses-self-employed/backup-withholding"
+        ],
+        "url": "https://www.irs.gov/pub/irs-pdf/p1335.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.irs.gov/pub/irs-pdf/p1494.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "c888fa5e516b40f4b90c28710a97870d508f0366022f85bbd1d3f6dbe6496a1f",
+        "wire": "4add5e278b20a92b93b4f3978291e0def48edfc4cdabe05858be1a82a8cbc1c1"
       },
       "source": {
         "alternates": [],
@@ -2155,16 +3110,417 @@
       },
       "status": "changed"
     },
-    "https://www.michigan.gov/taxes/questions/iit/accordion/general/what-cities-impose-an-income-tax": {
-      "checked_at": "2026-11-27T23:35:07+00:00",
+    "https://www.irs.gov/pub/irs-pdf/p15.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
       "documents": [],
       "layers": {
-        "assets": "065c5d18218b38c848c5421240a4d7fd642d4ccb8f209a2c68f75eb8302fd121",
-        "body": "4b0da6bd93d7eef1eab70d0947f50e582d0f3fff1192c554f302fb61bd8abb31",
-        "dom": "c15a92bf87d7bf20effa3f470f864f14f16e6afd66b23ab8b63144d9be996d8f",
-        "screenshot": "87992db723d56e2026565ab46f16b0f48bbb63271809624a2fa6a2e902239b05",
-        "styles": "8463b3aa9cd4b5a08cb7c85bafb17c2cea1ad67dd1420cfc57ec22f04e6e9587",
-        "wire": "b70c6743c09ece42d9391488acb140d7ea3c6dcd29b9aeab4c0289a1644c7c95"
+        "body": "e7c28836faf33d732b88f5467ac689d9a3dbf0a14f75c7470c6d96902e7c6ff8",
+        "wire": "2bd3874f5b9b3ee0ff7268c6c40adc0f550eece41794175c05922db3c4113ed1"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "federal taxes"
+        ],
+        "files": [],
+        "kind": "index",
+        "title": "IRS Publication 15 employer's tax guide",
+        "url": "https://www.irs.gov/pub/irs-pdf/p15.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.irs.gov/pub/irs-pdf/p15t.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "5479773e0a48a8c68ccd435dd2bfb341bdbb94024fca07b3af07f273d22aed58",
+        "wire": "74fbb0cbf7310c1f8e0d8f2aea05f94b6b142cc396e19deba03251869baee8fe"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "federal taxes"
+        ],
+        "files": [],
+        "kind": "index",
+        "title": "IRS Publication 15-T federal income tax withholding methods",
+        "url": "https://www.irs.gov/pub/irs-pdf/p15t.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.irs.gov/pub/irs-pdf/p966.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "bd6da47d3972101f2049dd5dc7307bd8082e07651e0cfdce24aba06f6dd2f2c8",
+        "wire": "05d06d681bdcac423a4671071cceabdcc83225b56c21b09d09bdf992fd7ef473"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "federal taxes"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.irs.gov/taxtopics/tc759"
+        ],
+        "url": "https://www.irs.gov/pub/irs-pdf/p966.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.irs.gov/taxtopics/tc751": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "assets": "c3f069bc50dbd1c0fa3ede35ac5c2fca416231e4a6b13dfa2be0ffc0f00bcf80",
+        "body": "9352ef4b9aa5ad9acdcc2384a8a82b4471dadcba13cfceec043432ed37bc7c41",
+        "dom": "7fb8ee0a7ffc578fca1b9c12b79120f77e72fa0fb531185a79e6b2a96f1445fa",
+        "screenshot": "53366eaf3d995e6e33860be6bb16323170c4e55ff3db81100e4e648a3b64b9c1",
+        "styles": "3bb7a263977616ddbd809c4dedacbc5ea7a9cf54b06ef20c27e6e97edcf1872d",
+        "wire": "2ea848d82fac2b12ed0e6c0be552a296e8435d4ae060fe1058bc11d577af6ded"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "federal taxes"
+        ],
+        "files": [],
+        "kind": "index",
+        "title": "IRS Topic 751 Social Security and Medicare withholding rates",
+        "url": "https://www.irs.gov/taxtopics/tc751"
+      },
+      "status": "baseline"
+    },
+    "https://www.irs.gov/taxtopics/tc759": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [
+        "https://www.irs.gov/pub/irs-pdf/f940sa.pdf",
+        "https://www.irs.gov/pub/irs-pdf/i940.pdf",
+        "https://www.irs.gov/pub/irs-pdf/p966.pdf"
+      ],
+      "layers": {
+        "assets": "e10ae434cf26113d1929f72708e954726630faf36695d6e24af3393ea7e8d680",
+        "body": "cdf9e70ff7998700470d45eee03bcfe3f2196f66eadf7ece16f077399fd3e0c8",
+        "dom": "fd1eb0a12ba5d72ec23ca2ef5e39706d684b5bff4fd3f91c1a8e9781639fb264",
+        "screenshot": "666485634605a19c7c50b136e8d1953e58eb292c65c274dd4de366c3bbe25427",
+        "styles": "8065d8841bc7f4f61dead88bcff8035013beb2017f245507cb33b7b1290e3b91",
+        "wire": "fa5b97751554639fb051e60ae6847276b1c2644d59ece0a5488a69f6b1f04743"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "federal taxes"
+        ],
+        "files": [],
+        "kind": "index",
+        "title": "IRS Topic 759 Form 940 and federal unemployment (FUTA) tax",
+        "url": "https://www.irs.gov/taxtopics/tc759"
+      },
+      "status": "baseline"
+    },
+    "https://www.ksrevenue.gov/kw100.html": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [
+        "https://ksrevenue.gov/pdf/audit.pdf",
+        "https://ksrevenue.gov/pdf/do41.pdf",
+        "https://ksrevenue.gov/pdf/do5.pdf",
+        "https://ksrevenue.gov/pdf/k-4.pdf",
+        "https://www.ksrevenue.gov/pdf/K-2MT.pdf",
+        "https://www.ksrevenue.gov/pdf/K-99CSV.pdf",
+        "https://www.ksrevenue.gov/pdf/KW-2CSV.pdf",
+        "https://www.ksrevenue.gov/pdf/cr108.pdf",
+        "https://www.ksrevenue.gov/pdf/cr18.pdf",
+        "https://www.ksrevenue.gov/pdf/do5.pdf",
+        "https://www.ksrevenue.gov/pdf/k-4.pdf",
+        "https://www.ksrevenue.gov/pdf/kw100.pdf",
+        "https://www.ksrevenue.gov/pdf/pub1520.pdf",
+        "https://www.ksrevenue.gov/pdf/pub1527.pdf",
+        "https://www.ksrevenue.gov/pdf/whtables.pdf",
+        "https://www.ksrevenue.gov/taxnotices/notice24-08.pdf"
+      ],
+      "layers": {
+        "assets": "701e3ac4d79a119902da9fa8b2909f4747275f639a577bcdf1da4d3cdae7ba30",
+        "body": "317497f55d08e8368fa1c8fbb4fd24ea70662ac2a9821da88670692d0ccb4c78",
+        "dom": "3cf3b1e4fae3373fb370cb3bc136dcf646c7a7d5d1d361d7b18d16ebeadff8ca",
+        "screenshot": "2659f88e5ce254505fcb05b80b34b262e11995ba4514b523776d84c94c8257a9",
+        "styles": "12fb6774191f24b983210557712dcaa6ccb27f8d79472649a27bed9657463189",
+        "wire": "3b3e04cab381ea7f0c08ccf6c4dbd23d5d7334287095542e1ba7871b907e9c9f"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "files": [],
+        "kind": "index",
+        "title": "Kansas pension and retirement distribution withholding: Kansas Dept of Revenue KW-100 Withholding Tax Guide, payer rules and 'Pensions, Annuities and Other Deferred Income' section (K-4P no longer separate; K-4 used)",
+        "url": "https://www.ksrevenue.gov/kw100.html"
+      },
+      "status": "baseline"
+    },
+    "https://www.ksrevenue.gov/pdf/K-2MT.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "ba23b01e9a62ec61044b32e21d1a4ce86836727cd83b2e8b811fa4b0a99108f1",
+        "wire": "bf18091e7a60aeaed4522e8283a38bd2fe8ec531f5c650faeb30246b547f8ae4"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.ksrevenue.gov/kw100.html"
+        ],
+        "url": "https://www.ksrevenue.gov/pdf/K-2MT.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.ksrevenue.gov/pdf/K-99CSV.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "0c1f8e5b4177ae31e53d5de8e901ffd4136b91b3f219edcb3bfe292a034d9980",
+        "wire": "3c7b3d5baffa7e82ea39917a18908ceb3636332c33c56c0a9768dd56c1fe5681"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.ksrevenue.gov/kw100.html"
+        ],
+        "url": "https://www.ksrevenue.gov/pdf/K-99CSV.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.ksrevenue.gov/pdf/KW-2CSV.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "812a847b6fe17729e10e4d87ca44be7ffa6d6416d1d94a0f0db9704d3486dc72",
+        "wire": "79ea35eb8b4d3c34897a69aaa2b80dc2984d2e00dd3bb6bef796d35d65dcec5e"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.ksrevenue.gov/kw100.html"
+        ],
+        "url": "https://www.ksrevenue.gov/pdf/KW-2CSV.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.ksrevenue.gov/pdf/cr108.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "0d932c15f8666cb3df2e9857e4c2ebaa72dcbe4f876ccfe5c5ef5e4035e12aac",
+        "wire": "e39dcf65216a72c327233113d1f0aee0bc4596dbab20450611f6ccf0816023b3"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.ksrevenue.gov/kw100.html"
+        ],
+        "url": "https://www.ksrevenue.gov/pdf/cr108.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.ksrevenue.gov/pdf/cr18.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "06c421cb1995c06a60d81401637b2073f0cce2fe7924be1ceeb072858356dd63",
+        "wire": "a15cc4d2437fafaedab04f772a32b44f9dbfe06ef22c95cc682dd9dd0ce9fb39"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.ksrevenue.gov/kw100.html"
+        ],
+        "url": "https://www.ksrevenue.gov/pdf/cr18.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.ksrevenue.gov/pdf/do5.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "8bbafeb2dadd127970b27c7d9591255a436373312e0d647c1ec93dad71f0e01e",
+        "wire": "e44d26495851bd716bfc89c385f7935877d87a23028dc9e5cd067a9a918950bb"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.ksrevenue.gov/kw100.html"
+        ],
+        "url": "https://www.ksrevenue.gov/pdf/do5.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.ksrevenue.gov/pdf/k-4.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "69080e2e625b5fa03f065e63a469eb60c521491edcf9c400ef9a00d9e1434443",
+        "wire": "24b9c35c0446d2f0e9011f3762fde6c44531c840a7a0c0c7687106bd6ecf32c9"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.ksrevenue.gov/kw100.html"
+        ],
+        "url": "https://www.ksrevenue.gov/pdf/k-4.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.ksrevenue.gov/pdf/kw100.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "7e521f216548a12e5afc42faff6d3aa170327e9061582ce8e431ed86c67f8fdd",
+        "wire": "becf87fdffd1d5de6ef9a4b3ced844f53fb26797b126cd3fb846fc1d8c2dd79d"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.ksrevenue.gov/kw100.html"
+        ],
+        "url": "https://www.ksrevenue.gov/pdf/kw100.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.ksrevenue.gov/pdf/pub1520.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "68043ae70a2007f863c7e3ebd80cf3273f90f5c6aa45dfebcc339a2680eb6104",
+        "wire": "09accaff77366e650704a4487df55c0d8a2ae20b0f9ade11546926216a7ba270"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.ksrevenue.gov/kw100.html"
+        ],
+        "url": "https://www.ksrevenue.gov/pdf/pub1520.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.ksrevenue.gov/pdf/pub1527.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "4ad8efe11bfa008e5e716b693b7ee03c9578ae677a5014103ffdff11a549de8d",
+        "wire": "1df2fb42acbe369a7aa294b10b0fbae83d92d7e20b4d06560398fe20d6a577cc"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.ksrevenue.gov/kw100.html"
+        ],
+        "url": "https://www.ksrevenue.gov/pdf/pub1527.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.ksrevenue.gov/pdf/whtables.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "c0b487f5d88ee2c2698ae1e408e1fdc1a603ea8a244eed136398b10342361cc0",
+        "wire": "387f2773bc023b2ca8c4ba86b68670acae66b819e020d60bae07dd0903653134"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.ksrevenue.gov/kw100.html"
+        ],
+        "url": "https://www.ksrevenue.gov/pdf/whtables.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.ksrevenue.gov/taxnotices/notice24-08.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "e42c336957583957ba9d5fa5ea9e89bb874598c826598dc76c5834d325216a72",
+        "wire": "88cb9fc5d8e4dbb055d0be5f720a06b5db0b2d5e8615dfd36c61e6db169a88a6"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.ksrevenue.gov/kw100.html"
+        ],
+        "url": "https://www.ksrevenue.gov/taxnotices/notice24-08.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.michigan.gov/taxes/questions/iit/accordion/general/what-cities-impose-an-income-tax": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "assets": "cbf6dbcc0ee436ad2af9bfeed69e5b0941d1db5ee02ee5c61b09a3bca5e7a4f3",
+        "body": "8212ffcba047041b6ddb8ca7a9fc59deb789222df822d0d171693c44f6b44f85",
+        "dom": "395907bd1d3bfe5021c73ceccf6d2b13e797e3211a9f6261812a2cb2c6a140ff",
+        "screenshot": "ecff31b05877b66f7d2b39d0dc66441a4fd88282f3fd08902a3e1d202dbc5c00",
+        "styles": "dd1ba3ba3709634b20e742620dde3b60732f83d128ebacff65118236465896de",
+        "wire": "96eba5a3e4b93688ccf6b67e8f6eb86a3dba86025134beef1f6d39e138be7d5c"
       },
       "source": {
         "alternates": [],
@@ -2176,7 +3532,253 @@
         "title": "Michigan Treasury city income taxes",
         "url": "https://www.michigan.gov/taxes/questions/iit/accordion/general/what-cities-impose-an-income-tax"
       },
-      "status": "partial"
+      "status": "changed"
+    },
+    "https://www.oregon.gov/dor/forms/FormsPubs/form-or-w-4-instr_101-402-1_2026.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "c80963c5358ab74b3dfbc2d4158dd081277300f3151e74994ff2bf13fc44d819",
+        "wire": "42457ae5803829b0c2f5e8fa481b6dfbc4978409abb5252a388bf28cc5973be7"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "files": [],
+        "kind": "index",
+        "title": "Oregon pension and retirement distribution withholding: Oregon DOR 2026 Form OR-W-4 instructions, covers pension and annuity withholding by payers, opt-out tied to federal election, 8% default",
+        "url": "https://www.oregon.gov/dor/forms/FormsPubs/form-or-w-4-instr_101-402-1_2026.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.pa.gov/agencies/revenue/forms-and-publications/pa-personal-income-tax-guide/gross-compensation": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/contactus/documents/address_directory.pdf",
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/formsforindividuals/pit/documents/rev-1896.pdf",
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/papersonalincometaxguide/documents/pitguide_grosscompensation.pdf",
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/taxlawpoliciesbulletinsnotices/taxbulletins/pit/documents/pit_bulletin_2005-03.pdf",
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/taxlawpoliciesbulletinsnotices/taxbulletins/pit/documents/pit_bulletin_2005-05.pdf",
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/taxlawpoliciesbulletinsnotices/taxbulletins/pit/documents/pit_bulletin_2008-01.pdf"
+      ],
+      "layers": {
+        "assets": "efc70cd79b17d8b9fb80b58ec9d174e33883b32be1dcc0b9a2288059d4bf52ec",
+        "body": "4f856ddfffd492c3ecb8e5cbe09e61bea4ce2cb5841cdec331b3af2ddafc9e3c",
+        "dom": "06d2f5ddd74221bfa080699b971c9d0203af32e33b6c1b599f1209477ff240c4",
+        "screenshot": "914b2fb5df1fa2ee07af7225e2ed09745d6240c5275095c6a03506f965edc413",
+        "styles": "a821ccd0ce330a0258131e4d7f88087eb181a9a289b1ed539376e5ebe04e56fa",
+        "wire": "d67717ca861a9300022fcf6629ff42e470fc641cc416b276e6091a41d75301a3"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "files": [],
+        "kind": "index",
+        "title": "Pennsylvania pension and retirement distribution withholding: PA Personal Income Tax Guide Gross Compensation - eligible retirement plan distributions after retirement are not taxable PA compensation",
+        "url": "https://www.pa.gov/agencies/revenue/forms-and-publications/pa-personal-income-tax-guide/gross-compensation"
+      },
+      "status": "baseline"
+    },
+    "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/contactus/documents/address_directory.pdf",
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/formsforbusinesses/employerwithholding/documents/rev-415.pdf"
+      ],
+      "layers": {
+        "assets": "1e4aba6661bddd11a329e738403650226dc94a8347d51386b87820ce595d3877",
+        "body": "c0e7b3735b4adf301651244dee1866f939a1a19ff23b7fdc73c372df779237f2",
+        "dom": "117696bfda648914a9ec336f6ba490111d89242005d4236f03061b1e01b38151",
+        "screenshot": "278679a1fed671e5314d9ad2887f72087182bd1c073a28f15e23091cfd999caa",
+        "styles": "d98e5ed3b1087d8e5f1db258299147aa077e3423fc4b7c6e98f593403a61111d",
+        "wire": "7b0f2801a3675fa0f4ce61a0380444968d37c5dc3bd78c91160992238037251f"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "files": [],
+        "kind": "index",
+        "title": "Pennsylvania pension and retirement distribution withholding: PA Dept of Revenue Employer Withholding page; 1099-R retirement income/withholding is filed under a separate Retirement Withholding account",
+        "url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding"
+      },
+      "status": "baseline"
+    },
+    "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/contactus/documents/address_directory.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "edbd0e4c4a4717f4123de010d169eae0ebda5dd783e330871b1ed373f1c39766",
+        "wire": "f6d590d3118b7b8f18da1c0f472073c3efe001b7eb493e26d177799f99e16994"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.pa.gov/agencies/revenue/forms-and-publications/pa-personal-income-tax-guide/gross-compensation",
+          "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding"
+        ],
+        "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/contactus/documents/address_directory.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/formsforbusinesses/employerwithholding/documents/rev-415.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "e64161ea109692f79d6642b5cbc7b56bf67483ad78b7ee369e57b14b5cd9c7e1",
+        "wire": "d34225e1398f8d1d1287eeeeb5e3cf534483284f84a1794be3cc3edee4bec7f2"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding"
+        ],
+        "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/formsforbusinesses/employerwithholding/documents/rev-415.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/formsforindividuals/pit/documents/rev-1896.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "93feae479cbc61673df69d8c191b5c803bb9da0d60ace36b545adaf9a7354ea2",
+        "wire": "4b90fc06f5fd6b91f8de660c73d3ebfef98f1609e624c7cc91764ee174472364"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.pa.gov/agencies/revenue/forms-and-publications/pa-personal-income-tax-guide/gross-compensation"
+        ],
+        "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/formsforindividuals/pit/documents/rev-1896.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/papersonalincometaxguide/documents/pitguide_grosscompensation.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "0cb9a3850bb8687277849997dbb77b11652f201476980cfc3d5da33c920736af",
+        "wire": "22f33a67dfdd98516cc743506d4320523dd664ebcf83e712e7a766f8aa4b718b"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.pa.gov/agencies/revenue/forms-and-publications/pa-personal-income-tax-guide/gross-compensation"
+        ],
+        "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/papersonalincometaxguide/documents/pitguide_grosscompensation.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/taxlawpoliciesbulletinsnotices/taxbulletins/pit/documents/pit_bulletin_2005-03.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "9c46a7a9f20213b20bd1b88ae244080c189afa7a35edfd784f77b33839c968ba",
+        "wire": "babd1e32608ba3b1305086eba31fa5963e4cd674c986bbac106e91648d024db7"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.pa.gov/agencies/revenue/forms-and-publications/pa-personal-income-tax-guide/gross-compensation"
+        ],
+        "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/taxlawpoliciesbulletinsnotices/taxbulletins/pit/documents/pit_bulletin_2005-03.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/taxlawpoliciesbulletinsnotices/taxbulletins/pit/documents/pit_bulletin_2005-05.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "34e718990aa88233ba93a30304e630ff5bfb239c2a063dac88983ca750fe2c15",
+        "wire": "d04caa3b63f16bd15078cbbceaf82eab5c578c2da0c306ef974a85f85760b90c"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.pa.gov/agencies/revenue/forms-and-publications/pa-personal-income-tax-guide/gross-compensation"
+        ],
+        "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/taxlawpoliciesbulletinsnotices/taxbulletins/pit/documents/pit_bulletin_2005-05.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/taxlawpoliciesbulletinsnotices/taxbulletins/pit/documents/pit_bulletin_2008-01.pdf": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "body": "ba9345c59fe5f942d35c1aab489266f463b862eca1afb532133cb17957f157f9",
+        "wire": "863e0545917912adbf384d3230578c16ba7a7b1332d0dd1e2a378ca81b7f9298"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "pension withholding"
+        ],
+        "discover": false,
+        "files": [],
+        "parents": [
+          "https://www.pa.gov/agencies/revenue/forms-and-publications/pa-personal-income-tax-guide/gross-compensation"
+        ],
+        "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/taxlawpoliciesbulletinsnotices/taxbulletins/pit/documents/pit_bulletin_2008-01.pdf"
+      },
+      "status": "baseline"
+    },
+    "https://www.ssa.gov/oact/cola/cbb.html": {
+      "checked_at": "2026-12-28T18:27:55+00:00",
+      "documents": [],
+      "layers": {
+        "assets": "4016e096183ae2bf74e05d61ea4844b668acb5df5ee45fdeebfd9b1563c6d826",
+        "body": "67b1021bfcdf875051339d7bdd558bbb4f243d95d1f1fd363458b052ad3f0cb1",
+        "dom": "345e92961cef503e084a6cc22fec6afc7aae48b005aba20f90e524ce7cffe813",
+        "screenshot": "b8797dfe4fb6bf2301d19fbe0f107fbacf34df799789447caef4cb8bfc0ef098",
+        "styles": "8470cd09ac6ff94b087a989e7c653a4d638645f9c78ea31b3a917b18724f02d5",
+        "wire": "80e080e2c856bc6e2606849c3f8829b7a0f80d8d51014c0f2f5663288414b859"
+      },
+      "source": {
+        "alternates": [],
+        "categories": [
+          "federal taxes"
+        ],
+        "files": [],
+        "kind": "index",
+        "title": "Social Security contribution and benefit base",
+        "url": "https://www.ssa.gov/oact/cola/cbb.html"
+      },
+      "status": "baseline"
     }
   }
 }
