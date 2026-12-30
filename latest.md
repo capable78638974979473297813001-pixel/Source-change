@@ -1,14 +1,14 @@
 # Payroll source watch
 
-Captured at 2026-12-29T16:11:15+00:00.
+Captured at 2026-12-30T15:44:32+00:00.
 
 | Attempted | Changed | Failed | Partial | Unchanged | Baseline | Deferred |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 171 | 171 | 0 | 0 | 0 | 0 | 0 |
+| 171 | 170 | 0 | 0 | 0 | 1 | 0 |
 
 ## Schedule
 
-Due 4:00 a.m. Eastern (2026-12-29T09:00:00+00:00). Started 2026-12-29T16:11:15+00:00, 431 minutes after the due time. Trigger: schedule.
+Due 4:00 a.m. Eastern (2026-12-30T09:00:00+00:00). Started 2026-12-30T15:44:32+00:00, 405 minutes after the due time. Trigger: schedule.
 
 ## Official source health
 
@@ -24,7 +24,7 @@ Live checkout unavailable. This run used standalone public agency sources.
 
 ## Paycheck impact
 
-Check date 2026-12-29 Eastern.
+Check date 2026-12-30 Eastern.
 
 Official comparisons are unavailable because the workflow could not read the payroll engine.
 
@@ -37,8 +37,9 @@ Official comparisons are unavailable because the workflow could not read the pay
 ### Official comparisons that need review (0)
 
 
-### Possible changes in published figures (0)
+### Possible changes in published figures (1)
 
+- Removed figures $126.92, $1646.16, $1773.08, $39.42, $615.38, $654.8 · added $11857.7, $161.54, $1696.16, $40.38, $633.66, $674.04 · <https://www.irs.gov/pub/irs-pdf/p1494.pdf>
 
 All source changes, including page design, appear in the full report below. This check produces reports only.
 
@@ -49,7 +50,6 @@ All source changes, including page design, appear in the full report below. This
   - raw response · [before](changes/c11aa0dcf6a76aeb82060fdd/body.before.aspx) · [after](changes/c11aa0dcf6a76aeb82060fdd/body.after.aspx) · [diff](changes/c11aa0dcf6a76aeb82060fdd/body.diff)
   - rendered HTML · [before](changes/c11aa0dcf6a76aeb82060fdd/dom.before.html) · [after](changes/c11aa0dcf6a76aeb82060fdd/dom.after.html) · [diff](changes/c11aa0dcf6a76aeb82060fdd/dom.diff)
   - computed styles and layout · [before](changes/c11aa0dcf6a76aeb82060fdd/styles.before.json) · [after](changes/c11aa0dcf6a76aeb82060fdd/styles.after.json) · [diff](changes/c11aa0dcf6a76aeb82060fdd/styles.diff)
-  - loaded resources · [before](changes/c11aa0dcf6a76aeb82060fdd/assets.before.json) · [after](changes/c11aa0dcf6a76aeb82060fdd/assets.after.json) · [diff](changes/c11aa0dcf6a76aeb82060fdd/assets.diff)
   - HTTP headers and redirects · [before](changes/c11aa0dcf6a76aeb82060fdd/wire.before.json) · [after](changes/c11aa0dcf6a76aeb82060fdd/wire.after.json) · [diff](changes/c11aa0dcf6a76aeb82060fdd/wire.diff)
 - https://ksrevenue.gov/pdf/audit.pdf — <https://ksrevenue.gov/pdf/audit.pdf>
   - HTTP headers and redirects · [before](changes/3eefa04a36f9718e005867c3/wire.before.json) · [after](changes/3eefa04a36f9718e005867c3/wire.after.json) · [diff](changes/3eefa04a36f9718e005867c3/wire.diff)
@@ -179,7 +179,6 @@ All source changes, including page design, appear in the full report below. This
   - raw response · [before](changes/040578785b174667fd70a9dd/body.before.bin) · [after](changes/040578785b174667fd70a9dd/body.after.bin) · [diff](changes/040578785b174667fd70a9dd/body.diff)
   - rendered HTML · [before](changes/040578785b174667fd70a9dd/dom.before.html) · [after](changes/040578785b174667fd70a9dd/dom.after.html) · [diff](changes/040578785b174667fd70a9dd/dom.diff)
   - computed styles and layout · [before](changes/040578785b174667fd70a9dd/styles.before.json) · [after](changes/040578785b174667fd70a9dd/styles.after.json) · [diff](changes/040578785b174667fd70a9dd/styles.diff)
-  - screenshot · [before](changes/040578785b174667fd70a9dd/screenshot.before.png) · [after](changes/040578785b174667fd70a9dd/screenshot.after.png)
   - loaded resources · [before](changes/040578785b174667fd70a9dd/assets.before.json) · [after](changes/040578785b174667fd70a9dd/assets.after.json) · [diff](changes/040578785b174667fd70a9dd/assets.diff)
   - HTTP headers and redirects · [before](changes/040578785b174667fd70a9dd/wire.before.json) · [after](changes/040578785b174667fd70a9dd/wire.after.json) · [diff](changes/040578785b174667fd70a9dd/wire.diff)
 - https://web.sos.ky.gov/Forms/OccupationalTax/Form OL-S Single District.pdf — <https://web.sos.ky.gov/Forms/OccupationalTax/Form OL-S Single District.pdf>
@@ -272,10 +271,9 @@ All source changes, including page design, appear in the full report below. This
   - raw response · [before](changes/33aae8c40df044a4b9e1d603/body.before.bin) · [after](changes/33aae8c40df044a4b9e1d603/body.after.bin) · [diff](changes/33aae8c40df044a4b9e1d603/body.diff)
   - rendered HTML · [before](changes/33aae8c40df044a4b9e1d603/dom.before.html) · [after](changes/33aae8c40df044a4b9e1d603/dom.after.html) · [diff](changes/33aae8c40df044a4b9e1d603/dom.diff)
   - computed styles and layout · [before](changes/33aae8c40df044a4b9e1d603/styles.before.json) · [after](changes/33aae8c40df044a4b9e1d603/styles.after.json) · [diff](changes/33aae8c40df044a4b9e1d603/styles.diff)
+  - screenshot · [before](changes/33aae8c40df044a4b9e1d603/screenshot.before.png) · [after](changes/33aae8c40df044a4b9e1d603/screenshot.after.png)
   - loaded resources · [before](changes/33aae8c40df044a4b9e1d603/assets.before.json) · [after](changes/33aae8c40df044a4b9e1d603/assets.after.json) · [diff](changes/33aae8c40df044a4b9e1d603/assets.diff)
   - HTTP headers and redirects · [before](changes/33aae8c40df044a4b9e1d603/wire.before.json) · [after](changes/33aae8c40df044a4b9e1d603/wire.after.json) · [diff](changes/33aae8c40df044a4b9e1d603/wire.diff)
-- https://www.irs.gov/pub/irs-irbs/irb26-03.pdf — <https://www.irs.gov/pub/irs-irbs/irb26-03.pdf>
-  - HTTP headers and redirects · [before](changes/9db0d87babeb53cbe0cff693/wire.before.json) · [after](changes/9db0d87babeb53cbe0cff693/wire.after.json) · [diff](changes/9db0d87babeb53cbe0cff693/wire.diff)
 - https://www.irs.gov/pub/irs-irbs/irb26-04.pdf — <https://www.irs.gov/pub/irs-irbs/irb26-04.pdf>
   - HTTP headers and redirects · [before](changes/54d93040f300d260711eb1cf/wire.before.json) · [after](changes/54d93040f300d260711eb1cf/wire.after.json) · [diff](changes/54d93040f300d260711eb1cf/wire.diff)
 - https://www.irs.gov/pub/irs-irbs/irb26-05.pdf — <https://www.irs.gov/pub/irs-irbs/irb26-05.pdf>
@@ -383,6 +381,7 @@ All source changes, including page design, appear in the full report below. This
 - https://www.irs.gov/pub/irs-pdf/p1335.pdf — <https://www.irs.gov/pub/irs-pdf/p1335.pdf>
   - HTTP headers and redirects · [before](changes/51995ed388bd430db49ea997/wire.before.json) · [after](changes/51995ed388bd430db49ea997/wire.after.json) · [diff](changes/51995ed388bd430db49ea997/wire.diff)
 - IRS levy exempt amount tables — <https://www.irs.gov/pub/irs-pdf/p1494.pdf>
+  - raw response · [before](changes/dcd80541451e917ba0877575/body.before.pdf) · [after](changes/dcd80541451e917ba0877575/body.after.pdf)
   - HTTP headers and redirects · [before](changes/dcd80541451e917ba0877575/wire.before.json) · [after](changes/dcd80541451e917ba0877575/wire.after.json) · [diff](changes/dcd80541451e917ba0877575/wire.diff)
 - IRS Publication 15 employer's tax guide — <https://www.irs.gov/pub/irs-pdf/p15.pdf>
   - HTTP headers and redirects · [before](changes/015b7c4cc3bc409c9ffe08d4/wire.before.json) · [after](changes/015b7c4cc3bc409c9ffe08d4/wire.after.json) · [diff](changes/015b7c4cc3bc409c9ffe08d4/wire.diff)
@@ -403,6 +402,7 @@ All source changes, including page design, appear in the full report below. This
   - loaded resources · [before](changes/df619b1956383a5a2346feaf/assets.before.json) · [after](changes/df619b1956383a5a2346feaf/assets.after.json) · [diff](changes/df619b1956383a5a2346feaf/assets.diff)
   - HTTP headers and redirects · [before](changes/df619b1956383a5a2346feaf/wire.before.json) · [after](changes/df619b1956383a5a2346feaf/wire.after.json) · [diff](changes/df619b1956383a5a2346feaf/wire.diff)
 - Kansas pension and retirement distribution withholding: Kansas Dept of Revenue KW-100 Withholding Tax Guide, payer rules and 'Pensions, Annuities and Other Deferred Income' section \(K-4P no longer separate; K-4 used\) — <https://www.ksrevenue.gov/kw100.html>
+  - rendered HTML · [before](changes/b129b2521bb8f1e4c075acec/dom.before.html) · [after](changes/b129b2521bb8f1e4c075acec/dom.after.html) · [diff](changes/b129b2521bb8f1e4c075acec/dom.diff)
   - computed styles and layout · [before](changes/b129b2521bb8f1e4c075acec/styles.before.json) · [after](changes/b129b2521bb8f1e4c075acec/styles.after.json)
   - loaded resources · [before](changes/b129b2521bb8f1e4c075acec/assets.before.json) · [after](changes/b129b2521bb8f1e4c075acec/assets.after.json) · [diff](changes/b129b2521bb8f1e4c075acec/assets.diff)
   - HTTP headers and redirects · [before](changes/b129b2521bb8f1e4c075acec/wire.before.json) · [after](changes/b129b2521bb8f1e4c075acec/wire.after.json) · [diff](changes/b129b2521bb8f1e4c075acec/wire.diff)
@@ -434,6 +434,7 @@ All source changes, including page design, appear in the full report below. This
   - raw response · [before](changes/7140e52d226b97510b6977fb/body.before.bin) · [after](changes/7140e52d226b97510b6977fb/body.after.bin) · [diff](changes/7140e52d226b97510b6977fb/body.diff)
   - rendered HTML · [before](changes/7140e52d226b97510b6977fb/dom.before.html) · [after](changes/7140e52d226b97510b6977fb/dom.after.html) · [diff](changes/7140e52d226b97510b6977fb/dom.diff)
   - computed styles and layout · [before](changes/7140e52d226b97510b6977fb/styles.before.json) · [after](changes/7140e52d226b97510b6977fb/styles.after.json) · [diff](changes/7140e52d226b97510b6977fb/styles.diff)
+  - screenshot · [before](changes/7140e52d226b97510b6977fb/screenshot.before.png) · [after](changes/7140e52d226b97510b6977fb/screenshot.after.png)
   - loaded resources · [before](changes/7140e52d226b97510b6977fb/assets.before.json) · [after](changes/7140e52d226b97510b6977fb/assets.after.json) · [diff](changes/7140e52d226b97510b6977fb/assets.diff)
   - HTTP headers and redirects · [before](changes/7140e52d226b97510b6977fb/wire.before.json) · [after](changes/7140e52d226b97510b6977fb/wire.after.json) · [diff](changes/7140e52d226b97510b6977fb/wire.diff)
 - Oregon pension and retirement distribution withholding: Oregon DOR 2026 Form OR-W-4 instructions, covers pension and annuity withholding by payers, opt-out tied to federal election, 8% default — <https://www.oregon.gov/dor/forms/FormsPubs/form-or-w-4-instr_101-402-1_2026.pdf>
@@ -477,5 +478,8 @@ No failed or incomplete checks.
 
 ## Inventory changes
 
+- Document link added at <https://www.irs.gov/irb>: <https://www.irs.gov/pub/irs-irbs/irb27-01.pdf>
+- Document link removed at <https://www.irs.gov/irb>: <https://www.irs.gov/pub/irs-irbs/irb26-03.pdf>
+- Removed from the watch inventory: <https://www.irs.gov/pub/irs-irbs/irb26-03.pdf>
 
 The JSON report lists every attempted URL, including unchanged sources and first captures.
