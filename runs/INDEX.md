@@ -4,6 +4,7 @@ One row per run, newest first. Each report is in `runs/<year>/`.
 
 | Captured (UTC) | Run | Changed | Failed | Partial | Summary |
 | --- | --- | ---: | ---: | ---: | --- |
+| [2027-01-02T15:01:18+00:00](2027/2027-01-02-run53314198708.md) | 53314198708 | 171 | 0 | 0 | 171 of 171 sources changed (21 content, 1 markup only, 149 presentation or headers only); no failed or partial checks. |
 | [2027-01-01T16:19:02+00:00](2027/2027-01-01-run53164726834.md) | 53164726834 | 171 | 0 | 0 | 171 of 171 sources changed (21 content, 0 markup only, 150 presentation or headers only); no failed or partial checks. |
 | [2026-12-31T15:56:53+00:00](2026/2026-12-31-run52994727833.md) | 52994727833 | 171 | 0 | 0 | 171 of 171 sources changed (21 content, 0 markup only, 150 presentation or headers only); no failed or partial checks. |
 | [2026-12-30T15:44:32+00:00](2026/2026-12-30-run52783579329.md) | 52783579329 | 170 | 0 | 0 | 170 of 171 sources changed (23 content, 0 markup only, 147 presentation or headers only); no failed or partial checks. |

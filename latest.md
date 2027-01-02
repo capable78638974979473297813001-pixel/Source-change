@@ -1,6 +1,6 @@
 # Payroll source watch
 
-Captured at 2027-01-01T16:19:02+00:00.
+Captured at 2027-01-02T15:01:18+00:00.
 
 | Attempted | Changed | Failed | Partial | Unchanged | Baseline | Deferred |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,7 +8,7 @@ Captured at 2027-01-01T16:19:02+00:00.
 
 ## Schedule
 
-Due 4:00 a.m. Eastern (2027-01-01T09:00:00+00:00). Started 2027-01-01T16:19:02+00:00, 439 minutes after the due time. Trigger: schedule.
+Due 4:00 a.m. Eastern (2027-01-02T09:00:00+00:00). Started 2027-01-02T15:01:18+00:00, 361 minutes after the due time. Trigger: schedule.
 
 ## Official source health
 
@@ -24,7 +24,7 @@ Live checkout unavailable. This run used standalone public agency sources.
 
 ## Paycheck impact
 
-Check date 2027-01-01 Eastern.
+Check date 2027-01-02 Eastern.
 
 Official comparisons are unavailable because the workflow could not read the payroll engine.
 
@@ -37,10 +37,8 @@ Official comparisons are unavailable because the workflow could not read the pay
 ### Official comparisons that need review (0)
 
 
-### Possible changes in published figures (2)
+### Possible changes in published figures (0)
 
-- Removed figures $10.85, $11.41, $11.85, $12.77, $13.73, $14.42, $15.1, $15.15, $15.16, $15.23, $15.92, $16.9, $16.94, $17.13, $4000, $405000, $500000 · added $11.2, $11.4, $11.87, $12.3, $13.75, $14.91, $15.26, $15.65, $15.7, $15.71, $16.25, $16.48, $17.4, $17.48, $17.73, $419000 · <https://www.dol.gov/agencies/whd/minimum-wage/state>
-- Removed figures $10.56, $10.64, $10.85, $11.41, $11.85, $12.11, $12.14, $12.15, $12.87, $13.73, $14.42, $15.1, $15.15, $15.16, $15.23, $15.92, $16.9, $16.94, $17.13, $191, $4.2, $5.15, $5.49, $5.5, $5.9 · added $11.1, $11.2, $11.4, $11.62, $11.87, $12.3, $12.65, $12.69, $13.11, $13.13, $13.75, $14.91, $15.26, $15.65, $15.7, $15.71, $16.25, $16.48, $17.4, $17.48, $17.73, $199, $4.8, $5.7, $6.15 (and 13 more) · <https://www.dol.gov/agencies/whd/state/minimum-wage/tipped>
 
 All source changes, including page design, appear in the full report below. This check produces reports only.
 
@@ -180,6 +178,7 @@ All source changes, including page design, appear in the full report below. This
   - raw response · [before](changes/040578785b174667fd70a9dd/body.before.bin) · [after](changes/040578785b174667fd70a9dd/body.after.bin) · [diff](changes/040578785b174667fd70a9dd/body.diff)
   - rendered HTML · [before](changes/040578785b174667fd70a9dd/dom.before.html) · [after](changes/040578785b174667fd70a9dd/dom.after.html) · [diff](changes/040578785b174667fd70a9dd/dom.diff)
   - computed styles and layout · [before](changes/040578785b174667fd70a9dd/styles.before.json) · [after](changes/040578785b174667fd70a9dd/styles.after.json) · [diff](changes/040578785b174667fd70a9dd/styles.diff)
+  - screenshot · [before](changes/040578785b174667fd70a9dd/screenshot.before.png) · [after](changes/040578785b174667fd70a9dd/screenshot.after.png)
   - loaded resources · [before](changes/040578785b174667fd70a9dd/assets.before.json) · [after](changes/040578785b174667fd70a9dd/assets.after.json) · [diff](changes/040578785b174667fd70a9dd/assets.diff)
   - HTTP headers and redirects · [before](changes/040578785b174667fd70a9dd/wire.before.json) · [after](changes/040578785b174667fd70a9dd/wire.after.json) · [diff](changes/040578785b174667fd70a9dd/wire.diff)
 - https://web.sos.ky.gov/Forms/OccupationalTax/Form OL-S Single District.pdf — <https://web.sos.ky.gov/Forms/OccupationalTax/Form OL-S Single District.pdf>
@@ -191,6 +190,8 @@ All source changes, including page design, appear in the full report below. This
 - https://web.sos.ky.gov/Forms/OccupationalTax/OL-S Single Tax District Instructions.docx — <https://web.sos.ky.gov/Forms/OccupationalTax/OL-S Single Tax District Instructions.docx>
   - HTTP headers and redirects · [before](changes/ef395ada8e8f69b49cb5afa9/wire.before.json) · [after](changes/ef395ada8e8f69b49cb5afa9/wire.after.json) · [diff](changes/ef395ada8e8f69b49cb5afa9/wire.diff)
 - Kentucky Secretary of State occupational tax district forms — <https://web.sos.ky.gov/occupationaltax/>
+  - raw response · [before](changes/75aecadee6d1386be6aca05a/body.before.bin) · [after](changes/75aecadee6d1386be6aca05a/body.after.bin) · [diff](changes/75aecadee6d1386be6aca05a/body.diff)
+  - rendered HTML · [before](changes/75aecadee6d1386be6aca05a/dom.before.html) · [after](changes/75aecadee6d1386be6aca05a/dom.after.html) · [diff](changes/75aecadee6d1386be6aca05a/dom.diff)
   - computed styles and layout · [before](changes/75aecadee6d1386be6aca05a/styles.before.json) · [after](changes/75aecadee6d1386be6aca05a/styles.after.json) · [diff](changes/75aecadee6d1386be6aca05a/styles.diff)
   - loaded resources · [before](changes/75aecadee6d1386be6aca05a/assets.before.json) · [after](changes/75aecadee6d1386be6aca05a/assets.after.json) · [diff](changes/75aecadee6d1386be6aca05a/assets.diff)
   - HTTP headers and redirects · [before](changes/75aecadee6d1386be6aca05a/wire.before.json) · [after](changes/75aecadee6d1386be6aca05a/wire.after.json) · [diff](changes/75aecadee6d1386be6aca05a/wire.diff)
@@ -210,14 +211,12 @@ All source changes, including page design, appear in the full report below. This
   - raw response · [before](changes/7c2bbc5c19ed4e3e516970ef/body.before.bin) · [after](changes/7c2bbc5c19ed4e3e516970ef/body.after.bin) · [diff](changes/7c2bbc5c19ed4e3e516970ef/body.diff)
   - rendered HTML · [before](changes/7c2bbc5c19ed4e3e516970ef/dom.before.html) · [after](changes/7c2bbc5c19ed4e3e516970ef/dom.after.html) · [diff](changes/7c2bbc5c19ed4e3e516970ef/dom.diff)
   - computed styles and layout · [before](changes/7c2bbc5c19ed4e3e516970ef/styles.before.json) · [after](changes/7c2bbc5c19ed4e3e516970ef/styles.after.json) · [diff](changes/7c2bbc5c19ed4e3e516970ef/styles.diff)
-  - screenshot · [before](changes/7c2bbc5c19ed4e3e516970ef/screenshot.before.png) · [after](changes/7c2bbc5c19ed4e3e516970ef/screenshot.after.png)
   - loaded resources · [before](changes/7c2bbc5c19ed4e3e516970ef/assets.before.json) · [after](changes/7c2bbc5c19ed4e3e516970ef/assets.after.json) · [diff](changes/7c2bbc5c19ed4e3e516970ef/assets.diff)
   - HTTP headers and redirects · [before](changes/7c2bbc5c19ed4e3e516970ef/wire.before.json) · [after](changes/7c2bbc5c19ed4e3e516970ef/wire.after.json) · [diff](changes/7c2bbc5c19ed4e3e516970ef/wire.diff)
 - U.S. Department of Labor tipped minimum wages by state — <https://www.dol.gov/agencies/whd/state/minimum-wage/tipped>
   - raw response · [before](changes/aa84992a014950a84cc98a9c/body.before.bin) · [after](changes/aa84992a014950a84cc98a9c/body.after.bin) · [diff](changes/aa84992a014950a84cc98a9c/body.diff)
   - rendered HTML · [before](changes/aa84992a014950a84cc98a9c/dom.before.html) · [after](changes/aa84992a014950a84cc98a9c/dom.after.html) · [diff](changes/aa84992a014950a84cc98a9c/dom.diff)
   - computed styles and layout · [before](changes/aa84992a014950a84cc98a9c/styles.before.json) · [after](changes/aa84992a014950a84cc98a9c/styles.after.json) · [diff](changes/aa84992a014950a84cc98a9c/styles.diff)
-  - screenshot · [before](changes/aa84992a014950a84cc98a9c/screenshot.before.png) · [after](changes/aa84992a014950a84cc98a9c/screenshot.after.png)
   - loaded resources · [before](changes/aa84992a014950a84cc98a9c/assets.before.json) · [after](changes/aa84992a014950a84cc98a9c/assets.after.json) · [diff](changes/aa84992a014950a84cc98a9c/assets.diff)
   - HTTP headers and redirects · [before](changes/aa84992a014950a84cc98a9c/wire.before.json) · [after](changes/aa84992a014950a84cc98a9c/wire.after.json) · [diff](changes/aa84992a014950a84cc98a9c/wire.diff)
 - https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FLSAPosterPolish.pdf — <https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/FLSAPosterPolish.pdf>
@@ -401,7 +400,6 @@ All source changes, including page design, appear in the full report below. This
   - raw response · [before](changes/df619b1956383a5a2346feaf/body.before.bin) · [after](changes/df619b1956383a5a2346feaf/body.after.bin) · [diff](changes/df619b1956383a5a2346feaf/body.diff)
   - rendered HTML · [before](changes/df619b1956383a5a2346feaf/dom.before.html) · [after](changes/df619b1956383a5a2346feaf/dom.after.html) · [diff](changes/df619b1956383a5a2346feaf/dom.diff)
   - computed styles and layout · [before](changes/df619b1956383a5a2346feaf/styles.before.json) · [after](changes/df619b1956383a5a2346feaf/styles.after.json) · [diff](changes/df619b1956383a5a2346feaf/styles.diff)
-  - screenshot · [before](changes/df619b1956383a5a2346feaf/screenshot.before.png) · [after](changes/df619b1956383a5a2346feaf/screenshot.after.png)
   - loaded resources · [before](changes/df619b1956383a5a2346feaf/assets.before.json) · [after](changes/df619b1956383a5a2346feaf/assets.after.json) · [diff](changes/df619b1956383a5a2346feaf/assets.diff)
   - HTTP headers and redirects · [before](changes/df619b1956383a5a2346feaf/wire.before.json) · [after](changes/df619b1956383a5a2346feaf/wire.after.json) · [diff](changes/df619b1956383a5a2346feaf/wire.diff)
 - Kansas pension and retirement distribution withholding: Kansas Dept of Revenue KW-100 Withholding Tax Guide, payer rules and 'Pensions, Annuities and Other Deferred Income' section \(K-4P no longer separate; K-4 used\) — <https://www.ksrevenue.gov/kw100.html>
@@ -434,10 +432,8 @@ All source changes, including page design, appear in the full report below. This
 - https://www.ksrevenue.gov/taxnotices/notice24-08.pdf — <https://www.ksrevenue.gov/taxnotices/notice24-08.pdf>
   - HTTP headers and redirects · [before](changes/f128b525d2b116fe65735328/wire.before.json) · [after](changes/f128b525d2b116fe65735328/wire.after.json) · [diff](changes/f128b525d2b116fe65735328/wire.diff)
 - Michigan Treasury city income taxes — <https://www.michigan.gov/taxes/questions/iit/accordion/general/what-cities-impose-an-income-tax>
-  - raw response · [before](changes/7140e52d226b97510b6977fb/body.before.bin) · [after](changes/7140e52d226b97510b6977fb/body.after.bin) · [diff](changes/7140e52d226b97510b6977fb/body.diff)
   - rendered HTML · [before](changes/7140e52d226b97510b6977fb/dom.before.html) · [after](changes/7140e52d226b97510b6977fb/dom.after.html) · [diff](changes/7140e52d226b97510b6977fb/dom.diff)
   - computed styles and layout · [before](changes/7140e52d226b97510b6977fb/styles.before.json) · [after](changes/7140e52d226b97510b6977fb/styles.after.json) · [diff](changes/7140e52d226b97510b6977fb/styles.diff)
-  - screenshot · [before](changes/7140e52d226b97510b6977fb/screenshot.before.png) · [after](changes/7140e52d226b97510b6977fb/screenshot.after.png)
   - loaded resources · [before](changes/7140e52d226b97510b6977fb/assets.before.json) · [after](changes/7140e52d226b97510b6977fb/assets.after.json) · [diff](changes/7140e52d226b97510b6977fb/assets.diff)
   - HTTP headers and redirects · [before](changes/7140e52d226b97510b6977fb/wire.before.json) · [after](changes/7140e52d226b97510b6977fb/wire.after.json) · [diff](changes/7140e52d226b97510b6977fb/wire.diff)
 - Oregon pension and retirement distribution withholding: Oregon DOR 2026 Form OR-W-4 instructions, covers pension and annuity withholding by payers, opt-out tied to federal election, 8% default — <https://www.oregon.gov/dor/forms/FormsPubs/form-or-w-4-instr_101-402-1_2026.pdf>
@@ -471,7 +467,6 @@ All source changes, including page design, appear in the full report below. This
   - raw response · [before](changes/2b5fd0690526aea4418b3a20/body.before.html) · [after](changes/2b5fd0690526aea4418b3a20/body.after.html) · [diff](changes/2b5fd0690526aea4418b3a20/body.diff)
   - rendered HTML · [before](changes/2b5fd0690526aea4418b3a20/dom.before.html) · [after](changes/2b5fd0690526aea4418b3a20/dom.after.html) · [diff](changes/2b5fd0690526aea4418b3a20/dom.diff)
   - computed styles and layout · [before](changes/2b5fd0690526aea4418b3a20/styles.before.json) · [after](changes/2b5fd0690526aea4418b3a20/styles.after.json) · [diff](changes/2b5fd0690526aea4418b3a20/styles.diff)
-  - screenshot · [before](changes/2b5fd0690526aea4418b3a20/screenshot.before.png) · [after](changes/2b5fd0690526aea4418b3a20/screenshot.after.png)
   - loaded resources · [before](changes/2b5fd0690526aea4418b3a20/assets.before.json) · [after](changes/2b5fd0690526aea4418b3a20/assets.after.json) · [diff](changes/2b5fd0690526aea4418b3a20/assets.diff)
   - HTTP headers and redirects · [before](changes/2b5fd0690526aea4418b3a20/wire.before.json) · [after](changes/2b5fd0690526aea4418b3a20/wire.after.json) · [diff](changes/2b5fd0690526aea4418b3a20/wire.diff)
 
